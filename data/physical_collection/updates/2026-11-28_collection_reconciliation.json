@@ -1,0 +1,57 @@
+{
+  "schema": "mtg-physical-collection-reconciliation/v1",
+  "as_of_date": "2026-11-28",
+  "prior_as_of_date": "2026-11-25",
+  "prior_basis": "owner-corrected live inventory after Balrog sale",
+  "added_or_increased_by_name": {
+    "Cormela, Glamour Thief": 1,
+    "Crosis, the Purger": 1,
+    "Cult of Skaro": 1,
+    "Davros, Dalek Creator": 1,
+    "Dr. Eggman": 1,
+    "Goro-Goro and Satoru": 1,
+    "Inalla, Archmage Ritualist": 1,
+    "Lord of Tresserhorn": 1,
+    "Marchesa, the Black Rose": 1,
+    "Mishra, Artificer Prodigy": 1,
+    "Mishra, Eminent One": 1,
+    "Nekusar, the Mindrazer": 1,
+    "Tetsuo, Imperial Champion": 1,
+    "Thraximundar": 1
+  },
+  "removed_or_decreased_by_name": {
+    "Dáin Ironfoot": 1
+  },
+  "previous_owned_copies": 1470,
+  "new_owned_copies": 1483,
+  "previous_owned_names": 844,
+  "new_owned_names": 857,
+  "korvold_deck_changes": {
+    "added": {
+      "Agent of the Iron Throne": 1,
+      "Arcane Signet": 1,
+      "Obelisk of Jund": 1,
+      "Rakdos Signet": 1,
+      "Reassembling Skeleton": 1,
+      "Stir Up Trouble": 1,
+      "Swiftfoot Boots": 1,
+      "Talisman of Impulse": 1,
+      "Tymaret, the Murder King": 1
+    },
+    "removed": {
+      "Class-F Shuttlecraft": 1,
+      "Deep Space 9": 1,
+      "Explosive Vegetation": 1,
+      "He's Dead, Jim": 1,
+      "Head of the Hunt": 1,
+      "Mob Rule": 1,
+      "Obsidian Obelisk": 1,
+      "Sarcophagus, Ship of the Dead": 1,
+      "Vazi, Keen Negotiator": 1
+    }
+  },
+  "other_four_active_decks_unchanged": true,
+  "notes": [
+    "Balrog already sold in prior live state; Dáin absence has no confirmed reason."
+  ]
+}

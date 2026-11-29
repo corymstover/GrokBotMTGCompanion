@@ -1,0 +1,39 @@
+{
+  "schema": "mtg-physical-collection/v4",
+  "as_of_date": "2026-11-28",
+  "source_inventory_filename": "every_card we own irl (4).csv",
+  "source_inventory_sha256": "75647c051f59092b542df8d6781b3f837ec44cd509d75d41cdd3a1da81a826a0",
+  "source_deck_archive_filename": "Real_Life_Collection-11-28-2026.zip",
+  "source_deck_archive_sha256": "3474cd2dade3ee6536c812b913de65a3d5aa3292a2c1e1b659eae24e2affdaa2",
+  "file_sha256": {
+    "Every_Card_we_own_IRL.csv": "75647c051f59092b542df8d6781b3f837ec44cd509d75d41cdd3a1da81a826a0",
+    "Cory_s_IRL_Lord_Xander_EDH.csv": "abcdeab654eb7cdbdd56a8e05097a8f2a16ef43338a2eb3ae6c726afa937afe4",
+    "Stefanie_s_Dihada_EDH_IRL.csv": "dea39d66ead092f1ce24e3c7d7d84d889e65a42b27ef5ce962e0e19fbad84829",
+    "Stefanie_s_IRL_Jund_EDH.csv": "d8bdcd757ff19fc2d7a29b1224bd0818241bf8c1840e9e8f23b1934e2afa8673",
+    "Cory_s_IRL_Orzhov_Borg_EDH.csv": "65228c3d63f923260aef994277e7e15ddae1b5cb87aae611ef326a500271d92c",
+    "Mono_Red_Madness.csv": "83678420bec0483c6ec49531c6bebb46dfe7233466a42278c3f2f5422c6f50f4"
+  },
+  "source_deck_mapping": {
+    "Xander_EDH_IRL.csv": "Cory_s_IRL_Lord_Xander_EDH.csv",
+    "Dihada_EDH_IRL.csv": "Stefanie_s_Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv": "Stefanie_s_IRL_Jund_EDH.csv",
+    "Locutus_Orzhov_Borg_EDH_IRL.csv": "Cory_s_IRL_Orzhov_Borg_EDH.csv",
+    "MonoRed_Pauper_IRL.csv": "Mono_Red_Madness.csv"
+  },
+  "deck_counts": {
+    "Xander_EDH_IRL.csv": 101,
+    "Dihada_EDH_IRL.csv": 100,
+    "Korvold_Jund_EDH_IRL.csv": 100,
+    "Locutus_Orzhov_Borg_EDH_IRL.csv": 100,
+    "MonoRed_Pauper_IRL.csv": 60
+  },
+  "owned_copies": 1483,
+  "owned_names": 857,
+  "deck_slots_including_companion": 461,
+  "physical_reserved": 448,
+  "proxies_pending": 13,
+  "available_copies": 1035,
+  "available_names": 621,
+  "previous_immutable_snapshot": "2026-11-25",
+  "reconciliation_event": "data/physical_collection/updates/2026-11-28_collection_reconciliation.json"
+}

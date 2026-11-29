@@ -20,8 +20,9 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data" / "physical_collection"
 SNAP = BASE / "2026-11-25"
 OLD = BASE / "2026-11-23"
-POOL = BASE / "current_available.csv"
-STATUS = BASE / "current_status.json"
+FROZEN = SNAP / "live_state"
+POOL = FROZEN / "current_available.csv"
+STATUS = FROZEN / "current_status.json"
 RETIRED = "MonoBlack_Pauper_IRL.csv"
 MAPPING = {
     "Xander_EDH_IRL.csv": ("Cory_s_Lord_Xander_IRL_EDH.csv", 101, "Lord Xander, the Collector"),
@@ -89,12 +90,12 @@ def verify(write=False):
     assert sale["immutable_original_source_sha256"] == manifest["source_inventory_sha256"]
     assert set(status["built_decks"]) == set(status["active_built_decklists"]) == set(MAPPING)
     assert status["disassembled_built_decks"] == [RETIRED]
-    assert not (BASE / "current_decks" / RETIRED).exists()
+    assert not (FROZEN / "current_decks" / RETIRED).exists()
     assert sum(read_csv(OLD / "Mono_Black_Devotion_Control.csv").values()) == 60
     total = Counter()
     for filename, (source, expected_size, commander) in MAPPING.items():
         historical = read_csv(SNAP / source)
-        live_path = BASE / "current_decks" / filename
+        live_path = FROZEN / "current_decks" / filename
         deck = read_csv(live_path)
         assert sum(historical.values()) == sum(deck.values()) == expected_size, filename
         assert status["active_built_decklists"][filename] == "data/physical_collection/current_decks/" + filename
@@ -131,7 +132,7 @@ def verify(write=False):
         else:
             assert old_deck == historical, filename
         total.update(deck)
-    xander = read_csv(BASE / "current_decks" / "Xander_EDH_IRL.csv")
+    xander = read_csv(FROZEN / "current_decks" / "Xander_EDH_IRL.csv")
     assert xander["Lutri, the Spellchaser"] == 1 and sum(xander.values()) == 101
     assert status["xander_main_deck_cards_including_commander"] == 100
     assert status["xander_companion_counted_outside_main_deck"] is True

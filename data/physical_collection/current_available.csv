@@ -6,17 +6,17 @@ Quantity,Name
 1,Act of Treason
 1,Advent of the Wurm
 1,Aetherize
-1,Agent of the Iron Throne
 1,Agent of the Shadow Thieves
 2,Amok Time
 1,An Unexpected Party // At the Door
 1,Anchor to the Aether
 3,Andoria
 2,Andromedan Automatons
+4,Anoint with Affliction
 1,Anthropological Mission
 2,Arcane Amphisbaena
 1,Arcane Sanctum
-4,Arcane Signet
+3,Arcane Signet
 4,Archaeomancer
 1,"Archelos, Lagoon Mystic"
 1,"Arni, Humble Scribe"
@@ -35,6 +35,7 @@ Quantity,Name
 1,Bajor
 1,"Bane, Lord of Darkness"
 1,Banefire
+1,Banewasp Affliction
 1,Bard the Bowman
 1,Battle Brawler
 3,Battle-Scarred Survivalist
@@ -43,9 +44,11 @@ Quantity,Name
 2,"Bifur, Melodic Rider"
 2,"Bilbo Baggins, Burglar // Take a Glance"
 1,"Bilbo, Luckwearer // Burglar's Plot"
+1,Black Dragon
 1,Blackblade Reforged
 1,Blastoneuron
 1,Blazing Crescendo
+4,Blightbelly Rat
 1,Blightning
 1,Blood-Chin Rager
 1,Bloodsoaked Champion
@@ -54,6 +57,7 @@ Quantity,Name
 1,Bolg's Company
 1,Bolt of Keranos
 1,Bone to Ash
+4,Bonepicker Skirge
 1,Boros Garrison
 1,Boros Guildgate
 2,Boros Reckoner
@@ -63,6 +67,7 @@ Quantity,Name
 1,Brion Stoutarm
 1,Bubbling Cauldron
 1,Budding Insurgent
+4,Burglar Rat
 2,"Burn, Burn, Tree and Fern"
 2,Burnished Hart
 1,Butcher of Malakir
@@ -76,6 +81,7 @@ Quantity,Name
 1,Captain's Call
 2,Captain's Tutelage
 1,Cascading Cataracts
+4,Cast Down
 1,"Cecily, Haunted Mage"
 1,Cetacean Ops
 2,Cha'DIch Investigator
@@ -88,8 +94,9 @@ Quantity,Name
 1,Chief of the Scale
 1,Chromanticore
 1,Chromatic Sphere
+2,Circle of Power
 2,Citadel Castellan
-4,Class-F Shuttlecraft
+5,Class-F Shuttlecraft
 2,Cloak and Phaser
 2,Cloistered Telepath
 1,Coiling Oracle
@@ -101,23 +108,28 @@ Quantity,Name
 2,Common Goal
 1,Compel Brutality
 2,Consider the Prime Directive
+1,"Cormela, Glamour Thief"
+2,Cornered by Black Mages
 4,Corrupt
+1,"Crosis, the Purger"
 1,Crucible of Fire
 1,Crude Bent Blade
 1,Crusader of Odric
 1,Crystal Quarry
 1,"Culber and Stamets, Star-Crossed"
+1,Cult of Skaro
 1,Curse of Bloodletting
 1,Cybernetic Specialist
 1,Dahar Master
-1,Dáin Ironfoot
 1,"Dáin, Lord of the Iron Hills"
 1,Damping Sphere
 2,"Daniels, Temporal Agent"
 1,Dark Matter Manipulator
 3,Dathon and Picard at El-Adrel
+1,"Davros, Dalek Creator"
 1,Day of Destiny
 1,Decanter of Endless Water
+1,Deep Space 9
 1,Deep Space Scan
 2,Defend the Hearth
 1,Deflecting Palm
@@ -139,6 +151,7 @@ Quantity,Name
 2,"Dori, Bearer of Friends"
 1,DOT-7 Repair Squad
 1,"Down, Down to Goblin-town"
+1,Dr. Eggman
 1,"Dr. McCoy, Surly Surgeon"
 1,Draconic Roar
 4,Dragon Fodder
@@ -146,8 +159,10 @@ Quantity,Name
 1,Dragonlord's Servant
 1,Dragonscale Boon
 1,Dragonscale General
+2,Drainpipe Vermin
 1,Dreaded Bat-Cloud
 2,Dreadwaters
+1,Dreadwing
 2,Dregscape Zombie
 2,Dromoka's Gift
 4,Druid's Deliverance
@@ -169,8 +184,9 @@ Quantity,Name
 1,Essence Scatter
 1,"Evelyn, the Covetous"
 2,Experiment One
-2,Explosive Vegetation
+3,Explosive Vegetation
 1,Faeburrow Elder
+1,Fake Your Own Death
 1,Fallaji Wayfarer
 1,Fatehold Annex
 1,Fatehold Chronologist // Peer Review
@@ -184,6 +200,9 @@ Quantity,Name
 3,First Contact
 4,Flames of the Firebrand
 1,Fleetfeather Sandals
+1,Flensermite
+1,Fleshbag Marauder
+4,Fleshless Gladiator
 2,Flickering Hound
 1,Flood Plain
 3,Fog Bank
@@ -214,8 +233,10 @@ Quantity,Name
 1,Goblin-town Flunkies
 1,Goblinslide
 1,Golgari Cluestone
+1,"Gollum, Patient Plotter"
 1,"Gollum, Riddle Master"
 1,"Gollum, Silent Slinker // Meager Meal"
+1,Goro-Goro and Satoru
 1,Graft Surgeon
 1,Graveblade Marauder
 1,Gravestone Strider
@@ -225,13 +246,16 @@ Quantity,Name
 2,Great Fierce Bee
 1,Great Ugly-Looking Goblin // Clap! Snap!
 1,Grim Repriser
+1,Grixis Battlemage
 1,Growth Spiral
 1,Gruul Keyrune
 1,Gruul Signet
 1,Guardian of the Halls
 2,Guidance Failure
+4,Gulping Scraptrap
 3,Guttersnipe
-1,"He's Dead, Jim"
+2,"He's Dead, Jim"
+1,Head of the Hunt
 1,Heartstring Puller
 1,Heartwood Crafter // Soul Tether
 2,Hedron Archive
@@ -248,9 +272,13 @@ Quantity,Name
 4,Horta
 1,Hunter's Axe
 2,"I'm a Doctor, Not a . . ."
+1,Ichor Rats
 2,Icy Reception
 1,"Illuna, Apex of Wishes"
+1,"Inalla, Archmage Ritualist"
 1,Indulgent Tormentor
+1,Infectious Horror
+4,Infectious Inquiry
 1,Infinite Coursework
 3,Inspiring Call
 1,Intangible Virtue
@@ -294,6 +322,7 @@ Quantity,Name
 1,Kusari-Gama
 1,Lake-town
 2,Lakeshore Apothecary
+1,Lash of the Balrog
 1,Lightning Berserker
 1,Lightning Javelin
 1,Lightning Shrieker
@@ -302,12 +331,14 @@ Quantity,Name
 1,"Locutus, the One Who Speaks"
 2,Long Lake Nuisance
 2,Long-Bodied Grey Dog
+1,Lord of Tresserhorn
 1,Lose Calm
 1,"Lwaxana Troi, Charming Guest"
 1,"Lynde, Cheerful Tormentor"
 1,Madcap Skills
 1,Maelstrom Archangel
 1,Maelstrom Nexus
+1,Maestros Initiate
 4,Magma Jet
 1,Magma Spray
 4,Magnificent End
@@ -316,6 +347,7 @@ Quantity,Name
 1,Make It So
 1,Mana Cannons
 1,Manalith
+1,"Marchesa, the Black Rose"
 1,Mardu Banner
 1,Mardu Hateblade
 1,Mardu Scout
@@ -333,8 +365,12 @@ Quantity,Name
 1,Mind Stone
 1,Mindseeker Oculus
 1,"Mirko Vosk, Mind Drinker"
+1,Mirkwood Bats
 3,Mirkwood Meditator
 1,Mirkwood Nurturer
+1,"Mishra, Artificer Prodigy"
+1,"Mishra, Eminent One"
+1,Mob Rule
 1,Mobilized District
 1,"Moira, Urborg Haunt"
 2,Moment of Glory
@@ -350,15 +386,19 @@ Quantity,Name
 1,Nasty Little Rabbit
 1,Naya Charm
 2,"Neelix, Moral Support"
+1,"Nekusar, the Mindrazer"
 1,"Nethroi, Apex of Death"
+2,Nezumi Cutthroat
+2,Nezumi Informant
+2,Nightscape Familiar
 2,No Admittance
 4,Nomad Outpost
 2,"Nori, Teller of Tales"
 1,"O-Kagachi, Vengeful Kami"
 1,"Obeka, Brute Chronologist"
 1,"Obeka, Splitter of Seconds"
-1,Obelisk of Jund
 1,Oberth-Class Starship
+1,Obsidian Obelisk
 1,"Obzedat, Ghost Council"
 1,Óin the Brave
 2,Old Fat Spider
@@ -376,13 +416,18 @@ Quantity,Name
 1,Path to the World Tree
 1,Perfected Theory
 3,Perils of the Past
+4,Pestilent Syphoner
 1,Phantom General
 1,Photosynthetic Physician
+1,Phyresis
 1,"Pia, Aether Ascetic"
 1,"Pia, Determined Rebuilder"
 2,"Picard, Leading by Example"
 2,Pilfered Plans
 1,Pillar of Flame
+1,Pirate Peddlers
+1,Plague Rats
+1,Plague Stinger
 18,Plains
 2,Planetary Bombardment
 2,Planetary Patrol
@@ -406,14 +451,17 @@ Quantity,Name
 1,Raise the Alarm
 1,Rakdos Carnarium
 1,Rakdos Keyrune
-1,Rakdos Signet
+1,Rancid Rats
 1,Rancor
 1,Rank Rat
 2,Ravening Warg
-1,Reassembling Skeleton
+2,Ravenous Rats
+1,Reaper of Sheoldred
 1,Reckless Impulse
+1,Reckoner's Bargain
 1,Reclaim
 2,Reduce in Stature
+2,Refurbished Familiar
 3,Relentless Drednok
 1,Reliquary Tower
 1,Repurposed Enforcer
@@ -435,12 +483,14 @@ Quantity,Name
 2,Salt Road Quartermasters
 1,"Samut, Tyrant of Naktamun"
 1,Sandsteppe Citadel
+1,"Sarcophagus, Ship of the Dead"
 1,"Sarek, Federation Ambassador"
 1,Sarkhan's Rage
 1,Sarkhan's Triumph
 2,Satyr Grovedancer
 1,"Sauron, Lord of the Rings"
 1,Scion of Ugin
+1,Scourge Servant
 1,Screamreach Brawler
 1,Screeching Soulbreaker
 1,Searing Spear
@@ -451,7 +501,9 @@ Quantity,Name
 1,"Selvala, Explorer Returned"
 3,Servant of the Scale
 1,Set Phasers to . . .
+1,Shadow Guildmage
 1,Shatterwing Pegasus
+4,Sheoldred's Headcleaver
 2,Shields Up!
 1,Shivan Dragon
 1,Shivan Gorge
@@ -474,6 +526,7 @@ Quantity,Name
 1,Spark Trooper
 1,Sphinx of False Conclusions
 1,Sphinx's Approach
+1,Spread the Sickness
 1,Sprinting Warbrute
 1,Squelching Leeches
 2,Stab Wound
@@ -481,19 +534,20 @@ Quantity,Name
 4,Starfleet Spanner Jockey
 1,Stern Mentor
 1,Stingerquill Voxmancer // Vicious Verse
-1,Stir Up Trouble
+4,Stinging Hivemaster
 1,Stone by Sunlight
 3,Stony-Voiced Goblins
 1,Stormrider Rig
 1,Stormwing Dragon
 1,Subterranean Scout
+4,Suffocating Fumes
 1,Sultai Charm
+1,Supernatural Stamina
 1,Surrak Dragonclaw
 4,Suurok-Class Science Vessel
 1,Suus Mahna Practitioner
 27,Swamp
 1,Swift Warkite
-1,Swiftfoot Boots
 1,Sword of the Chosen
 1,Sylvan Reclamation
 1,"Sylvia Tilly, Joy of Discovery"
@@ -502,7 +556,6 @@ Quantity,Name
 2,"Tajic, Blade of the Legion"
 1,Take Up Arms
 3,Tal Shiar Operative
-1,Talisman of Impulse
 1,"Talrand, Sky Summoner"
 1,"Tea, Earl Grey, Hot"
 1,Temple of Triumph
@@ -516,6 +569,7 @@ Quantity,Name
 1,Tethermage's Advantage
 1,"Tetsuko Umezawa, Fugitive"
 1,"Tetsuko Umezawa, Pursuer"
+1,"Tetsuo, Imperial Champion"
 1,"Teysa, Envoy of Ghosts"
 1,The Caretaker
 1,The Circle of Loyalty
@@ -530,6 +584,7 @@ Quantity,Name
 4,Thought Scour
 1,"Thranduil, the Elvenking"
 2,Thranduil's Decree
+1,Thraximundar
 1,Thrill of Possibility
 1,Thunderbreak Regent
 3,Thunderous Wrath
@@ -544,6 +599,7 @@ Quantity,Name
 1,"Tori D'Avenant, Fury Rider"
 1,Tormenting Voice
 4,Totally Lost
+1,Toxic Nim
 1,Traitorous Instinct
 1,Transguild Courier
 1,Transmogrant Altar
@@ -558,9 +614,9 @@ Quantity,Name
 2,Tuskguard Captain
 1,Two-Headed Cerberus
 1,Two-Headed Hellkite
-1,"Tymaret, the Murder King"
 1,Typhoid Rats
 1,"Una Chin-Riley, Number One"
+1,Undercity Dire Rat
 1,Undulating Witness
 1,Uneasy Partings
 2,Unflinching Courage
@@ -570,15 +626,18 @@ Quantity,Name
 1,"V'Ger, the Intruder"
 1,"Vash, Freelance Archaeologist"
 1,Vaultbreaker
+1,"Vazi, Keen Negotiator"
 1,Velvetwing Butterflies // Gaze in Wonder
 1,"Verrak, Warped Sengir"
 1,Vexing Drone
 2,Vigorbloom Charm
+4,Virus Beetle
 2,Void Extrapolator // Omit Variables
 1,Volcanic Dragon
 1,Volcanic Rush
 1,Vow to Erebor
 2,Voyage's End
+4,Vraska's Fall
 1,Vulcan Mind-Meld
 2,Wake the Reflections
 1,Wall of Frost
@@ -589,6 +648,7 @@ Quantity,Name
 1,Wayfarer's Bauble
 1,Welder Automaton
 1,Whiplash Wordsmith // Vicious Verse
+3,Whisper of the Dross
 4,Wight of Precinct Six
 2,Wild Ricochet
 1,Wilderland Scrounger

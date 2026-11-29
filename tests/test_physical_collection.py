@@ -18,7 +18,7 @@ SPEC = importlib.util.spec_from_file_location(
 assert SPEC and SPEC.loader
 audit = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(audit)
-from audit_physical_collection_2026_11_25 import BASE, MAPPING, ACTIVE_MAPPING, RETIRED, SNAP, OLD, read_csv, verify
+from audit_physical_collection_2026_11_25 import FROZEN, BASE, MAPPING, ACTIVE_MAPPING, RETIRED, SNAP, OLD, read_csv, verify
 
 
 class PhysicalCollectionSnapshotTests(unittest.TestCase):
@@ -50,17 +50,17 @@ class PhysicalCollectionSnapshotTests(unittest.TestCase):
         self.assertEqual(len(ACTIVE_MAPPING), 5)
 
     def test_house_rule_lutri_is_separate_from_main_deck(self):
-        xander = read_csv(BASE / "current_decks" / "Xander_EDH_IRL.csv")
+        xander = read_csv(FROZEN / "current_decks" / "Xander_EDH_IRL.csv")
         self.assertEqual(xander["Lord Xander, the Collector"], 1)
         self.assertEqual(xander["Lutri, the Spellchaser"], 1)
         self.assertEqual(sum(xander.values()) - xander["Lutri, the Spellchaser"], 100)
-        state = json.loads((BASE / "current_status.json").read_text())
+        state = json.loads((FROZEN / "current_status.json").read_text())
         self.assertTrue(state["xander_companion_counted_outside_main_deck"])
         self.assertIn("banned", state["xander_companion_status"])
 
     def test_xander_exact_owner_confirmed_upgrade(self):
         historical = read_csv(SNAP / "Cory_s_Lord_Xander_IRL_EDH.csv")
-        active = read_csv(BASE / "current_decks" / "Xander_EDH_IRL.csv")
+        active = read_csv(FROZEN / "current_decks" / "Xander_EDH_IRL.csv")
         event = json.loads((BASE / "updates" / "2026-11-25_lord_xander_upgrade.json").read_text())
         self.assertEqual(historical - active, Counter(dict.fromkeys(event["removed"], 1)))
         self.assertEqual(active - historical, Counter(dict.fromkeys(event["added"], 1)))
@@ -76,7 +76,7 @@ class PhysicalCollectionSnapshotTests(unittest.TestCase):
 
     def test_recorded_sale_leaves_original_uploaded_inventory_unchanged(self):
         uploaded = read_csv(SNAP / "Every_Card_we_own_IRL_corrected.csv")
-        status = json.loads((BASE / "current_status.json").read_text())
+        status = json.loads((FROZEN / "current_status.json").read_text())
         live = read_csv(ROOT / status["source_master_inventory"])
         self.assertEqual((sum(uploaded.values()), len(uploaded)), (1471, 845))
         self.assertEqual((sum(live.values()), len(live)), (1470, 844))
@@ -86,7 +86,7 @@ class PhysicalCollectionSnapshotTests(unittest.TestCase):
 
     def test_dihada_exact_owner_confirmed_five_swaps(self):
         original = read_csv(SNAP / "Stefanie_Dihada_EDH_IRL.csv")
-        active = read_csv(BASE / "current_decks" / "Dihada_EDH_IRL.csv")
+        active = read_csv(FROZEN / "current_decks" / "Dihada_EDH_IRL.csv")
         event = json.loads((BASE / "updates" / "2026-11-25_dihada_upgrade.json").read_text())
         self.assertEqual(original - active, Counter(dict.fromkeys(event["removed"], 1)))
         self.assertEqual(active - original, Counter(dict.fromkeys(event["added"], 1)))
@@ -101,7 +101,7 @@ class PhysicalCollectionSnapshotTests(unittest.TestCase):
         self.assertTrue((ROOT / event["approved_full_user_list"]).read_text().startswith("1x Adriana, Captain of the Guard (dmc)"))
 
     def test_monored_shortfalls_are_proxies_not_owned(self):
-        state = json.loads((BASE / "current_status.json").read_text())
+        state = json.loads((FROZEN / "current_status.json").read_text())
         inventory = read_csv(ROOT / state["source_master_inventory"])
         red = read_csv(SNAP / "Mono_Red_Madness.csv")
         self.assertEqual(sum(red.values()), 60)
@@ -111,7 +111,7 @@ class PhysicalCollectionSnapshotTests(unittest.TestCase):
         all_decks = Counter()
         for source, _, _ in ACTIVE_MAPPING.values():
             live_name = next(name for name, rec in ACTIVE_MAPPING.items() if rec[0] == source)
-            all_decks.update(read_csv(BASE / "current_decks" / live_name))
+            all_decks.update(read_csv(FROZEN / "current_decks" / live_name))
         self.assertEqual(all_decks - inventory, proxies)
         self.assertEqual(inventory["Fireblast"], 1)
         self.assertEqual(inventory["Kessig Flamebreather"], 3)
@@ -120,13 +120,13 @@ class PhysicalCollectionSnapshotTests(unittest.TestCase):
         self.assertEqual(inventory["Voldaren Epicure"], 0)
 
     def test_current_pool_excludes_only_actual_owned_deck_copies(self):
-        state = json.loads((BASE / "current_status.json").read_text())
+        state = json.loads((FROZEN / "current_status.json").read_text())
         inventory = read_csv(ROOT / state["source_master_inventory"])
         all_decks = Counter()
         for source, _, _ in ACTIVE_MAPPING.values():
             live_name = next(name for name, rec in ACTIVE_MAPPING.items() if rec[0] == source)
-            all_decks.update(read_csv(BASE / "current_decks" / live_name))
-        pool = read_csv(BASE / "current_available.csv")
+            all_decks.update(read_csv(FROZEN / "current_decks" / live_name))
+        pool = read_csv(FROZEN / "current_available.csv")
         self.assertEqual(pool, inventory - all_decks)
         self.assertEqual(sum(pool.values()), 1022)
         self.assertEqual(len(pool), 610)
@@ -135,19 +135,19 @@ class PhysicalCollectionSnapshotTests(unittest.TestCase):
         archived = read_csv(OLD / "Mono_Black_Devotion_Control.csv")
         self.assertEqual(sum(archived.values()), 60)
         self.assertEqual(len(archived), 15)
-        self.assertFalse((BASE / "current_decks" / RETIRED).exists())
-        pool = read_csv(BASE / "current_available.csv")
-        state = json.loads((BASE / "current_status.json").read_text())
+        self.assertFalse((FROZEN / "current_decks" / RETIRED).exists())
+        pool = read_csv(FROZEN / "current_available.csv")
+        state = json.loads((FROZEN / "current_status.json").read_text())
         owned = read_csv(ROOT / state["source_master_inventory"])
         active = Counter()
         for filename in ACTIVE_MAPPING:
-            active.update(read_csv(BASE / "current_decks" / filename))
+            active.update(read_csv(FROZEN / "current_decks" / filename))
         # Retired deck copies are in circulation: they may subsequently be
         # assigned to other live decks (e.g., Eject the Warp Core in Xander).
         for name in archived:
             self.assertEqual(pool[name], max(0, owned[name] - active[name]), name)
-        self.assertEqual(read_csv(BASE / "current_decks" / "Xander_EDH_IRL.csv")["Eject the Warp Core"], 1)
-        state = json.loads((BASE / "current_status.json").read_text())
+        self.assertEqual(read_csv(FROZEN / "current_decks" / "Xander_EDH_IRL.csv")["Eject the Warp Core"], 1)
+        state = json.loads((FROZEN / "current_status.json").read_text())
         self.assertNotIn(RETIRED, state["built_decks"])
         self.assertEqual(state["disassembled_built_decks"], [RETIRED])
 
@@ -158,15 +158,23 @@ class PhysicalCollectionSnapshotTests(unittest.TestCase):
         after = read_csv(SNAP / "Stefanie_Dihada_EDH_IRL.csv")
         self.assertEqual(before - after, Counter({"The Balrog, Durin's Bane": 1}))
         self.assertEqual(after - before, Counter({"Ingris Stingerquill": 1}))
-        pool = read_csv(BASE / "current_available.csv")
+        pool = read_csv(FROZEN / "current_available.csv")
         for name in ["Gandalf, Goblins' Bane // Flameshape"]:
             self.assertGreaterEqual(pool[name], 1, name)
         for name in ["Fraying Sanity", "Hedron Crab", "Ruin Crab", "Zellix, Sanity Flayer", "Nicol Bolas, God-Pharaoh"]:
             self.assertEqual(pool[name], 0, name)
         self.assertEqual(pool["Ingris Stingerquill"], 0)
         self.assertEqual(pool["The Balrog, Durin's Bane"], 0)
-        self.assertEqual(read_csv(ROOT / json.loads((BASE / "current_status.json").read_text())["source_master_inventory"])["The Balrog, Durin's Bane"], 0)
+        self.assertEqual(read_csv(ROOT / json.loads((FROZEN / "current_status.json").read_text())["source_master_inventory"])["The Balrog, Durin's Bane"], 0)
         self.assertEqual(pool["Cavern-Hoard Dragon"], 0)
+
+
+class CurrentCollectionTests(unittest.TestCase):
+    def test_november_29_live_reconciliation(self):
+        from audit_physical_collection_2026_11_29 import verify
+        with redirect_stdout(io.StringIO()):
+            result = verify()
+        self.assertEqual((result["owned"], result["available"], result["incoming_proxies"]), (1584, 1136, 13))
 
 
 if __name__ == "__main__":

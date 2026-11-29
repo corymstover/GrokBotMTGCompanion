@@ -1,0 +1,29 @@
+{
+  "schema": "mtg-physical-collection/v4",
+  "as_of_date": "2026-11-29",
+  "source_inventory_filename": "every_card we own irl (5).csv",
+  "source_inventory_sha256": "e71fe7261556b952663c1f544942862f85aafe8fc5284effbfe0c7eac60dee56",
+  "file_sha256": {
+    "Every_Card_we_own_IRL.csv": "e71fe7261556b952663c1f544942862f85aafe8fc5284effbfe0c7eac60dee56"
+  },
+  "source_deck_archive_filename": "Real_Life_Collection-11-28-2026.zip",
+  "source_deck_archive_sha256": "3474cd2dade3ee6536c812b913de65a3d5aa3292a2c1e1b659eae24e2affdaa2",
+  "deck_source_snapshot": "2026-11-28",
+  "deck_counts": {
+    "Xander_EDH_IRL.csv": 101,
+    "Dihada_EDH_IRL.csv": 100,
+    "Korvold_Jund_EDH_IRL.csv": 100,
+    "Locutus_Orzhov_Borg_EDH_IRL.csv": 100,
+    "MonoRed_Pauper_IRL.csv": 60
+  },
+  "owned_copies": 1584,
+  "owned_names": 906,
+  "deck_slots_including_companion": 461,
+  "physical_reserved": 448,
+  "proxies_pending": 13,
+  "available_copies": 1136,
+  "available_names": 670,
+  "previous_immutable_snapshot": "2026-11-28",
+  "reconciliation_event": "data/physical_collection/updates/2026-11-29_collection_reconciliation.json",
+  "source_note": "Owner reports buying 100 bulk cards; uploaded inventory shows 101 net additional copies. No inferred correction."
+}
