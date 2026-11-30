@@ -10,8 +10,10 @@ from audit_physical_collection_2026_11_23 import read_csv, available_csv, INCOMI
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data" / "physical_collection"
 
+FROZEN = BASE / "2026-11-29" / "live_state"
+
 def verify(write=False):
-    state = json.loads((BASE / "current_status.json").read_text())
+    state = json.loads((FROZEN / "current_status.json").read_text())
     p28, p29 = BASE / "2026-11-28", BASE / "2026-11-29"
     m28, m29 = (json.loads((p / "manifest.json").read_text()) for p in (p28, p29))
     for p, manifest in ((p28, m28), (p29, m29)):
@@ -28,12 +30,12 @@ def verify(write=False):
     assert len(owned - previous) == 49 and sum((owned - previous).values()) == 101
     total = Counter()
     for n, source in m28["source_deck_mapping"].items():
-        path = BASE / "current_decks" / n
+        path = FROZEN / "current_decks" / n
         assert path.read_bytes() == (p28 / source).read_bytes(), n
         deck = read_csv(path)
         assert sum(deck.values()) == m28["deck_counts"][n]
         total.update(deck)
-    xander = read_csv(BASE / "current_decks" / "Xander_EDH_IRL.csv")
+    xander = read_csv(FROZEN / "current_decks" / "Xander_EDH_IRL.csv")
     assert xander["Lord Xander, the Collector"] == xander["Lutri, the Spellchaser"] == 1
     assert sum(xander.values()) - 1 == 100
     assert state["xander_companion_counted_outside_main_deck"]
@@ -47,7 +49,7 @@ def verify(write=False):
     assert state["physical_deck_cards_reserved"] == 448 and state["proxy_cards_pending"] == 13
     assert state["proxies_by_name"] == dict(INCOMING)
     expected = available_csv(pool, owned)
-    path = BASE / "current_available.csv"
+    path = FROZEN / "current_available.csv"
     if write:
         path.write_bytes(expected)
     else:

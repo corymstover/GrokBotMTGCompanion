@@ -1,0 +1,28 @@
+{
+  "schema": "mtg-physical-deck-archive/v1",
+  "as_of_date": "2026-11-29",
+  "source_archive": "Real_Life_Collection-11-29-2026.zip",
+  "source_archive_sha256": "bcbe5a19e403e4d2053ee8f94ac2f1abb209df9493e1dcba180d1d735fe11680",
+  "source_deck_mapping": {
+    "Xander_EDH_IRL.csv": "Cory_s_IRL_Lord_Xander_EDH.csv",
+    "Dihada_EDH_IRL.csv": "Stefanie_s_Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv": "Stefanie_s_IRL_Jund_EDH.csv",
+    "Locutus_Orzhov_Borg_EDH_IRL.csv": "Cory_s_IRL_Orzhov_Borg_EDH.csv",
+    "MonoRed_Pauper_IRL.csv": "Mono_Red_Madness.csv"
+  },
+  "file_sha256": {
+    "Cory_s_IRL_Lord_Xander_EDH.csv": "3f3c502c5b1666e434412e802bc20f7d1618f7b288c185e716031274f4266b24",
+    "Stefanie_s_Dihada_EDH_IRL.csv": "dea39d66ead092f1ce24e3c7d7d84d889e65a42b27ef5ce962e0e19fbad84829",
+    "Stefanie_s_IRL_Jund_EDH.csv": "d8bdcd757ff19fc2d7a29b1224bd0818241bf8c1840e9e8f23b1934e2afa8673",
+    "Cory_s_IRL_Orzhov_Borg_EDH.csv": "65228c3d63f923260aef994277e7e15ddae1b5cb87aae611ef326a500271d92c",
+    "Mono_Red_Madness.csv": "83678420bec0483c6ec49531c6bebb46dfe7233466a42278c3f2f5422c6f50f4"
+  },
+  "deck_counts": {
+    "Xander_EDH_IRL.csv": 101,
+    "Dihada_EDH_IRL.csv": 100,
+    "Korvold_Jund_EDH_IRL.csv": 100,
+    "Locutus_Orzhov_Borg_EDH_IRL.csv": 100,
+    "MonoRed_Pauper_IRL.csv": 60
+  },
+  "notes": "Latest supplied archive; one Xander swap versus November 28. Historical November 29 inventory manifest retained as originally published."
+}

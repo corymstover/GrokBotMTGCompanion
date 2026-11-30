@@ -1,5 +1,21 @@
 # Physical Magic collection — live status
 
+**As of November 30, 2026:** [authoritative inventory](2026-11-30/Every_Card_we_own_IRL.csv), [manifest](2026-11-30/manifest.json), [reconciliation](updates/2026-11-30_collection_reconciliation.json), [current available pool](current_available.csv), [live status](current_status.json).
+
+| Metric | Nov 29 reconciled | Nov 30 |
+| --- | ---: | ---: |
+| Owned copies | 1,584 | **1,617** |
+| Distinct names | 906 | **934** |
+| Active deck slots | 461 | 461 |
+| Physical reserved | 448 | **452** |
+| Pending Mono-Red proxies | 13 | **9** |
+| Available copies | 1,136 | **1,165** |
+| Available names | 669 | **696** |
+
+33 additional copies, 28 new names, zero removals. Four Grab the Prize copies fill existing Mono-Red slots; remaining shortfalls: 4 Voldaren Epicure, 2 Fireblast, 2 Lava Dart, 1 Kessig Flamebreather. Latest [Nov 29 deck archive](2026-11-29/decks/manifest.json) has one Xander change: Gandalf, Goblins' Bane // Flameshape in, Test of Priorities out. This is synchronization of the supplied source, not a new recommendation. The previous Nov 29 published state counted 670 available names; the exact archive gives 669. [Correction event](updates/2026-11-29_xander_archive_sync.json). Proposed mono-black Pauper deck is not reserved. All other decks and historical records preserved.
+
+## Previous published state (historical)
+
 **As of November 29, 2026:** [authoritative inventory](2026-11-29/Every_Card_we_own_IRL.csv), [manifest](2026-11-29/manifest.json), [available pool](current_available.csv), [live status](current_status.json).
 
 | Metric | Nov 25 corrected | Nov 28 | Nov 29 |
@@ -24,8 +40,8 @@ November 29: [reconciliation](updates/2026-11-29_collection_reconciliation.json)
 | [Dihada](current_decks/Dihada_EDH_IRL.csv) | 100 |
 | [Korvold](current_decks/Korvold_Jund_EDH_IRL.csv) | 100 |
 | [Locutus](current_decks/Locutus_Orzhov_Borg_EDH_IRL.csv) | 100 |
-| [Mono-Red Madness](current_decks/MonoRed_Pauper_IRL.csv) | 60 (13 proxies) |
+| [Mono-Red Madness](current_decks/MonoRed_Pauper_IRL.csv) | 60 (9 proxies currently; 13 at Nov 29) |
 
 Lord Xander explicitly retained; proposed Zevlor lists are not approved replacements. Lutri is locally allowed as a companion outside the 100, not officially legal as a Commander companion. Mono-Black Devotion remains disassembled. Prior snapshots and approved 62-deck encyclopedia are unchanged. November 25 live state preserved under [live_state](2026-11-25/live_state/); historic Dihada approval and Balrog sale events retained. Historical owned-card Oracle catalogue dated November 8 is not current.
 
-Verification: `python3 scripts/audit_physical_collection.py --check`, `python3 scripts/audit_physical_collection_2026_11_29.py --check`, `python3 -m unittest tests/test_physical_collection.py`.
+Verification: `python3 scripts/audit_physical_collection_2026_11_30.py --check`, `python3 scripts/audit_physical_collection.py --check`, `python3 scripts/audit_physical_collection_2026_11_29.py --check`, `python3 -m unittest tests/test_physical_collection.py`.

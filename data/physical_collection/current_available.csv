@@ -4,6 +4,8 @@ Quantity,Name
 1,Abzan Charm
 2,Academic Ascent
 1,Act of Treason
+1,Admiral Beckett Brass
+1,"Admiral Brass, Unsinkable"
 1,Advent of the Wurm
 1,Aetherize
 1,Agent of the Shadow Thieves
@@ -12,6 +14,7 @@ Quantity,Name
 1,Anchor to the Aether
 3,Andoria
 2,Andromedan Automatons
+1,"Anhelo, the Painter"
 4,Anoint with Affliction
 1,Anthropological Mission
 2,Arcane Amphisbaena
@@ -22,7 +25,9 @@ Quantity,Name
 1,"Arni, Humble Scribe"
 1,"Arni, Renowned Champion"
 1,Artifist Acumen
+1,"Ashad, the Lone Cyberman"
 1,Ashling the Pilgrim
+1,Ashnod the Uncaring
 1,Assault Drone
 1,Assault Strobe
 1,Astute Terraformer
@@ -39,6 +44,7 @@ Quantity,Name
 1,Bard the Bowman
 1,Battle Brawler
 3,Battle-Scarred Survivalist
+1,"Be'lakor, the Dark Master"
 2,"Beckett Mariner, Impetuous Ensign"
 1,Bellows Lizard
 2,"Bifur, Melodic Rider"
@@ -64,6 +70,7 @@ Quantity,Name
 2,Boughside Wanderers
 1,Bow of Nylea
 1,"Brad Boimler, Eager Ensign"
+1,Breaking // Entering
 1,Brion Stoutarm
 1,Bubbling Cauldron
 1,Budding Insurgent
@@ -145,9 +152,11 @@ Quantity,Name
 2,Disperse
 1,Disrupting Scepter
 2,Divination
+1,"Doctor Doom, King of Latveria"
 2,Dominion Assault Force
 1,Dominion Infiltration
 1,Dominion Supervisor
+1,"Don Andres, the Renegade"
 2,"Dori, Bearer of Friends"
 1,DOT-7 Repair Squad
 1,"Down, Down to Goblin-town"
@@ -173,6 +182,7 @@ Quantity,Name
 1,Dwarven Provisioner
 1,Dwarven Shortsword
 1,Eardrum Rattler
+1,Elemental Augury
 1,Elven Raft-Steerer
 1,Elvenking's Halls
 3,Elvenking's Harper
@@ -214,9 +224,9 @@ Quantity,Name
 1,Furnace Whelp
 1,Fusion Elemental
 1,Galvanic Blast
-1,"Gandalf, Goblins' Bane // Flameshape"
 1,"Gandalf, Spark Starter"
 2,"Gandalf, Wandering Wizard"
+1,"Garza Zol, Plague Queen"
 1,Gaseous Anomaly
 1,Geier Reach Sanitarium
 1,Genesis Effect
@@ -300,6 +310,7 @@ Quantity,Name
 1,Jared Carthalion
 1,"Jared Carthalion, True Heir"
 1,Jazal Goldmane
+1,"Jeleva, Nephalia's Scourge"
 1,"Jenson Carthalion, Druid Exile"
 1,"Jett Reno, Problem Solver"
 1,"Jiang Yanggu, Alone"
@@ -338,6 +349,8 @@ Quantity,Name
 1,Madcap Skills
 1,Maelstrom Archangel
 1,Maelstrom Nexus
+1,Maestros Ascendancy
+1,Maestros Diabolist
 1,Maestros Initiate
 4,Magma Jet
 1,Magma Spray
@@ -370,6 +383,7 @@ Quantity,Name
 1,Mirkwood Nurturer
 1,"Mishra, Artificer Prodigy"
 1,"Mishra, Eminent One"
+1,Missy
 1,Mob Rule
 1,Mobilized District
 1,"Moira, Urborg Haunt"
@@ -390,7 +404,10 @@ Quantity,Name
 1,"Nethroi, Apex of Death"
 2,Nezumi Cutthroat
 2,Nezumi Informant
-2,Nightscape Familiar
+1,Nicol Bolas
+1,"Nicol Bolas, Planeswalker"
+1,"Nicol Bolas, the Deceiver"
+3,Nightscape Familiar
 2,No Admittance
 4,Nomad Outpost
 2,"Nori, Teller of Tales"
@@ -413,6 +430,7 @@ Quantity,Name
 1,Orzhov Locket
 1,Orzhov Signet
 1,Outland Colossus
+1,"Parnesse, the Subtle Brush"
 1,Path to the World Tree
 1,Perfected Theory
 3,Perils of the Past
@@ -439,6 +457,7 @@ Quantity,Name
 1,Precise Redaction
 3,Predictive Preparations
 1,Primeval Spawn
+1,Prince of Thralls
 1,"Professor Zei, Anthropologist"
 1,Protege's Awakening
 1,Psychic Barrier
@@ -470,6 +489,7 @@ Quantity,Name
 4,Risa
 1,"Rith, Liberated Primeval"
 2,"Roads Go Ever, Ever On"
+1,"Rograkh, Son of Rohgahh"
 1,Romulus
 1,Room of Refuge
 1,Rootborn Defenses
@@ -488,13 +508,14 @@ Quantity,Name
 1,Sarkhan's Rage
 1,Sarkhan's Triumph
 2,Satyr Grovedancer
-1,"Sauron, Lord of the Rings"
+2,"Sauron, Lord of the Rings"
 1,Scion of Ugin
 1,Scourge Servant
 1,Screamreach Brawler
 1,Screeching Soulbreaker
 1,Searing Spear
 1,Seaside Citadel
+1,"Sedris, the Traitor King"
 1,"Sela, Tal Shiar Paradox"
 2,Selesnya Charm
 2,Selesnya Guildgate
@@ -565,7 +586,7 @@ Quantity,Name
 1,"Tenza, Godo's Maul"
 1,Terminal Agony
 2,Test of Identity
-1,Test of Priorities
+2,Test of Priorities
 1,Tethermage's Advantage
 1,"Tetsuko Umezawa, Fugitive"
 1,"Tetsuko Umezawa, Pursuer"
@@ -574,8 +595,11 @@ Quantity,Name
 1,The Caretaker
 1,The Circle of Loyalty
 1,The Eagles Are Coming!
+1,The Horus Heresy
 1,The Measure of a Man
 1,The Naked Time
+1,The Rani
+1,The Valeyard
 1,Theoretical Necromancer
 2,Theorix Annex
 1,Theorix Metamage // Omit Variables
@@ -622,6 +646,7 @@ Quantity,Name
 2,Unflinching Courage
 1,Unite the Coalition
 1,Unruly Catapult
+1,"Unscythe, Killer of Kings"
 4,Unsummon
 1,"V'Ger, the Intruder"
 1,"Vash, Freelance Archaeologist"
@@ -631,6 +656,7 @@ Quantity,Name
 1,"Verrak, Warped Sengir"
 1,Vexing Drone
 2,Vigorbloom Charm
+1,Village Rites
 4,Virus Beetle
 2,Void Extrapolator // Omit Variables
 1,Volcanic Dragon

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "recorded_on": "2026-11-30",
+  "source_archive": "Real_Life_Collection-11-29-2026.zip",
+  "source_archive_sha256": "bcbe5a19e403e4d2053ee8f94ac2f1abb209df9493e1dcba180d1d735fe11680",
+  "deck": "Xander_EDH_IRL.csv",
+  "added": {
+    "Gandalf, Goblins' Bane // Flameshape": 1
+  },
+  "removed": {
+    "Test of Priorities": 1
+  },
+  "previous_git_blob_sha": "3dcbbae7f369f35cbd1a28c025ff72dfd74fa2d5",
+  "current_git_blob_sha": "77af3a78acab564900fe5390e07977297ff46520",
+  "other_four_unchanged": true,
+  "previous_published_available_names": 670,
+  "reconciled_available_names": 669,
+  "notes": "Source synchronization, not a newly proposed upgrade."
+}
