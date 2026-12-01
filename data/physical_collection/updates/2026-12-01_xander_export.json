@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-01",
+  "owner_confirmed": true,
+  "source_filename": "cory's_irl lord xander edh.csv",
+  "source_sha256": "6b7ee7126d5cce9deac4a65a3fc0bbf6593cad6419f81495e8bf1171d10faed8",
+  "previous_git_blob_sha": "77af3a78acab564900fe5390e07977297ff46520",
+  "current_git_blob_sha": "ab990d2b2b10b14d074170e17a28afd4d9caa9e5",
+  "added": {
+    "Anhelo, the Painter": 1,
+    "Archaeomancer": 1,
+    "Breaking // Entering": 1,
+    "Cormela, Glamour Thief": 1,
+    "Fake Your Own Death": 1,
+    "Gollum, Riddle Master": 1,
+    "Kardur, Doomscourge": 1,
+    "Maestros Ascendancy": 1,
+    "Marchesa, the Black Rose": 1,
+    "Nightscape Familiar": 1,
+    "Supernatural Stamina": 1,
+    "Test of Priorities": 1,
+    "Village Rites": 1,
+    "Worn Powerstone": 1
+  },
+  "removed": {
+    "Aetherize": 1,
+    "Crawlspace": 1,
+    "Gandalf, Goblins' Bane // Flameshape": 1,
+    "Gerrard's Hourglass Pendant": 1,
+    "Guttersnipe": 1,
+    "Jace, Memory Adept": 1,
+    "Marchesa, Dealer of Death": 1,
+    "Mind Funeral": 1,
+    "Nicol Bolas, God-Pharaoh": 1,
+    "Sauron, the Dark Lord": 1,
+    "Sign in Blood": 1,
+    "Solemn Simulacrum": 1,
+    "Thought Scour": 1,
+    "Vraska's Final Mercy": 1
+  },
+  "main_deck_size": 100,
+  "companion": "Lutri, the Spellchaser",
+  "notes": "Exact owner-submitted list; 14 swaps relative to November 30 source. No additional suggested changes adopted."
+}

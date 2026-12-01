@@ -1,5 +1,23 @@
 # Physical Magic collection — live status
 
+**As of December 1, 2026:** [authoritative inventory](2026-12-01/Every_Card_we_own_IRL.csv), [manifest](2026-12-01/manifest.json), [reconciliation](updates/2026-12-01_collection_reconciliation.json), [available pool](current_available.csv), [live status](current_status.json).
+
+| Metric | Nov 30 published (five decks) | Dec 1 |
+| --- | ---: | ---: |
+| Owned copies | 1,617 | **1,630** |
+| Distinct names | 934 | **944** |
+| Active deck slots | 461 | 521 |
+| Physical reserved | 452 | **512** |
+| Pending Mono-Red proxies | 9 | **9** |
+| Available copies | 1,165 | **1,118** |
+| Available names | 696 | **695** |
+
+13 additional copies, 10 new names, zero removals. Latest [Nov 30 six-deck archive](2026-11-30/decks/manifest.json) adds Mono-Black Infect Control, 60/60 owned; no sideboard reserved. [Dec 1 Xander export](2026-12-01/Cory_s_IRL_Lord_Xander_EDH.csv) supersedes its prior source with 14 owner-confirmed swaps. Remaining five decks match the Nov 30 archive. Lutri remains a separate local companion. No recommended future changes adopted. Historical Oracle catalogue remains dated Nov 8; separate exact-Grixis tracker not updated.
+
+Current audit: `python3 scripts/audit_physical_collection_2026_12_01.py --check`; historic audits use frozen live-state copies.
+
+## Previous published state (historical)
+
 **As of November 30, 2026:** [authoritative inventory](2026-11-30/Every_Card_we_own_IRL.csv), [manifest](2026-11-30/manifest.json), [reconciliation](updates/2026-11-30_collection_reconciliation.json), [current available pool](current_available.csv), [live status](current_status.json).
 
 | Metric | Nov 29 reconciled | Nov 30 |

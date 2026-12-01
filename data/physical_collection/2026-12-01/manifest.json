@@ -1,0 +1,23 @@
+{
+  "schema": "mtg-physical-collection/v4",
+  "as_of_date": "2026-12-01",
+  "source_inventory_filename": "every_card we own irl (7).csv",
+  "source_inventory_sha256": "abff8bdc66d6ccba75ac8858911f820c36885bad95f7f8f1bf69516ea3c8d15c",
+  "file_sha256": {
+    "Every_Card_we_own_IRL.csv": "abff8bdc66d6ccba75ac8858911f820c36885bad95f7f8f1bf69516ea3c8d15c",
+    "Cory_s_IRL_Lord_Xander_EDH.csv": "6b7ee7126d5cce9deac4a65a3fc0bbf6593cad6419f81495e8bf1171d10faed8"
+  },
+  "source_deck_archive_filename": "Real_Life_Collection-11-30-2026.zip",
+  "source_deck_archive_sha256": "75108fac71b9f8dbd9f4cb76245ef0f039015bf7510533b6d08d40232fae3967",
+  "deck_source_manifest": "data/physical_collection/2026-11-30/decks/manifest.json",
+  "xander_override": "data/physical_collection/2026-12-01/Cory_s_IRL_Lord_Xander_EDH.csv",
+  "owned_copies": 1630,
+  "owned_names": 944,
+  "deck_slots_including_companion": 521,
+  "physical_reserved": 512,
+  "proxies_pending": 9,
+  "available_copies": 1118,
+  "available_names": 695,
+  "previous_immutable_snapshot": "2026-11-30",
+  "reconciliation_event": "data/physical_collection/updates/2026-12-01_collection_reconciliation.json"
+}

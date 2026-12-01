@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "recorded_on": "2026-12-01",
+  "source_archive": "Real_Life_Collection-11-30-2026.zip",
+  "source_archive_sha256": "75108fac71b9f8dbd9f4cb76245ef0f039015bf7510533b6d08d40232fae3967",
+  "source_deck": "data/physical_collection/2026-11-30/decks/Mono_Black_Infect_Control.csv",
+  "source_sha256": "0da14d8cd962f1c277d760a9b953a65ee724184e7670e4d768cf2e2c59fcbee4",
+  "physical_cards_reserved": 60,
+  "sideboard_reserved": 0,
+  "deck": "Mono-Black Infect Control",
+  "format": "Pauper",
+  "notes": "Distinct deck from previously dismantled Mono-Black Devotion."
+}

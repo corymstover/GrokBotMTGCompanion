@@ -10,8 +10,10 @@ from audit_physical_collection_2026_11_23 import read_csv, available_csv
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data" / "physical_collection"
 
+FROZEN = BASE / "2026-11-30" / "live_state"
+
 def verify(write=False):
-    state = json.loads((BASE / "current_status.json").read_text())
+    state = json.loads((FROZEN / "current_status.json").read_text())
     snap = BASE / "2026-11-30"
     manifest = json.loads((snap / "manifest.json").read_text())
     assert state["as_of_date"] == manifest["as_of_date"] == "2026-11-30"
@@ -31,12 +33,12 @@ def verify(write=False):
     for n, src in dm["source_deck_mapping"].items():
         archived = (deck_manifest_path.parent / src).read_bytes()
         assert hashlib.sha256(archived).hexdigest() == dm["file_sha256"][src]
-        path = BASE / "current_decks" / n
+        path = FROZEN / "current_decks" / n
         assert path.read_bytes() == archived
         counts = read_csv(path)
         assert sum(counts.values()) == dm["deck_counts"][n]
         total.update(counts)
-    xander = read_csv(BASE / "current_decks" / "Xander_EDH_IRL.csv")
+    xander = read_csv(FROZEN / "current_decks" / "Xander_EDH_IRL.csv")
     assert xander["Lord Xander, the Collector"] == xander["Lutri, the Spellchaser"] == 1
     assert sum(xander.values()) == 101
     assert xander["Gandalf, Goblins' Bane // Flameshape"] == 1 and not xander["Test of Priorities"]
@@ -53,7 +55,7 @@ def verify(write=False):
     assert (sum((prior-total).values()), len(prior-total)) == (1136, 669)
     assert (state["owned_cards"], state["owned_distinct_names"], state["available_cards"], state["available_distinct_names"]) == (1617, 934, 1165, 696)
     expected = available_csv(pool, owned)
-    path = BASE / "current_available.csv"
+    path = FROZEN / "current_available.csv"
     if write:
         path.write_bytes(expected)
     else:
