@@ -194,6 +194,21 @@ class December1CollectionTests(unittest.TestCase):
 
 
 class December4CollectionTests(unittest.TestCase):
+    def test_december_4_pre_upgrade_state_preserved(self):
+        from audit_physical_collection_2026_12_04 import verify, BASE
+        with redirect_stdout(io.StringIO()):
+            result = verify(state_dir=BASE / "2026-12-04" / "live_state_before_xander_upgrade")
+        self.assertEqual((result["owned"], result["available"], result["incoming_proxies"]), (1657, 1136, 0))
+
+    def test_owner_approved_xander_exact_source(self):
+        state = json.loads((BASE / "current_status.json").read_text())
+        event = json.loads((ROOT / state["xander_current_deck_update_event"]).read_text())
+        self.assertEqual(event["source_git_blob_sha"], "62242d46d71b9fbd811e99f33f784e4c5dfdf269")
+        self.assertEqual((ROOT / event["source"]).read_bytes(), (BASE / "current_decks" / "Xander_EDH_IRL.csv").read_bytes())
+        self.assertEqual(len(event["added"]), 9)
+        self.assertEqual(len(event["removed"]), 9)
+        self.assertIn("Karlach, Fury of Avernus", event["added"])
+
     def test_current_december_4_reconciliation(self):
         from audit_physical_collection_2026_12_04 import verify
         with redirect_stdout(io.StringIO()):

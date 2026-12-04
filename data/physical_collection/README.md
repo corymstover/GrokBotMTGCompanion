@@ -1,6 +1,6 @@
 # Physical Magic collection — live status
 
-**As of December 4, 2026:** [authoritative inventory](2026-12-04/Every_Card_we_own_IRL.csv), [manifest](2026-12-04/manifest.json), [reconciliation](updates/2026-12-04_collection_reconciliation.json), [December 3 six-deck archive](2026-12-03/decks/manifest.json), [available pool](current_available.csv), [live status](current_status.json).
+**As of December 4, 2026:** [authoritative inventory](2026-12-04/Every_Card_we_own_IRL.csv), [manifest](2026-12-04/manifest.json), [reconciliation](updates/2026-12-04_collection_reconciliation.json), [December 3 six-deck archive](2026-12-03/decks/manifest.json) with [December 4 owner-approved Xander override](2026-12-04/Cory_s_IRL_Lord_Xander_EDH_approved.csv), [available pool](current_available.csv), [live status](current_status.json).
 
 | Metric | Dec 1 published | Dec 4 |
 | --- | ---: | ---: |
@@ -12,7 +12,7 @@
 | Available copies | 1,118 | **1,136** |
 | Available names | 695 | **712** |
 
-27 additional copies, 18 new names, zero removals. All six decks are physically covered simultaneously. Xander's supplied December 3 export replaces Dismal Backwater with Grixis Panorama; other five decks byte-identical. Lutri is a separate local Rule 0 companion. No recommended swaps adopted; no sideboards supplied. No new Oracle catalogue or exact-Grixis tracker refresh. Current check: `python3 scripts/audit_physical_collection_2026_12_04.py --check`.
+27 additional copies, 18 new names, zero removals. All six decks are physically covered simultaneously. Xander's December 4 owner-confirmed nine-swap upgrade is now live ([exact approval and reconciliation](updates/2026-12-04_xander_owner_approved_upgrade.json)). Mindcrank, Maddening Cacophony, Deadly Rollick, Diabolic Revelation, Gandalf, Marchesa, Karlach, Thought Scour and Oscorp Industries are reserved; the nine removed cards return to the available pool. The five other decks are byte-identical. Lutri is a separate local Rule 0 companion. No sideboards supplied. The earlier same-day live state is frozen under [live_state_before_xander_upgrade](2026-12-04/live_state_before_xander_upgrade/). No new Oracle catalogue or exact-Grixis tracker refresh. Current check: `python3 scripts/audit_physical_collection_2026_12_04.py --check`.
 
 ## Current decks
 

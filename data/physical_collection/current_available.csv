@@ -20,7 +20,7 @@ Quantity,Name
 2,Arcane Amphisbaena
 1,Arcane Sanctum
 3,Arcane Signet
-3,Archaeomancer
+4,Archaeomancer
 1,"Archelos, Lagoon Mystic"
 1,"Arni, Humble Scribe"
 1,"Arni, Renowned Champion"
@@ -69,6 +69,7 @@ Quantity,Name
 2,Boughside Wanderers
 1,Bow of Nylea
 1,"Brad Boimler, Eager Ensign"
+1,Breaking // Entering
 1,Brion Stoutarm
 1,Bubbling Cauldron
 1,Budding Insurgent
@@ -135,7 +136,6 @@ Quantity,Name
 3,Dathon and Picard at El-Adrel
 1,"Davros, Dalek Creator"
 1,Day of Destiny
-1,Deadly Rollick
 1,Decanter of Endless Water
 1,Deep Space 9
 1,Deep Space Scan
@@ -145,7 +145,6 @@ Quantity,Name
 3,Desecration Demon
 1,Desperate Futurescribe
 1,Destroy the Evidence
-1,Diabolic Revelation
 2,Dimir Guildgate
 2,Dimir Keyrune
 1,Dimir Locket
@@ -199,6 +198,7 @@ Quantity,Name
 2,Experiment One
 3,Explosive Vegetation
 1,Faeburrow Elder
+1,Fake Your Own Death
 1,Fallaji Wayfarer
 1,Fatehold Annex
 1,Fatehold Chronologist // Peer Review
@@ -226,7 +226,6 @@ Quantity,Name
 1,Furnace Whelp
 1,Fusion Elemental
 1,Galvanic Blast
-1,"Gandalf, Goblins' Bane // Flameshape"
 1,"Gandalf, Spark Starter"
 2,"Gandalf, Wandering Wizard"
 1,"Garza Zol, Plague Queen"
@@ -249,6 +248,7 @@ Quantity,Name
 1,Goblinslide
 1,Golgari Cluestone
 1,"Gollum, Patient Plotter"
+1,"Gollum, Riddle Master"
 1,"Gollum, Silent Slinker // Meager Meal"
 1,Goro-Goro and Satoru
 1,Graft Surgeon
@@ -325,7 +325,6 @@ Quantity,Name
 1,"Josu Vess, Lich Knight"
 1,Jungle Shrine
 2,"Kai Winn, Faithless Leader"
-1,"Karlach, Fury of Avernus"
 1,Key to the Side-Door
 2,Khaaaaaaaaaaaannn!
 1,"Kirk, Commanding Officer"
@@ -355,9 +354,9 @@ Quantity,Name
 1,"Lwaxana Troi, Charming Guest"
 1,"Lynde, Cheerful Tormentor"
 1,Madcap Skills
-1,Maddening Cacophony
 1,Maelstrom Archangel
 1,Maelstrom Nexus
+1,Maestros Ascendancy
 1,Maestros Diabolist
 1,Maestros Initiate
 4,Magma Jet
@@ -368,7 +367,6 @@ Quantity,Name
 1,Make It So
 1,Mana Cannons
 1,Manalith
-1,"Marchesa, Dealer of Death"
 1,Mardu Banner
 1,Mardu Hateblade
 1,Mardu Scout
@@ -384,7 +382,6 @@ Quantity,Name
 4,Mind Rot
 4,Mind Sculpt
 1,Mind Stone
-1,Mindcrank
 1,Mindseeker Oculus
 1,"Mirko Vosk, Mind Drinker"
 1,Mirkwood Bats
@@ -444,7 +441,6 @@ Quantity,Name
 1,"Ori, Keeper of Songs"
 1,Orzhov Locket
 1,Orzhov Signet
-1,Oscorp Industries
 1,Outland Colossus
 1,"Parnesse, the Subtle Brush"
 1,Path to the World Tree
@@ -572,6 +568,7 @@ Quantity,Name
 4,Starfleet Spanner Jockey
 1,Stern Mentor
 1,Stingerquill Voxmancer // Vicious Verse
+1,Stir Up Trouble
 1,Stone by Sunlight
 3,Stony-Voiced Goblins
 1,Stormrider Rig
@@ -585,6 +582,7 @@ Quantity,Name
 1,Suus Mahna Practitioner
 5,Swamp
 1,Swift Warkite
+1,Swiftwater Cliffs
 1,Sword of the Chosen
 1,Sylvan Reclamation
 1,"Sylvia Tilly, Joy of Discovery"
@@ -621,7 +619,7 @@ Quantity,Name
 1,Theorix Metamage // Omit Variables
 1,There's Coffee in that Nebula
 1,Thorin Oakenshield
-5,Thought Scour
+4,Thought Scour
 1,"Thranduil, the Elvenking"
 2,Thranduil's Decree
 1,Thraximundar
@@ -643,6 +641,7 @@ Quantity,Name
 1,Traitorous Instinct
 1,Transguild Courier
 1,Transmogrant Altar
+1,Traumatize
 1,Traveler's Amulet
 1,"Traxos, Academy Guardian"
 1,"Traxos, Scourge Eternal"
@@ -697,6 +696,7 @@ Quantity,Name
 1,Wildfire Cerberus
 1,Wind-Scarred Crag
 1,"Winter, Team Player"
+1,"Winter, Tormented Loner"
 1,Wizard's Staff
 1,Wood Elves
 1,Woodland Weavemaster
