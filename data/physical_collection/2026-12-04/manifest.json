@@ -1,0 +1,21 @@
+{
+  "schema": "mtg-physical-collection/v4",
+  "as_of_date": "2026-12-04",
+  "source_inventory_filename": "every_card we own irl (10).csv",
+  "source_inventory_sha256": "d69bcc64363690545a63bd23138067b7e6acb0067ea934a21555085f26c149d2",
+  "file_sha256": {
+    "Every_Card_we_own_IRL.csv": "d69bcc64363690545a63bd23138067b7e6acb0067ea934a21555085f26c149d2"
+  },
+  "source_deck_archive_filename": "Real_Life_Collection-12-3-2026.zip",
+  "source_deck_archive_sha256": "2c55f6d2a3c80f786e44e9835a804d021f42e44f82c568ed0facc7bfd61cabf0",
+  "deck_source_manifest": "data/physical_collection/2026-12-03/decks/manifest.json",
+  "owned_copies": 1657,
+  "owned_names": 962,
+  "deck_slots_including_companion": 521,
+  "physical_reserved": 521,
+  "proxies_pending": 0,
+  "available_copies": 1136,
+  "available_names": 712,
+  "previous_immutable_snapshot": "2026-12-01",
+  "reconciliation_event": "data/physical_collection/updates/2026-12-04_collection_reconciliation.json"
+}

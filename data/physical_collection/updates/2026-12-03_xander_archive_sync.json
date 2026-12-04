@@ -1,0 +1,18 @@
+{
+  "schema": "mtg-physical-deck-sync/v1",
+  "as_of_date": "2026-12-03",
+  "source_archive": "Real_Life_Collection-12-3-2026.zip",
+  "source_archive_sha256": "2c55f6d2a3c80f786e44e9835a804d021f42e44f82c568ed0facc7bfd61cabf0",
+  "source": "data/physical_collection/2026-12-03/decks/Cory_s_IRL_Lord_Xander_EDH.csv",
+  "current_deck": "data/physical_collection/current_decks/Xander_EDH_IRL.csv",
+  "added": {
+    "Grixis Panorama": 1
+  },
+  "removed": {
+    "Dismal Backwater": 1
+  },
+  "main_deck_cards_including_commander": 100,
+  "companion": "Lutri, the Spellchaser",
+  "source_sha256": "65d290afc5529ae6746e3018b7a4b20f3bda67c7a2a61d406b8435978da2c19a",
+  "notes": "Owner supplied exact export, not a recommended swap."
+}

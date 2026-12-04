@@ -1,5 +1,6 @@
 Quantity,Name
 3,A Good Day to Die
+1,Abaddon the Despoiler
 1,Abundant Growth
 1,Abzan Charm
 2,Academic Ascent
@@ -85,6 +86,7 @@ Quantity,Name
 1,Captain's Call
 2,Captain's Tutelage
 1,Cascading Cataracts
+1,Castle Sengir
 1,"Cecily, Haunted Mage"
 1,Cetacean Ops
 2,Cha'DIch Investigator
@@ -113,8 +115,9 @@ Quantity,Name
 2,Consider the Prime Directive
 2,Cornered by Black Mages
 4,Corrupt
-1,Crawlspace
+2,Crawlspace
 1,"Crosis, the Purger"
+1,Crosis's Catacombs
 1,Crucible of Fire
 1,Crude Bent Blade
 1,Crusader of Odric
@@ -132,6 +135,7 @@ Quantity,Name
 3,Dathon and Picard at El-Adrel
 1,"Davros, Dalek Creator"
 1,Day of Destiny
+1,Deadly Rollick
 1,Decanter of Endless Water
 1,Deep Space 9
 1,Deep Space Scan
@@ -141,10 +145,12 @@ Quantity,Name
 3,Desecration Demon
 1,Desperate Futurescribe
 1,Destroy the Evidence
+1,Diabolic Revelation
 2,Dimir Guildgate
 2,Dimir Keyrune
 1,Dimir Locket
 1,Dimir Signet
+1,Dismal Backwater
 1,Dispel
 2,Disperse
 1,Disrupting Scepter
@@ -205,6 +211,7 @@ Quantity,Name
 2,Firemane Avenger
 3,First Contact
 4,Flames of the Firebrand
+1,Flawless Maneuver
 1,Fleetfeather Sandals
 1,Fleshbag Marauder
 4,Fleshless Gladiator
@@ -231,6 +238,7 @@ Quantity,Name
 1,Geyadrone Dihada
 1,Ghirapur Gearcrafter
 1,Ghitu Encampment
+1,Gift of Immortality
 1,Glint-Eye Nephilim
 1,Gnashing of Teeth
 1,Goblin Electromancer
@@ -254,7 +262,6 @@ Quantity,Name
 1,Grim Repriser
 2,Grixis Battlemage
 1,Grixis Illusionist
-1,Grixis Panorama
 1,Grixis Slavedriver
 1,Growth Spiral
 1,Gruul Keyrune
@@ -284,6 +291,7 @@ Quantity,Name
 1,Ichor Rats
 2,Icy Reception
 1,"Illuna, Apex of Wishes"
+1,In the Darkness Bind Them
 1,"Inalla, Archmage Ritualist"
 1,Indulgent Tormentor
 1,Infectious Horror
@@ -317,6 +325,7 @@ Quantity,Name
 1,"Josu Vess, Lich Knight"
 1,Jungle Shrine
 2,"Kai Winn, Faithless Leader"
+1,"Karlach, Fury of Avernus"
 1,Key to the Side-Door
 2,Khaaaaaaaaaaaannn!
 1,"Kirk, Commanding Officer"
@@ -327,6 +336,7 @@ Quantity,Name
 1,"Kothophed, Soul Hoarder"
 1,Krenko's Enforcer
 1,Krosan Verge
+1,Krovikan Elementalist
 1,"Kuja, Genome Sorcerer // Trance Kuja, Fate Defied"
 1,Kusari-Gama
 1,Lake-town
@@ -345,6 +355,7 @@ Quantity,Name
 1,"Lwaxana Troi, Charming Guest"
 1,"Lynde, Cheerful Tormentor"
 1,Madcap Skills
+1,Maddening Cacophony
 1,Maelstrom Archangel
 1,Maelstrom Nexus
 1,Maestros Diabolist
@@ -373,6 +384,7 @@ Quantity,Name
 4,Mind Rot
 4,Mind Sculpt
 1,Mind Stone
+1,Mindcrank
 1,Mindseeker Oculus
 1,"Mirko Vosk, Mind Drinker"
 1,Mirkwood Bats
@@ -400,6 +412,7 @@ Quantity,Name
 2,"Neelix, Moral Support"
 1,"Nekusar, the Mindrazer"
 1,"Nethroi, Apex of Death"
+1,"Nezahal, Primal Tide"
 2,Nezumi Cutthroat
 2,Nezumi Informant
 1,Nicol Bolas
@@ -407,6 +420,7 @@ Quantity,Name
 1,"Nicol Bolas, Planeswalker"
 1,"Nicol Bolas, the Deceiver"
 1,Nightscape Apprentice
+1,Nightscape Battlemage
 2,Nightscape Familiar
 2,No Admittance
 4,Nomad Outpost
@@ -430,9 +444,11 @@ Quantity,Name
 1,"Ori, Keeper of Songs"
 1,Orzhov Locket
 1,Orzhov Signet
+1,Oscorp Industries
 1,Outland Colossus
 1,"Parnesse, the Subtle Brush"
 1,Path to the World Tree
+1,Pensive Professor
 1,Perfected Theory
 3,Perils of the Past
 1,Phantom General
@@ -674,6 +690,7 @@ Quantity,Name
 1,Wayfarer's Bauble
 1,Welder Automaton
 1,Whiplash Wordsmith // Vicious Verse
+1,"Wick, the Whorled Mind"
 4,Wight of Precinct Six
 2,Wild Ricochet
 1,Wilderland Scrounger

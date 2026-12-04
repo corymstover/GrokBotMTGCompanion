@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data" / "physical_collection"
 
 def verify(write=False):
-    state = json.loads((BASE / "current_status.json").read_text())
+    frozen = BASE / "2026-12-01" / "live_state"
+    state = json.loads((frozen / "current_status.json").read_text())
     snap = BASE / "2026-12-01"
     manifest = json.loads((snap / "manifest.json").read_text())
     assert state["as_of_date"] == manifest["as_of_date"] == "2026-12-01"
@@ -33,13 +34,13 @@ def verify(write=False):
     for n, src in dm["source_deck_mapping"].items():
         archived = (dm_path.parent / src).read_bytes()
         assert hashlib.sha256(archived).hexdigest() == dm["file_sha256"][src]
-        path = BASE / "current_decks" / n
+        path = frozen / "current_decks" / n
         expected = (ROOT / state["xander_current_deck_source"]).read_bytes() if n == "Xander_EDH_IRL.csv" else archived
         assert path.read_bytes() == expected
         counts = read_csv(path)
         assert sum(counts.values()) == dm["deck_counts"][n]
         total.update(counts)
-    xander = read_csv(BASE / "current_decks" / "Xander_EDH_IRL.csv")
+    xander = read_csv(frozen / "current_decks" / "Xander_EDH_IRL.csv")
     prior_xander = read_csv(dm_path.parent / dm["source_deck_mapping"]["Xander_EDH_IRL.csv"])
     xe = json.loads((ROOT / state["xander_current_deck_update_event"]).read_text())
     assert dict(xander-prior_xander) == xe["added"]
@@ -59,7 +60,7 @@ def verify(write=False):
     assert (sum(pool.values()), len(pool)) == (1118, 695)
     assert (state["owned_cards"], state["owned_distinct_names"], state["available_cards"], state["available_distinct_names"]) == (1630, 944, 1118, 695)
     expected = available_csv(pool, owned)
-    path = BASE / "current_available.csv"
+    path = frozen / "current_available.csv"
     if write:
         path.write_bytes(expected)
     else:

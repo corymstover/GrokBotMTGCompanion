@@ -73,6 +73,10 @@ def csv_bytes(counts: Counter[str]) -> bytes:
 
 
 def main(write: bool) -> None:
+    if CURRENT_STATUS.exists() and json.loads(CURRENT_STATUS.read_text(encoding="utf-8")).get("as_of_date") == "2026-12-04":
+        from audit_physical_collection_2026_12_04 import verify
+        verify(write=write)
+        return
     # A newer owner-confirmed snapshot supersedes only the current allocation,
     # not the immutable 2026-11-08 source records or their prior receipts.
     if CURRENT_STATUS.exists() and json.loads(CURRENT_STATUS.read_text(encoding="utf-8")).get("as_of_date") == "2026-12-01":

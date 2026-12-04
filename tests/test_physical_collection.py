@@ -193,5 +193,13 @@ class December1CollectionTests(unittest.TestCase):
         self.assertEqual((result["owned"], result["available"], result["available_names"], result["incoming_proxies"]), (1630, 1118, 695, 9))
 
 
+class December4CollectionTests(unittest.TestCase):
+    def test_current_december_4_reconciliation(self):
+        from audit_physical_collection_2026_12_04 import verify
+        with redirect_stdout(io.StringIO()):
+            result = verify()
+        self.assertEqual((result["owned"], result["available"], result["available_names"], result["incoming_proxies"]), (1657, 1136, 712, 0))
+
+
 if __name__ == "__main__":
     unittest.main()

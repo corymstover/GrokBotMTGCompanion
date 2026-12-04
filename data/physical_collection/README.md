@@ -1,5 +1,30 @@
 # Physical Magic collection — live status
 
+**As of December 4, 2026:** [authoritative inventory](2026-12-04/Every_Card_we_own_IRL.csv), [manifest](2026-12-04/manifest.json), [reconciliation](updates/2026-12-04_collection_reconciliation.json), [December 3 six-deck archive](2026-12-03/decks/manifest.json), [available pool](current_available.csv), [live status](current_status.json).
+
+| Metric | Dec 1 published | Dec 4 |
+| --- | ---: | ---: |
+| Owned copies | 1,630 | **1,657** |
+| Distinct names | 944 | **962** |
+| Active deck slots | 521 | 521 |
+| Physical reserved | 512 | **521** |
+| Pending proxies | 9 | **0** |
+| Available copies | 1,118 | **1,136** |
+| Available names | 695 | **712** |
+
+27 additional copies, 18 new names, zero removals. All six decks are physically covered simultaneously. Xander's supplied December 3 export replaces Dismal Backwater with Grixis Panorama; other five decks byte-identical. Lutri is a separate local Rule 0 companion. No recommended swaps adopted; no sideboards supplied. No new Oracle catalogue or exact-Grixis tracker refresh. Current check: `python3 scripts/audit_physical_collection_2026_12_04.py --check`.
+
+## Current decks
+
+- [Xander_EDH_IRL.csv](current_decks/Xander_EDH_IRL.csv) — 101 cards
+- [Dihada_EDH_IRL.csv](current_decks/Dihada_EDH_IRL.csv) — 100 cards
+- [Korvold_Jund_EDH_IRL.csv](current_decks/Korvold_Jund_EDH_IRL.csv) — 100 cards
+- [Locutus_Orzhov_Borg_EDH_IRL.csv](current_decks/Locutus_Orzhov_Borg_EDH_IRL.csv) — 100 cards
+- [MonoRed_Pauper_IRL.csv](current_decks/MonoRed_Pauper_IRL.csv) — 60 cards
+- [MonoBlack_Infect_Pauper_IRL.csv](current_decks/MonoBlack_Infect_Pauper_IRL.csv) — 60 cards
+
+## Previous published state (historical)
+
 **As of December 1, 2026:** [authoritative inventory](2026-12-01/Every_Card_we_own_IRL.csv), [manifest](2026-12-01/manifest.json), [reconciliation](updates/2026-12-01_collection_reconciliation.json), [available pool](current_available.csv), [live status](current_status.json).
 
 | Metric | Nov 30 published (five decks) | Dec 1 |
