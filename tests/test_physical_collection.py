@@ -213,7 +213,13 @@ class December4CollectionTests(unittest.TestCase):
         from audit_physical_collection_2026_12_04 import verify
         with redirect_stdout(io.StringIO()):
             result = verify()
-        self.assertEqual((result["owned"], result["available"], result["available_names"], result["incoming_proxies"]), (1657, 1136, 712, 0))
+        self.assertEqual((result["owned"], result["available"], result["available_names"], result["incoming_proxies"]), (1657, 1236, 758, 0))
+
+    def test_pre_borg_disassembly_state_preserved(self):
+        from audit_physical_collection_2026_12_04 import verify, BASE
+        with redirect_stdout(io.StringIO()):
+            result = verify(state_dir=BASE / "2026-12-04" / "live_state_before_borg_disassembly")
+        self.assertEqual((result["owned"], result["available"], result["available_names"]), (1657, 1136, 712))
 
 
 if __name__ == "__main__":

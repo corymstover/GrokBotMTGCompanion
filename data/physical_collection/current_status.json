@@ -7,12 +7,11 @@
   "source_archive_sha256": "2c55f6d2a3c80f786e44e9835a804d021f42e44f82c568ed0facc7bfd61cabf0",
   "superseded_inventory_archive": "Real_Life_Entire-Collection-11-23-2026.zip",
   "superseded_inventory_archive_sha256": "79d176872765309285b60dcfee546605a994b8ea4f27acfbebd1939cd715f04f",
-  "owner_confirmation": "December 4 uploaded inventory and owner-approved Xander CSV superseding the December 3 Xander export; other five decks retained from December 3 archive.",
+  "owner_confirmation": "December 4 owner approved Xander export and explicitly disassembled Orzhov Borg; other four active decks retained. Owner reports additional basic lands, quantities unspecified and excluded from recorded inventory totals.",
   "built_decks": [
     "Xander_EDH_IRL.csv",
     "Dihada_EDH_IRL.csv",
     "Korvold_Jund_EDH_IRL.csv",
-    "Locutus_Orzhov_Borg_EDH_IRL.csv",
     "MonoRed_Pauper_IRL.csv",
     "MonoBlack_Infect_Pauper_IRL.csv"
   ],
@@ -20,19 +19,18 @@
     "Xander_EDH_IRL.csv": "data/physical_collection/current_decks/Xander_EDH_IRL.csv",
     "Dihada_EDH_IRL.csv": "data/physical_collection/current_decks/Dihada_EDH_IRL.csv",
     "Korvold_Jund_EDH_IRL.csv": "data/physical_collection/current_decks/Korvold_Jund_EDH_IRL.csv",
-    "Locutus_Orzhov_Borg_EDH_IRL.csv": "data/physical_collection/current_decks/Locutus_Orzhov_Borg_EDH_IRL.csv",
     "MonoRed_Pauper_IRL.csv": "data/physical_collection/current_decks/MonoRed_Pauper_IRL.csv",
     "MonoBlack_Infect_Pauper_IRL.csv": "data/physical_collection/current_decks/MonoBlack_Infect_Pauper_IRL.csv"
   },
   "owned_cards": 1657,
   "owned_distinct_names": 962,
-  "deck_slots_including_xander_companion": 521,
-  "physical_deck_cards_reserved": 521,
-  "reserved_cards": 521,
+  "deck_slots_including_xander_companion": 421,
+  "physical_deck_cards_reserved": 421,
+  "reserved_cards": 421,
   "proxy_cards_pending": 0,
   "proxies_by_name": {},
-  "available_cards": 1136,
-  "available_distinct_names": 712,
+  "available_cards": 1236,
+  "available_distinct_names": 758,
   "current_available_pool": "data/physical_collection/current_available.csv",
   "xander_main_deck_cards_including_commander": 100,
   "xander_companion": "Lutri, the Spellchaser",
@@ -44,7 +42,8 @@
   "owned_card_oracle_catalogue_as_of": "2026-11-08",
   "owned_card_oracle_catalogue_is_current": false,
   "disassembled_built_decks": [
-    "MonoBlack_Pauper_IRL.csv"
+    "MonoBlack_Pauper_IRL.csv",
+    "Locutus_Orzhov_Borg_EDH_IRL.csv"
   ],
   "disassembly_event": "data/physical_collection/updates/2026-11-23_monoblack_devotion_disassembly.json",
   "reconciliation_event": "data/physical_collection/updates/2026-12-04_collection_reconciliation.json",
@@ -69,5 +68,10 @@
   "xander_current_deck_source": "data/physical_collection/2026-12-04/Cory_s_IRL_Lord_Xander_EDH_approved.csv",
   "monoblack_infect_build_event": "data/physical_collection/updates/2026-11-30_monoblack_infect_build.json",
   "xander_current_deck_source_sha256": "9c054653919052881dc45c3b85973eefbeedfb4d0b955d08f259e000f253b4be",
-  "available_pool_sha256": "0069f633675725c74a7f4800cc3bbacaa64822c2fdb8f628ca84b5ab29c66590"
+  "borg_disassembly_event": "data/physical_collection/updates/2026-12-04_borg_disassembly.json",
+  "basic_land_building_policy": {
+    "regular_basic_lands_unrestricted": true,
+    "unrecorded_additional_copies": true,
+    "exact_quantities": "unknown; master inventory not changed"
+  }
 }

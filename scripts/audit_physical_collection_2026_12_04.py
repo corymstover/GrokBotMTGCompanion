@@ -25,7 +25,13 @@ def verify(write=False, state_dir=BASE):
     dm_path = ROOT / state["source_deck_manifest"]
     dm = json.loads(dm_path.read_text())
     assert dm["source_archive_sha256"] == state["source_archive_sha256"]
-    assert set(dm["source_deck_mapping"]) == set(state["built_decks"])
+    retired = {"Locutus_Orzhov_Borg_EDH_IRL.csv"} if state.get("borg_disassembly_event") else set()
+    assert set(dm["source_deck_mapping"]) - retired == set(state["built_decks"])
+    if retired:
+        release = json.loads((ROOT / state["borg_disassembly_event"]).read_text())
+        assert release["deck"] in retired and release["deck"] in state["disassembled_built_decks"]
+        assert release["released_copies"] == 100
+        previous_pool = read_csv((ROOT / release["prior_live_state"]).parent / "current_available.csv")
     approved = state["xander_current_deck_last_confirmed"] == "2026-12-04"
     if approved:
         upgrade = json.loads((ROOT / state["xander_current_deck_update_event"]).read_text())
@@ -38,6 +44,11 @@ def verify(write=False, state_dir=BASE):
         archived = dm_path.parent / src
         live = state_dir / "current_decks" / name
         assert hashlib.sha256(archived.read_bytes()).hexdigest() == dm["file_sha256"][src]
+        if name in retired:
+            assert not live.exists()
+            assert dict(read_csv(archived)) == release["released_by_name"]
+            assert hashlib.sha1(b"blob " + str(len(archived.read_bytes())).encode() + b"\0" + archived.read_bytes()).hexdigest() == release["prior_git_blob_sha"]
+            continue
         expected = archived
         if approved and name == "Xander_EDH_IRL.csv":
             expected = ROOT / upgrade["source"]
@@ -62,21 +73,25 @@ def verify(write=False, state_dir=BASE):
         assert previous-xander == Counter({"Dismal Backwater": 1})
     assert xander["Lord Xander, the Collector"] == xander["Lutri, the Spellchaser"] == 1
     assert sum(xander.values()) == 101 and state["xander_companion_counted_outside_main_deck"]
-    assert len(state["built_decks"]) == 6 and sum(total.values()) == 521
+    reserved = 421 if retired else 521
+    assert len(state["built_decks"]) == (5 if retired else 6) and sum(total.values()) == reserved
     assert not total-owned and state["proxies_by_name"] == {} and state["proxy_cards_pending"] == 0
-    assert state["reserved_cards"] == state["physical_deck_cards_reserved"] == 521
+    assert state["reserved_cards"] == state["physical_deck_cards_reserved"] == reserved
     pool = owned-total
-    assert (sum(pool.values()), len(pool)) == (1136, 712)
-    assert (state["owned_cards"], state["owned_distinct_names"], state["available_cards"], state["available_distinct_names"]) == (1657, 962, 1136, 712)
+    expected_pool = (1236, 758) if retired else (1136, 712)
+    assert (sum(pool.values()), len(pool)) == expected_pool
+    if retired:
+        assert pool == previous_pool + Counter(release["released_by_name"])
+    assert (state["owned_cards"], state["owned_distinct_names"], state["available_cards"], state["available_distinct_names"]) == (1657, 962, *expected_pool)
     expected = available_csv(pool, owned)
-    if approved:
+    if approved and not retired:
         assert hashlib.sha256(expected).hexdigest() == upgrade["available_pool_sha256"] == state["available_pool_sha256"]
     path = state_dir / "current_available.csv"
     if write:
         path.write_bytes(expected)
     else:
         assert path.read_bytes() == expected
-    result = {"verified": True, "as_of_date": "2026-12-04", "owned": 1657, "distinct_owned": 962, "available": 1136, "available_names": 712, "physical_reserved": 521, "incoming_proxies": 0}
+    result = {"verified": True, "as_of_date": "2026-12-04", "owned": 1657, "distinct_owned": 962, "available": expected_pool[0], "available_names": expected_pool[1], "physical_reserved": reserved, "incoming_proxies": 0}
     print(json.dumps(result, sort_keys=True))
     return result
 

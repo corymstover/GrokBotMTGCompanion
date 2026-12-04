@@ -1,5 +1,29 @@
 # Physical Magic collection — live status
 
+**December 4, 2026 — Orzhov Borg disassembled.** [Owner-confirmed release](updates/2026-12-04_borg_disassembly.json), [available pool](current_available.csv), [live status](current_status.json), [authoritative inventory](2026-12-04/Every_Card_we_own_IRL.csv).
+
+| Metric | Before disassembly | Current |
+| --- | ---: | ---: |
+| Recorded owned copies | 1,657 | 1,657 |
+| Distinct names | 962 | 962 |
+| Active decks | 6 | 5 |
+| Reserved cards | 521 | 421 |
+| Available cards | 1,136 | 1,236 |
+| Available names | 712 | 758 |
+| Pending proxies | 0 | 0 |
+
+All 100 Borg cards returned to the pool, including 17 Plains and 16 Swamps. Historical deck source and exact pre-disassembly state preserved. All five other decklists unchanged. Owner reports extra regular basic lands of every color; unrestricted for deckbuilding, but exact new quantities not recorded. No hypothetical Grixis deck is reserved. Lutri remains separate local Rule 0 companion. Current audit: `python3 scripts/audit_physical_collection_2026_12_04.py --check`.
+
+## Active decks
+
+- [Xander_EDH_IRL.csv](current_decks/Xander_EDH_IRL.csv)
+- [Dihada_EDH_IRL.csv](current_decks/Dihada_EDH_IRL.csv)
+- [Korvold_Jund_EDH_IRL.csv](current_decks/Korvold_Jund_EDH_IRL.csv)
+- [MonoRed_Pauper_IRL.csv](current_decks/MonoRed_Pauper_IRL.csv)
+- [MonoBlack_Infect_Pauper_IRL.csv](current_decks/MonoBlack_Infect_Pauper_IRL.csv)
+
+## Historical pre-disassembly record
+
 **As of December 4, 2026:** [authoritative inventory](2026-12-04/Every_Card_we_own_IRL.csv), [manifest](2026-12-04/manifest.json), [reconciliation](updates/2026-12-04_collection_reconciliation.json), [December 3 six-deck archive](2026-12-03/decks/manifest.json) with [December 4 owner-approved Xander override](2026-12-04/Cory_s_IRL_Lord_Xander_EDH_approved.csv), [available pool](current_available.csv), [live status](current_status.json).
 
 | Metric | Dec 1 published | Dec 4 |
