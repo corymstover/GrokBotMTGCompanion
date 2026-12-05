@@ -1,0 +1,24 @@
+{
+  "schema": "mtg-physical-deck-update/v1",
+  "date": "2026-12-05",
+  "owner_confirmed": true,
+  "owner_confirmation": "Locked in",
+  "deck": "Xander_EDH_IRL.csv",
+  "source": "data/physical_collection/2026-12-05/Cory_s_IRL_Lord_Xander_EDH_approved.csv",
+  "source_provenance": "Reconstructed exactly from previous approved list and owner-confirmed one-for-one swap; not a new CSV upload.",
+  "source_sha256": "741ea7c1090966fedfb14c020b6b9a1a0ede43af496112274754648d147fb587",
+  "source_git_blob_sha": "e62de5c81d71e428623c86414909af8c5e1f1fcb",
+  "prior_source": "data/physical_collection/2026-12-05/live_state_before_xander_upgrade/current_decks/Xander_EDH_IRL.csv",
+  "prior_git_blob_sha": "967b7d8ba68ccbf95e9bd54aa20b610ac8ab014e",
+  "prior_live_state": "data/physical_collection/2026-12-05/live_state_before_xander_upgrade/current_status.json",
+  "added": {
+    "Maestros Charm": 1
+  },
+  "removed": {
+    "Izzet Charm": 1
+  },
+  "main_deck_size": 100,
+  "companion": "Lutri, the Spellchaser",
+  "other_decks_unchanged_within_this_revision": true,
+  "available_pool_sha256": "f08af7b884b3e741f2a135ba9b8f531ed7b28539c3ab8092128bd98b18407faa"
+}

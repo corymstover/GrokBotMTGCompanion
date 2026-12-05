@@ -1,5 +1,13 @@
 # Physical Magic collection — live status
 
+**December 5, 2026 — owner-confirmed Xander update.** [Master inventory](2026-12-05/Every_Card_we_own_IRL.csv) · [Exact approved Xander list](2026-12-05/Cory_s_IRL_Lord_Xander_EDH_approved.csv) · [Owner-confirmed swap](updates/2026-12-05_xander_owner_approved_upgrade.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
+
+Izzet Charm out, Maestros Charm in. 1,845 owned copies / 1,063 names; 521 reserved across six decks; 1,324 available copies / 782 names; zero pending proxies. Xander remains 100 + separate local Rule 0 Lutri companion. Both Izzet Charm copies now available, sole Maestros Charm reserved in Xander. All five other decks unchanged; Wick remains hypothetical.
+
+Audit: `python3 scripts/audit_physical_collection.py --check`. [Prior mail-update state](2026-12-05/live_state_before_xander_upgrade/).
+
+## Historical December 5 mail update
+
 **December 5, 2026 — mail update.** [Master inventory](2026-12-05/Every_Card_we_own_IRL.csv) · [Reconciliation](updates/2026-12-05_collection_reconciliation.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
 
 | Metric | December 4 evening | Current |

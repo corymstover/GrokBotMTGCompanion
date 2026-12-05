@@ -230,13 +230,23 @@ class December4CollectionTests(unittest.TestCase):
 
 
 class December5CollectionTests(unittest.TestCase):
-    def test_current_december_5_reconciliation(self):
+    def test_december_5_mail_reconciliation_preserved(self):
         from audit_physical_collection_2026_12_05 import verify
         with redirect_stdout(io.StringIO()):
             result = verify()
         self.assertEqual((result["owned"], result["distinct_owned"], result["available"],
                           result["available_names"], result["physical_reserved"], result["incoming_proxies"]),
                          (1845, 1063, 1324, 783, 521, 0))
+
+
+class December5XanderTests(unittest.TestCase):
+    def test_owner_confirmed_xander_swap(self):
+        from audit_physical_collection_2026_12_05_xander import verify
+        with redirect_stdout(io.StringIO()):
+            result = verify()
+        self.assertEqual((result["owned"], result["distinct_owned"], result["available"],
+                          result["available_names"], result["physical_reserved"], result["incoming_proxies"]),
+                         (1845, 1063, 1324, 782, 521, 0))
 
 
 if __name__ == "__main__":
