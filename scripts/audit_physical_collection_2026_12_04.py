@@ -10,7 +10,10 @@ from audit_physical_collection_2026_11_23 import read_csv, available_csv
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data" / "physical_collection"
 
-def verify(write=False, state_dir=BASE):
+def verify(write=False, state_dir=None):
+    if state_dir is None:
+        frozen = BASE / "2026-12-05" / "live_state_before_mail_update"
+        state_dir = frozen if frozen.exists() else BASE
     state = json.loads((state_dir / "current_status.json").read_text())
     if state.get("collection_revision") == "2026-12-04-evening":
         from audit_physical_collection_2026_12_04_evening import verify as verify_evening

@@ -210,7 +210,7 @@ class December4CollectionTests(unittest.TestCase):
         self.assertEqual(len(event["removed"]), 9)
         self.assertIn("Karlach, Fury of Avernus", event["added"])
 
-    def test_current_december_4_reconciliation(self):
+    def test_december_4_evening_reconciliation_preserved(self):
         from audit_physical_collection_2026_12_04 import verify
         with redirect_stdout(io.StringIO()):
             result = verify()
@@ -227,6 +227,16 @@ class December4CollectionTests(unittest.TestCase):
         with redirect_stdout(io.StringIO()):
             result = verify(state_dir=BASE / "2026-12-04" / "live_state_before_borg_disassembly")
         self.assertEqual((result["owned"], result["available"], result["available_names"]), (1657, 1136, 712))
+
+
+class December5CollectionTests(unittest.TestCase):
+    def test_current_december_5_reconciliation(self):
+        from audit_physical_collection_2026_12_05 import verify
+        with redirect_stdout(io.StringIO()):
+            result = verify()
+        self.assertEqual((result["owned"], result["distinct_owned"], result["available"],
+                          result["available_names"], result["physical_reserved"], result["incoming_proxies"]),
+                         (1845, 1063, 1324, 783, 521, 0))
 
 
 if __name__ == "__main__":

@@ -1,5 +1,23 @@
 # Physical Magic collection — live status
 
+**December 5, 2026 — mail update.** [Master inventory](2026-12-05/Every_Card_we_own_IRL.csv) · [Reconciliation](updates/2026-12-05_collection_reconciliation.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
+
+| Metric | December 4 evening | Current |
+| --- | ---: | ---: |
+| Owned copies | 1,833 | 1,845 |
+| Distinct names | 1,052 | 1,063 |
+| Active decks | 6 | 6 |
+| Reserved copies | 521 | 521 |
+| Available copies | 1,312 | 1,324 |
+| Available names | 772 | 783 |
+| Pending proxies | 0 | 0 |
+
+12 additional copies, 11 new names, no removals. All six active decklists remain byte-identical. No incoming Rat deck or suggested Wick swaps allocated; Borg remains disassembled. Lutri remains the separate local Rule 0 companion. Regular basic lands remain unrestricted for deckbuilding. No Oracle catalogue or separate exact-Grixis tracker refresh.
+
+Audit: `python3 scripts/audit_physical_collection.py --check`. Prior live state frozen under [December 5 pre-update snapshot](2026-12-05/live_state_before_mail_update/).
+
+## Historical December 4 evening record
+
 **December 4, 2026 — evening update.** [Master inventory](2026-12-04/evening_update/Every_Card_we_own_IRL.csv) · [Reconciliation](updates/2026-12-04_evening_collection_reconciliation.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
 
 | Metric | Before evening update | Current |
