@@ -2,7 +2,6 @@ Quantity,Name
 1,"Adriana, Captain of the Guard"
 1,"Alesha, Who Smiles at Death"
 1,Arcane Signet
-1,Arvad the Cursed
 1,"Astarion, the Decadent"
 1,"Aurelia, the Warleader"
 1,Austere Command
@@ -30,12 +29,12 @@ Quantity,Name
 1,Faithless Looting
 1,Fellwar Stone
 1,Flare of Fortitude
+1,Flawless Maneuver
 1,Foreboding Ruins
 1,"Garna, Bloodfist of Keld"
 1,"Garna, the Bloodflame"
 1,Generous Gift
 1,Gleaming Splendor
-1,Hammer of Purphoros
 1,Hazoret's Monument
 1,Hellrider
 1,Heroes' Podium
@@ -47,6 +46,7 @@ Quantity,Name
 1,"Krenko, Tin Street Kingpin"
 1,Legion's Initiative
 1,Meticulous Commons
+1,Mirkwood Bats
 1,Mirror of Galadriel
 1,Mortify
 5,Mountain
@@ -58,6 +58,7 @@ Quantity,Name
 1,"Odric, Lunarch Marshal"
 1,Oketra's Monument
 1,Orzhov Basilica
+1,Orzhov Signet
 1,Path to Exile
 1,"Piru, the Volatile"
 7,Plains
@@ -85,4 +86,3 @@ Quantity,Name
 1,Wear // Tear
 1,Windcrag Siege
 1,"Zeriam, Golden Wind"
-1,Zurgo Helmsmasher

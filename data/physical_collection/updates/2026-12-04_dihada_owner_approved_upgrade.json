@@ -1,0 +1,24 @@
+{
+  "schema": "mtg-physical-deck-update/v1",
+  "date": "2026-12-04",
+  "owner_confirmed": true,
+  "deck": "Dihada_EDH_IRL.csv",
+  "source": "data/physical_collection/2026-12-04/evening_update/Stefanie_s_Dihada_EDH_approved.csv",
+  "source_filename": "stefanie's_dihada edh irl.csv",
+  "source_sha256": "baa3269e70faa717088a7f92cb615ed41bf275eb79c6a660675c38c7e3fcc749",
+  "source_git_blob_sha": "3947bf9972ed14d7addceb6c80c2f98eff5e268a",
+  "prior_source": "data/physical_collection/2026-12-04/evening_update/decks/Stefanie_s_Dihada_EDH_IRL.csv",
+  "prior_git_blob_sha": "09b3bfc041bbda7612b75d5f14f0c27e1ee23ed5",
+  "added": {
+    "Flawless Maneuver": 1,
+    "Mirkwood Bats": 1,
+    "Orzhov Signet": 1
+  },
+  "removed": {
+    "Arvad the Cursed": 1,
+    "Hammer of Purphoros": 1,
+    "Zurgo Helmsmasher": 1
+  },
+  "main_deck_size": 100,
+  "other_decks_unchanged_within_this_revision": true
+}

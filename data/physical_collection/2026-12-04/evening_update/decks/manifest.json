@@ -1,0 +1,31 @@
+{
+  "schema": "mtg-physical-deck-archive/v1",
+  "as_of_date": "2026-12-04",
+  "source_archive": "Real_Life_Collection-12-4-2026.zip",
+  "source_archive_sha256": "a45bf347b1b70972e5f410390db78152908251bdf8e055c4b25c041f11b14739",
+  "source_deck_mapping": {
+    "Xander_EDH_IRL.csv": "Cory_s_IRL_Lord_Xander_EDH.csv",
+    "Dihada_EDH_IRL.csv": "Stefanie_s_Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv": "Stefanie_s_IRL_Jund_EDH.csv",
+    "MonoRed_Pauper_IRL.csv": "Mono_Red_Madness.csv",
+    "MonoBlack_Infect_Pauper_IRL.csv": "Mono_Black_Infect_Control.csv",
+    "Yshtola_EDH_IRL.csv": "Yshtola.csv"
+  },
+  "file_sha256": {
+    "Cory_s_IRL_Lord_Xander_EDH.csv": "9c054653919052881dc45c3b85973eefbeedfb4d0b955d08f259e000f253b4be",
+    "Stefanie_s_Dihada_EDH_IRL.csv": "dea39d66ead092f1ce24e3c7d7d84d889e65a42b27ef5ce962e0e19fbad84829",
+    "Stefanie_s_IRL_Jund_EDH.csv": "d8bdcd757ff19fc2d7a29b1224bd0818241bf8c1840e9e8f23b1934e2afa8673",
+    "Mono_Red_Madness.csv": "83678420bec0483c6ec49531c6bebb46dfe7233466a42278c3f2f5422c6f50f4",
+    "Mono_Black_Infect_Control.csv": "0da14d8cd962f1c277d760a9b953a65ee724184e7670e4d768cf2e2c59fcbee4",
+    "Yshtola.csv": "2d44bbaf026a595dcbd3ba47c6bdb58824801b53afd8057bcdd43e36304a3bec"
+  },
+  "deck_counts": {
+    "Xander_EDH_IRL.csv": 101,
+    "Dihada_EDH_IRL.csv": 100,
+    "Korvold_Jund_EDH_IRL.csv": 100,
+    "MonoRed_Pauper_IRL.csv": 60,
+    "MonoBlack_Infect_Pauper_IRL.csv": 60,
+    "Yshtola_EDH_IRL.csv": 100
+  },
+  "notes": "Exact six archive CSVs, with two later owner-confirmed overrides stored separately. Borg remains retired. Original ZIP hash recorded from upload; individual members preserved."
+}

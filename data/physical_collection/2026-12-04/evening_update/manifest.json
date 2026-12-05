@@ -1,0 +1,11 @@
+{
+  "as_of_date": "2026-12-04",
+  "revision": "evening",
+  "source_inventory_filename": "every_card we own irl (11).csv",
+  "source_inventory_sha256": "a3348917db7a0fe112bccbbefad8b8a659f6c73de278434192a5dac2a98bc9e2",
+  "source_archive_sha256": "a45bf347b1b70972e5f410390db78152908251bdf8e055c4b25c041f11b14739",
+  "owned_cards": 1833,
+  "owned_distinct_names": 1052,
+  "reconciliation_event": "data/physical_collection/updates/2026-12-04_evening_collection_reconciliation.json",
+  "source_deck_manifest": "data/physical_collection/2026-12-04/evening_update/decks/manifest.json"
+}

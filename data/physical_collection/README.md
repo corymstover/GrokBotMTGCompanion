@@ -1,5 +1,39 @@
 # Physical Magic collection — live status
 
+**December 4, 2026 — evening update.** [Master inventory](2026-12-04/evening_update/Every_Card_we_own_IRL.csv) · [Reconciliation](updates/2026-12-04_evening_collection_reconciliation.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
+
+| Metric | Before evening update | Current |
+| --- | ---: | ---: |
+| Owned copies | 1,657 | 1,833 |
+| Distinct names | 962 | 1,052 |
+| Active decks | 5 | 6 |
+| Reserved | 421 | 521 |
+| Available copies | 1,236 | 1,312 |
+| Available names | 758 | 772 |
+| Pending proxies | 0 | 0 |
+
+176 additional copies, 90 new names, no removals. Y'shtola assembled; Xander and Dihada updated from exact owner-approved CSVs. Korvold and both Pauper decks unchanged. Borg remains disassembled. Lutri is counted separately as a local Rule 0 companion, not officially legal as a Commander companion. Regular basics unrestricted for building. No proposed Mishra deck allocated. No Oracle catalogue refresh or exact Grixis tracker refresh.
+
+## Active decks
+
+- [Xander_EDH_IRL.csv](current_decks/Xander_EDH_IRL.csv) — 101 cards
+- [Dihada_EDH_IRL.csv](current_decks/Dihada_EDH_IRL.csv) — 100 cards
+- [Korvold_Jund_EDH_IRL.csv](current_decks/Korvold_Jund_EDH_IRL.csv) — 100 cards
+- [MonoRed_Pauper_IRL.csv](current_decks/MonoRed_Pauper_IRL.csv) — 60 cards
+- [MonoBlack_Infect_Pauper_IRL.csv](current_decks/MonoBlack_Infect_Pauper_IRL.csv) — 60 cards
+- [Yshtola_EDH_IRL.csv](current_decks/Yshtola_EDH_IRL.csv) — 100 cards
+
+## Approved revisions
+
+- [Xander two swaps](updates/2026-12-04_xander_owner_approved_upgrade_v2.json)
+- [Dihada three swaps](updates/2026-12-04_dihada_owner_approved_upgrade.json)
+- [Exact archive members](2026-12-04/evening_update/decks/manifest.json)
+- [Frozen previous live state](2026-12-04/live_state_before_evening_update/)
+
+Audit: `python3 scripts/audit_physical_collection_2026_12_04.py --check`.
+
+## Historical pre-evening record
+
 **December 4, 2026 — Orzhov Borg disassembled.** [Owner-confirmed release](updates/2026-12-04_borg_disassembly.json), [available pool](current_available.csv), [live status](current_status.json), [authoritative inventory](2026-12-04/Every_Card_we_own_IRL.csv).
 
 | Metric | Before disassembly | Current |

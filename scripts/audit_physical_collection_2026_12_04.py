@@ -12,6 +12,9 @@ BASE = ROOT / "data" / "physical_collection"
 
 def verify(write=False, state_dir=BASE):
     state = json.loads((state_dir / "current_status.json").read_text())
+    if state.get("collection_revision") == "2026-12-04-evening":
+        from audit_physical_collection_2026_12_04_evening import verify as verify_evening
+        return verify_evening(write=write, state_dir=state_dir)
     manifest = json.loads((BASE / "2026-12-04" / "manifest.json").read_text())
     assert state["as_of_date"] == manifest["as_of_date"] == "2026-12-04"
     source = ROOT / state["source_master_inventory"]

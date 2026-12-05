@@ -28,6 +28,7 @@ Quantity,Name
 1,"Arni, Humble Scribe"
 1,"Arni, Renowned Champion"
 1,Artifist Acumen
+1,Arvad the Cursed
 1,"Ashad, the Lone Cyberman"
 1,Ashling the Pilgrim
 1,Ashnod the Uncaring
@@ -45,7 +46,7 @@ Quantity,Name
 1,Bajor
 1,"Bane, Lord of Darkness"
 1,Banefire
-1,Banewasp Affliction
+2,Banewasp Affliction
 1,Bard the Bowman
 1,Battle Brawler
 3,Battle-Scarred Survivalist
@@ -68,6 +69,7 @@ Quantity,Name
 1,Boarding Action
 1,Bolg's Company
 1,Bolt of Keranos
+1,Bone Splinters
 1,Bone to Ash
 4,Bonepicker Skirge
 1,Boros Garrison
@@ -76,6 +78,7 @@ Quantity,Name
 2,Boughside Wanderers
 1,Bow of Nylea
 1,"Brad Boimler, Eager Ensign"
+1,Brainbite
 1,Breaking // Entering
 1,Brion Stoutarm
 1,Bubbling Cauldron
@@ -108,7 +111,7 @@ Quantity,Name
 1,Chief of the Scale
 1,Chromanticore
 1,Chromatic Sphere
-2,Circle of Power
+1,Circle of Power
 2,Citadel Castellan
 6,Class-F Shuttlecraft
 2,Cloak and Phaser
@@ -127,9 +130,11 @@ Quantity,Name
 4,Corrupt
 2,Crawlspace
 1,"Crosis, the Purger"
+1,Crosis's Attendant
 1,Crosis's Catacombs
 1,Crucible of Fire
 2,Crude Bent Blade
+2,Cruel Ultimatum
 1,Crusader of Odric
 1,Crypt of the Eternals
 1,Crystal Quarry
@@ -151,6 +156,7 @@ Quantity,Name
 2,Defend the Hearth
 1,Deflecting Palm
 1,Demonmail Hauberk
+1,Demonspine Whip
 3,Desecration Demon
 1,Desperate Futurescribe
 1,Destroy the Evidence
@@ -224,14 +230,13 @@ Quantity,Name
 2,Firemane Avenger
 3,First Contact
 4,Flames of the Firebrand
-1,Flawless Maneuver
 1,Fleetfeather Sandals
 1,Fleshbag Marauder
 4,Fleshless Gladiator
 2,Flickering Hound
 1,Flood Plain
 3,Fog Bank
-31,Forest
+40,Forest
 1,Free Borg Revolutionaries
 1,Frenzied Goblin
 1,Frontier Bivouac
@@ -245,6 +250,7 @@ Quantity,Name
 1,"Garza Zol, Plague Queen"
 1,Gaseous Anomaly
 1,Geier Reach Sanitarium
+1,Gem of Becoming
 1,Genesis Effect
 1,Gerrard's Hourglass Pendant
 1,Getaway Barrel
@@ -253,6 +259,7 @@ Quantity,Name
 1,Ghitu Encampment
 1,Giant's Boulder
 1,Gift of Immortality
+1,Glamorous Outlaw
 1,Glint-Eye Nephilim
 1,Gnashing of Teeth
 1,Goblin Electromancer
@@ -285,6 +292,7 @@ Quantity,Name
 2,Guidance Failure
 1,Gulping Scraptrap
 4,Guttersnipe
+1,Hammer of Purphoros
 2,"He's Dead, Jim"
 1,Head of the Hunt
 1,Heartstring Puller
@@ -320,7 +328,7 @@ Quantity,Name
 1,Iridian Maelstrom
 1,Iron Hills
 2,Iron Hills Stalwart
-24,Island
+48,Island
 1,Isolinear Processor
 1,Izzet Charm
 1,Izzet Cluestone
@@ -377,7 +385,7 @@ Quantity,Name
 1,Maelstrom Nexus
 1,Maestros Ascendancy
 1,Maestros Diabolist
-1,Maestros Initiate
+2,Maestros Initiate
 4,Magma Jet
 1,Magma Spray
 4,Magnificent End
@@ -405,7 +413,6 @@ Quantity,Name
 1,Mind Stone
 1,Mindseeker Oculus
 1,"Mirko Vosk, Mind Drinker"
-1,Mirkwood Bats
 3,Mirkwood Meditator
 1,Mirkwood Nurturer
 1,"Mishra, Artificer Prodigy"
@@ -428,6 +435,7 @@ Quantity,Name
 1,Nasty Little Rabbit
 1,Naya Charm
 2,"Neelix, Moral Support"
+1,"Nefarox, Overlord of Grixis"
 1,"Nekusar, the Mindrazer"
 1,"Nethroi, Apex of Death"
 1,"Nezahal, Primal Tide"
@@ -450,6 +458,7 @@ Quantity,Name
 2,Oberth-Class Starship
 1,Obsidian Obelisk
 1,"Obzedat, Ghost Council"
+1,"Odric, Lunarch Marshal"
 1,Óin the Brave
 2,Old Fat Spider
 1,Old Fat Spider Can't See Me
@@ -462,8 +471,8 @@ Quantity,Name
 1,Organic Avulsion Unit
 1,"Ori, Keeper of Songs"
 1,Orzhov Locket
-1,Orzhov Signet
 1,Outland Colossus
+1,Parasitic Strix
 1,"Parnesse, the Subtle Brush"
 1,Path to the World Tree
 1,Pattern Buffer Preservation
@@ -480,7 +489,7 @@ Quantity,Name
 1,Pillar of Flame
 1,Pirate Peddlers
 1,Plague Rats
-35,Plains
+49,Plains
 2,Planetary Bombardment
 2,Planetary Patrol
 1,Plasma Cascade
@@ -545,6 +554,7 @@ Quantity,Name
 1,"Sarek, Federation Ambassador"
 1,Sarkhan's Rage
 1,Sarkhan's Triumph
+1,"Saruman, the White Hand"
 2,Satyr Grovedancer
 2,"Sauron, Lord of the Rings"
 1,"Sauron, the Dark Lord"
@@ -555,6 +565,7 @@ Quantity,Name
 1,Screeching Soulbreaker
 1,Searing Spear
 1,Seaside Citadel
+1,Sedraxis Specter
 1,"Sedris, the Traitor King"
 1,"Sela, Tal Shiar Paradox"
 2,Selesnya Charm
@@ -612,7 +623,7 @@ Quantity,Name
 1,Surrak Dragonclaw
 4,Suurok-Class Science Vessel
 1,Suus Mahna Practitioner
-21,Swamp
+34,Swamp
 1,Swift Warkite
 1,Swiftwater Cliffs
 1,Sword of the Chosen
@@ -718,6 +729,7 @@ Quantity,Name
 4,Virus Beetle
 1,Visage of Bolas
 1,Vivid Meadow
+1,Voices from the Void
 2,Void Extrapolator // Omit Variables
 1,Volcanic Dragon
 1,Volcanic Rush
@@ -750,6 +762,7 @@ Quantity,Name
 1,Wrath of the Bloodmane
 1,Wrecking Gecko
 1,"Xyris, the Writhing Storm"
+1,Young Pyromancer
 1,Yurlok of Scorch Thrash
 1,"Zaxara, the Exemplary"
 2,"Zefram Cochrane, Warp Pioneer"
@@ -757,3 +770,4 @@ Quantity,Name
 1,"Zetalpa, Primal Dawn"
 1,"Zevlor, Elturel Exile"
 1,Zurgo Bellstriker
+1,Zurgo Helmsmasher

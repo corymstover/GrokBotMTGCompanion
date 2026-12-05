@@ -1,0 +1,22 @@
+{
+  "schema": "mtg-physical-deck-update/v1",
+  "date": "2026-12-04",
+  "owner_confirmed": true,
+  "deck": "Xander_EDH_IRL.csv",
+  "source": "data/physical_collection/2026-12-04/evening_update/Cory_s_IRL_Lord_Xander_EDH_approved_v2.csv",
+  "source_filename": "cory's_irl lord xander edh (2).csv",
+  "source_sha256": "2981618f5d5a1ac73783c371537170c5a09fb24f306908103b3127d95c7d4c05",
+  "source_git_blob_sha": "967b7d8ba68ccbf95e9bd54aa20b610ac8ab014e",
+  "prior_source": "data/physical_collection/2026-12-04/evening_update/decks/Cory_s_IRL_Lord_Xander_EDH.csv",
+  "prior_git_blob_sha": "62242d46d71b9fbd811e99f33f784e4c5dfdf269",
+  "added": {
+    "Circle of Power": 1,
+    "Consuming Aberration": 1
+  },
+  "removed": {
+    "Saruman, the White Hand": 1,
+    "Young Pyromancer": 1
+  },
+  "main_deck_size": 100,
+  "other_decks_unchanged_within_this_revision": true
+}
