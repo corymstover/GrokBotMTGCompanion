@@ -7,7 +7,10 @@ from collections import Counter
 from audit_physical_collection_2026_11_23 import ROOT, BASE, read_csv, available_csv
 from audit_physical_collection_2026_12_05 import verify as verify_mail
 
-def verify(write=False, state_dir=BASE):
+def verify(write=False, state_dir=None):
+    if state_dir is None:
+        frozen = BASE / "2026-12-06" / "live_state_before_update"
+        state_dir = frozen if frozen.exists() else BASE
     state = json.loads((state_dir / "current_status.json").read_text())
     assert state["collection_revision"] == "2026-12-05-xander-approved"
     event = json.loads((ROOT / state["xander_current_deck_update_event"]).read_text())

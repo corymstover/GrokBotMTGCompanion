@@ -249,5 +249,15 @@ class December5XanderTests(unittest.TestCase):
                          (1845, 1063, 1324, 782, 521, 0))
 
 
+class December6CollectionTests(unittest.TestCase):
+    def test_full_collection_and_deck_refresh(self):
+        from audit_physical_collection_2026_12_06 import verify
+        with redirect_stdout(io.StringIO()):
+            result = verify()
+        self.assertEqual((result["owned"], result["distinct_owned"], result["available"],
+                          result["available_names"], result["physical_reserved"], result["incoming_proxies"]),
+                         (2115, 1131, 1554, 827, 561, 0))
+
+
 if __name__ == "__main__":
     unittest.main()

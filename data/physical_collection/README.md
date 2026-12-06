@@ -1,5 +1,32 @@
 # Physical Magic collection — live status
 
+**December 6, 2026 — full collection and deck refresh.** [Reconciled inventory](2026-12-06/Every_Card_we_own_IRL.csv) · [Exact uploaded CSV](2026-12-06/Every_Card_we_own_IRL_uploaded.csv) · [Deck archive manifest](2026-12-06/decks/manifest.json) · [Reconciliation](updates/2026-12-06_collection_reconciliation.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
+
+| Metric | Dec 5 | Dec 6 |
+| --- | ---: | ---: |
+| Owned copies | 1,845 | 2,115 |
+| Distinct names | 1,063 | 1,131 |
+| Active decks | 6 | 6 |
+| Reserved copies | 521 | 561 |
+| Available copies | 1,324 | 1,554 |
+| Available names | 782 | 827 |
+| Pending proxies | 0 | 0 |
+
+270 additional copies, 68 new names, zero removals. Three repeated rows (Konstrari Charm, Spread the Sickness, Temple of the False God) aggregated without changing the total. Wick added; Mono-Black Infect omitted from the new archive and no longer reserved (disassembly not separately confirmed). Korvold has five swaps. Xander, Dihada, Y'shtola and Mono-Red are byte-identical to December 5. All six decks can be simultaneously allocated to recorded inventory. Lutri remains a separate local Rule 0 companion. Regular basics unrestricted. No Oracle catalogue or exact-Grixis tracker refresh.
+
+## Current active decks
+
+- [Xander_EDH_IRL.csv](current_decks/Xander_EDH_IRL.csv) — 101 cards
+- [Dihada_EDH_IRL.csv](current_decks/Dihada_EDH_IRL.csv) — 100 cards
+- [Korvold_Jund_EDH_IRL.csv](current_decks/Korvold_Jund_EDH_IRL.csv) — 100 cards
+- [MonoRed_Pauper_IRL.csv](current_decks/MonoRed_Pauper_IRL.csv) — 60 cards
+- [Yshtola_EDH_IRL.csv](current_decks/Yshtola_EDH_IRL.csv) — 100 cards
+- [Wick_EDH_IRL.csv](current_decks/Wick_EDH_IRL.csv) — 100 cards
+
+Audit: `python3 scripts/audit_physical_collection.py --check`. [Frozen December 5 state](2026-12-06/live_state_before_update/).
+
+## Historical December 5 Xander update
+
 **December 5, 2026 — owner-confirmed Xander update.** [Master inventory](2026-12-05/Every_Card_we_own_IRL.csv) · [Exact approved Xander list](2026-12-05/Cory_s_IRL_Lord_Xander_EDH_approved.csv) · [Owner-confirmed swap](updates/2026-12-05_xander_owner_approved_upgrade.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
 
 Izzet Charm out, Maestros Charm in. 1,845 owned copies / 1,063 names; 521 reserved across six decks; 1,324 available copies / 782 names; zero pending proxies. Xander remains 100 + separate local Rule 0 Lutri companion. Both Izzet Charm copies now available, sole Maestros Charm reserved in Xander. All five other decks unchanged; Wick remains hypothetical.

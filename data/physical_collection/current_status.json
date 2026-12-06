@@ -1,38 +1,38 @@
 {
-  "as_of_date": "2026-12-05",
-  "source_master_inventory": "data/physical_collection/2026-12-05/Every_Card_we_own_IRL.csv",
-  "source_master_inventory_filename": "every_card we own irl (12).csv",
-  "source_master_inventory_sha256": "1e98af8a967ac711b7bbb4e3336215dcb9cf24b0414bb201a06a39c4d2b5f906",
-  "source_archive": "Real_Life_Collection-12-4-2026.zip",
-  "source_archive_sha256": "a45bf347b1b70972e5f410390db78152908251bdf8e055c4b25c041f11b14739",
+  "as_of_date": "2026-12-06",
+  "source_master_inventory": "data/physical_collection/2026-12-06/Every_Card_we_own_IRL.csv",
+  "source_master_inventory_filename": "every_card we own irl (14).csv",
+  "source_master_inventory_sha256": "57e247c6ae690fbdd27ec39b699c65340634733518c9343372a59a1f150ab440",
+  "source_archive": "Real_Life_Collection-12-6-2026.zip",
+  "source_archive_sha256": "9f92518fe0e4d942ab94ae1b959c0a6eeee4187ddbbd4a609b45bf8329648e88",
   "superseded_inventory_archive": "Real_Life_Entire-Collection-11-23-2026.zip",
   "superseded_inventory_archive_sha256": "79d176872765309285b60dcfee546605a994b8ea4f27acfbebd1939cd715f04f",
-  "owner_confirmation": "December 5 inventory supplied; owner confirmed Xander Izzet Charm → Maestros Charm swap with “Locked in”. Five other active decks unchanged; incoming Rats not allocated.",
+  "owner_confirmation": "Owner-supplied December 6 collection and six-deck archive, requested repository update. Mono-Black Infect omitted and no longer reserved; explicit disassembly not separately confirmed.",
   "built_decks": [
     "Xander_EDH_IRL.csv",
     "Dihada_EDH_IRL.csv",
     "Korvold_Jund_EDH_IRL.csv",
     "MonoRed_Pauper_IRL.csv",
-    "MonoBlack_Infect_Pauper_IRL.csv",
-    "Yshtola_EDH_IRL.csv"
+    "Yshtola_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv"
   ],
   "active_built_decklists": {
     "Xander_EDH_IRL.csv": "data/physical_collection/current_decks/Xander_EDH_IRL.csv",
     "Dihada_EDH_IRL.csv": "data/physical_collection/current_decks/Dihada_EDH_IRL.csv",
     "Korvold_Jund_EDH_IRL.csv": "data/physical_collection/current_decks/Korvold_Jund_EDH_IRL.csv",
     "MonoRed_Pauper_IRL.csv": "data/physical_collection/current_decks/MonoRed_Pauper_IRL.csv",
-    "MonoBlack_Infect_Pauper_IRL.csv": "data/physical_collection/current_decks/MonoBlack_Infect_Pauper_IRL.csv",
-    "Yshtola_EDH_IRL.csv": "data/physical_collection/current_decks/Yshtola_EDH_IRL.csv"
+    "Yshtola_EDH_IRL.csv": "data/physical_collection/current_decks/Yshtola_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv": "data/physical_collection/current_decks/Wick_EDH_IRL.csv"
   },
-  "owned_cards": 1845,
-  "owned_distinct_names": 1063,
-  "deck_slots_including_xander_companion": 521,
-  "physical_deck_cards_reserved": 521,
-  "reserved_cards": 521,
+  "owned_cards": 2115,
+  "owned_distinct_names": 1131,
+  "deck_slots_including_xander_companion": 561,
+  "physical_deck_cards_reserved": 561,
+  "reserved_cards": 561,
   "proxy_cards_pending": 0,
   "proxies_by_name": {},
-  "available_cards": 1324,
-  "available_distinct_names": 782,
+  "available_cards": 1554,
+  "available_distinct_names": 827,
   "current_available_pool": "data/physical_collection/current_available.csv",
   "xander_main_deck_cards_including_commander": 100,
   "xander_companion": "Lutri, the Spellchaser",
@@ -40,7 +40,7 @@
   "xander_companion_status": "banned as official Commander companion; permitted by owner's local game store Rule 0 exception",
   "historical_decklists_unchanged": true,
   "original_inventory_snapshot": "2026-11-08",
-  "prior_collection_snapshot": "2026-12-04/evening_update",
+  "prior_collection_snapshot": "2026-12-05",
   "owned_card_oracle_catalogue_as_of": "2026-11-08",
   "owned_card_oracle_catalogue_is_current": false,
   "disassembled_built_decks": [
@@ -48,25 +48,25 @@
     "Locutus_Orzhov_Borg_EDH_IRL.csv"
   ],
   "disassembly_event": "data/physical_collection/updates/2026-11-23_monoblack_devotion_disassembly.json",
-  "reconciliation_event": "data/physical_collection/updates/2026-12-05_collection_reconciliation.json",
+  "reconciliation_event": "data/physical_collection/updates/2026-12-06_collection_reconciliation.json",
   "notable_absence_in_new_inventory": [],
   "xander_current_deck_last_confirmed": "2026-12-05",
   "xander_current_deck_update_event": "data/physical_collection/updates/2026-12-05_xander_owner_approved_upgrade.json",
   "xander_current_deck_git_blob_sha": "e62de5c81d71e428623c86414909af8c5e1f1fcb",
-  "uploaded_master_inventory_path": "data/physical_collection/2026-12-05/Every_Card_we_own_IRL.csv",
-  "uploaded_master_inventory_sha256": "1e98af8a967ac711b7bbb4e3336215dcb9cf24b0414bb201a06a39c4d2b5f906",
-  "last_physical_inventory_correction": "2026-12-05",
+  "uploaded_master_inventory_path": "data/physical_collection/2026-12-06/Every_Card_we_own_IRL_uploaded.csv",
+  "uploaded_master_inventory_sha256": "f2151c0a711996c6422c9657a541c5f22528c4557096e8c792cc40e5246d275f",
+  "last_physical_inventory_correction": "2026-12-06",
   "inventory_sale_event": "data/physical_collection/updates/2026-11-25_balrog_sale.json",
   "dihada_current_deck_last_confirmed": "2026-12-04",
   "dihada_current_deck_update_event": "data/physical_collection/updates/2026-12-04_dihada_owner_approved_upgrade.json",
   "dihada_current_deck_git_blob_sha": "3947bf9972ed14d7addceb6c80c2f98eff5e268a",
   "dihada_approved_source": "data/physical_collection/2026-12-04/evening_update/Stefanie_s_Dihada_EDH_approved.csv",
   "dihada_approved_source_git_blob_sha": "3947bf9972ed14d7addceb6c80c2f98eff5e268a",
-  "korvold_current_deck_last_confirmed": "2026-11-28",
-  "korvold_current_deck_update_event": "data/physical_collection/updates/2026-11-28_collection_reconciliation.json",
-  "korvold_current_deck_git_blob_sha": "e9b0ce88459754d4bba47e6b25b8d97600b55a2b",
-  "source_deck_snapshot": "2026-12-04/evening_update",
-  "source_deck_manifest": "data/physical_collection/2026-12-04/evening_update/decks/manifest.json",
+  "korvold_current_deck_last_confirmed": "2026-12-06",
+  "korvold_current_deck_update_event": "data/physical_collection/updates/2026-12-06_collection_reconciliation.json",
+  "korvold_current_deck_git_blob_sha": "bdbb7068225eb819de331fcc802894f3aadd56d5",
+  "source_deck_snapshot": "2026-12-06",
+  "source_deck_manifest": "data/physical_collection/2026-12-06/decks/manifest.json",
   "xander_current_deck_source": "data/physical_collection/2026-12-05/Cory_s_IRL_Lord_Xander_EDH_approved.csv",
   "monoblack_infect_build_event": "data/physical_collection/updates/2026-11-30_monoblack_infect_build.json",
   "xander_current_deck_source_sha256": "741ea7c1090966fedfb14c020b6b9a1a0ede43af496112274754648d147fb587",
@@ -74,15 +74,34 @@
   "basic_land_building_policy": {
     "regular_basic_lands_unrestricted": true,
     "recorded_quantities": {
-      "Plains": 60,
-      "Island": 60,
-      "Swamp": 80,
-      "Mountain": 95,
-      "Forest": 50
+      "Plains": 90,
+      "Island": 100,
+      "Swamp": 130,
+      "Mountain": 111,
+      "Forest": 80
     },
-    "note": "Latest uploaded master counts recorded; deckbuilding basic-land availability remains unrestricted."
+    "note": "Latest reconciled inventory counts; regular basics unrestricted for deckbuilding."
   },
-  "collection_revision": "2026-12-05-xander-approved",
-  "available_pool_sha256": "f08af7b884b3e741f2a135ba9b8f531ed7b28539c3ab8092128bd98b18407faa",
-  "dihada_current_deck_source_sha256": "baa3269e70faa717088a7f92cb615ed41bf275eb79c6a660675c38c7e3fcc749"
+  "collection_revision": "2026-12-06-full-update",
+  "available_pool_sha256": "0ac605efe5270f9fb5f585ec2c7d12b32153c972c60ad350d3d0abcb281f59cc",
+  "dihada_current_deck_source_sha256": "baa3269e70faa717088a7f92cb615ed41bf275eb79c6a660675c38c7e3fcc749",
+  "wick_current_deck_source": "data/physical_collection/2026-12-06/decks/Cory_s_IRL_Wick__the_Whorled_Mind_EDH_Deck.csv",
+  "wick_current_deck_update_event": "data/physical_collection/updates/2026-12-06_collection_reconciliation.json",
+  "inactive_decks_absent_from_latest_archive": [
+    "MonoBlack_Infect_Pauper_IRL.csv"
+  ],
+  "duplicate_source_rows_aggregated": {
+    "Konstrari Charm": [
+      1,
+      1
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ]
+  }
 }

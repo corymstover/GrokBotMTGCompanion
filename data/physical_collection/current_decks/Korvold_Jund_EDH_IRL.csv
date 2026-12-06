@@ -2,11 +2,10 @@ Quantity,Name
 1,Agent of the Iron Throne
 1,Arcane Signet
 1,Automated Warfare System
-1,Basilisk Collar
 1,Beast Within
 1,Beetleback Chief
 1,"Beorn, Reluctant Host // Till and Tend"
-1,Beorn's Hospitality
+1,Bloodsoaked Champion
 1,Cinder Glade
 1,"Cleveland Booker, Empath"
 1,Command Tower
@@ -21,16 +20,18 @@ Quantity,Name
 1,Explore
 1,Farseek
 1,Ferocity of the Hunt
+1,Fleshbag Marauder
 10,Forest
 1,"Garruk, Curse Breaker"
 1,Gilded Goose
 1,Goblin-town
 1,Gollum the Abandoned
 1,Grasslands
-1,Hellrider
+1,Gruul Signet
 1,Hero's Downfall
 1,Impact Tremors
 1,In the Pale Moonlight
+1,Inspiring Call
 1,"Jadzia Dax, Living Legacy"
 1,"Kari Zev, Skyship Raider"
 1,Kodama's Reach
@@ -44,7 +45,6 @@ Quantity,Name
 1,Mirkwood
 9,Mountain
 1,Obelisk of Jund
-1,Ogre Battledriver
 1,Overgrown Tomb
 1,Rakdos Signet
 1,Rancor
@@ -59,6 +59,7 @@ Quantity,Name
 1,Stable Wormhole
 1,Stir Up Trouble
 1,Stomping Ground
+1,Supper for Spiders
 8,Swamp
 1,Swiftfoot Boots
 1,Talisman of Impulse
@@ -73,5 +74,4 @@ Quantity,Name
 1,Woe Strider
 1,Wood Elves
 1,Xenobotanist
-1,Young Pyromancer
 1,"Ziatora, the Incinerator"
