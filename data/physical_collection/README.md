@@ -1,5 +1,23 @@
 # Physical Magic collection — live status
 
+**December 9, 2026 — mail arrivals.** [Master inventory](2026-12-09/Every_Card_we_own_IRL.csv) · [Exact uploaded CSV](2026-12-09/Every_Card_we_own_IRL_uploaded.csv) · [Deck archive manifest](2026-12-09/decks/manifest.json) · [Card-by-card changes](updates/2026-12-09_collection_reconciliation.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
+
+| Metric | December 6 | December 9 |
+| --- | ---: | ---: |
+| Owned copies | 2,115 | 2,130 |
+| Distinct names | 1,131 | 1,143 |
+| Active decks | 6 | 6 |
+| Reserved copies | 561 | 561 |
+| Available copies | 1,554 | 1,569 |
+| Available names | 827 | 839 |
+| Pending proxies | 0 | 0 |
+
+Fifteen copies arrived across fourteen names. Twelve names are new, including two copies of Elder Mastery. Corpse Appraiser and Inalla, Archmage Ritualist each increased from one to two. All fifteen copies are available. The six deck CSVs match the December 6 exports exactly. Xander's 101st card is the separate local Lutri companion.
+
+Audit with `python3 scripts/audit_physical_collection.py --check`.
+
+## Historical December 6 update
+
 **December 6, 2026 — full collection and deck refresh.** [Reconciled inventory](2026-12-06/Every_Card_we_own_IRL.csv) · [Exact uploaded CSV](2026-12-06/Every_Card_we_own_IRL_uploaded.csv) · [Deck archive manifest](2026-12-06/decks/manifest.json) · [Reconciliation](updates/2026-12-06_collection_reconciliation.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
 
 | Metric | Dec 5 | Dec 6 |
@@ -14,7 +32,7 @@
 
 270 additional copies, 68 new names, zero removals. Three repeated rows (Konstrari Charm, Spread the Sickness, Temple of the False God) aggregated without changing the total. Wick added; Mono-Black Infect omitted from the new archive and no longer reserved (disassembly not separately confirmed). Korvold has five swaps. Xander, Dihada, Y'shtola and Mono-Red are byte-identical to December 5. All six decks can be simultaneously allocated to recorded inventory. Lutri remains a separate local Rule 0 companion. Regular basics unrestricted. No Oracle catalogue or exact-Grixis tracker refresh.
 
-## Current active decks
+## Active decks in the December 6 snapshot
 
 - [Xander_EDH_IRL.csv](current_decks/Xander_EDH_IRL.csv) — 101 cards
 - [Dihada_EDH_IRL.csv](current_decks/Dihada_EDH_IRL.csv) — 100 cards

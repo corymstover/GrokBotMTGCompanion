@@ -1,0 +1,31 @@
+{
+  "schema": "mtg-physical-deck-archive/v1",
+  "as_of_date": "2026-12-09",
+  "source_archive": "Real_Life_Collection-12-9-2026.zip",
+  "source_archive_sha256": "d182db3cf0dc78fad0ed9696e3eabdceb61c340ab8e9e640fcdda9b04f6e7766",
+  "source_deck_mapping": {
+    "Xander_EDH_IRL.csv": "Cory_s_IRL_Lord_Xander_EDH.csv",
+    "Dihada_EDH_IRL.csv": "Stefanie_s_Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv": "Stefanie_s_IRL_Jund_EDH.csv",
+    "MonoRed_Pauper_IRL.csv": "Mono_Red_Madness.csv",
+    "Yshtola_EDH_IRL.csv": "Stefanie_s_Y_shtola_IRL_Deck.csv",
+    "Wick_EDH_IRL.csv": "Cory_s_IRL_Wick__the_Whorled_Mind_EDH_Deck.csv"
+  },
+  "file_sha256": {
+    "Cory_s_IRL_Lord_Xander_EDH.csv": "741ea7c1090966fedfb14c020b6b9a1a0ede43af496112274754648d147fb587",
+    "Stefanie_s_Dihada_EDH_IRL.csv": "baa3269e70faa717088a7f92cb615ed41bf275eb79c6a660675c38c7e3fcc749",
+    "Stefanie_s_IRL_Jund_EDH.csv": "49c18d47d2a9f9cd1cc80d1b533723f30d6c8daba3ea657595bf8ecbb90e9688",
+    "Mono_Red_Madness.csv": "83678420bec0483c6ec49531c6bebb46dfe7233466a42278c3f2f5422c6f50f4",
+    "Stefanie_s_Y_shtola_IRL_Deck.csv": "2d44bbaf026a595dcbd3ba47c6bdb58824801b53afd8057bcdd43e36304a3bec",
+    "Cory_s_IRL_Wick__the_Whorled_Mind_EDH_Deck.csv": "127fa91a87c67f24378edd3d3acef0a940308cf960404127a2b6fbeea9015cbb"
+  },
+  "deck_counts": {
+    "Xander_EDH_IRL.csv": 101,
+    "Dihada_EDH_IRL.csv": 100,
+    "Korvold_Jund_EDH_IRL.csv": 100,
+    "MonoRed_Pauper_IRL.csv": 60,
+    "Yshtola_EDH_IRL.csv": 100,
+    "Wick_EDH_IRL.csv": 100
+  },
+  "notes": "All six deck exports match the December 6 archive byte for byte. Lord Xander reserves one additional Lutri companion under the local house rule."
+}

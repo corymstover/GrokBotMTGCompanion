@@ -12,6 +12,7 @@ Quantity,Name
 1,"Aerith, Last Ancient"
 1,Aetherize
 1,Agent of the Shadow Thieves
+1,Agony Warp
 1,"Ajani, Caller of the Pride"
 1,Alesha's Legacy
 1,Ambition's Cost
@@ -136,7 +137,7 @@ Quantity,Name
 1,Conquest Mission
 2,Consider the Prime Directive
 2,Cornered by Black Mages
-1,Corpse Appraiser
+2,Corpse Appraiser
 4,Corrupt
 2,Crawlspace
 1,"Crosis, the Purger"
@@ -215,6 +216,7 @@ Quantity,Name
 1,Dwarven Provisioner
 2,Dwarven Shortsword
 1,Eardrum Rattler
+2,Elder Mastery
 1,Elemental Augury
 1,"Elim Garak, Simple Tailor"
 1,Elven Raft-Steerer
@@ -304,6 +306,7 @@ Quantity,Name
 1,Greed
 1,Grim Repriser
 2,Grixis Battlemage
+1,Grixis Grimblade
 1,Grixis Illusionist
 1,Grixis Slavedriver
 1,Grixis Sojourners
@@ -341,7 +344,7 @@ Quantity,Name
 1,"Illuna, Apex of Wishes"
 1,Immortal Servitude
 1,In the Darkness Bind Them
-1,"Inalla, Archmage Ritualist"
+2,"Inalla, Archmage Ritualist"
 1,Indulgent Tormentor
 1,Infectious Horror
 4,Infectious Inquiry
@@ -379,6 +382,7 @@ Quantity,Name
 2,"Kai Winn, Faithless Leader"
 1,"Kaya, Bane of the Dead"
 1,Kaya's Wrath
+1,Kederekt Creeper
 1,Key to the City
 1,Key to the Side-Door
 2,Khaaaaaaaaaaaannn!
@@ -482,6 +486,7 @@ Quantity,Name
 1,Nightscape Apprentice
 1,Nightscape Battlemage
 2,Nightscape Familiar
+1,Nightscape Master
 2,No Admittance
 4,Nomad Outpost
 2,"Nori, Teller of Tales"
@@ -519,6 +524,7 @@ Quantity,Name
 2,Phantom General
 1,Photosynthetic Physician
 1,Phyrexian Atlas
+1,Phyrexian Tyranny
 1,"Pia, Aether Ascetic"
 1,"Pia, Determined Rebuilder"
 2,"Picard, Leading by Example"
@@ -574,6 +580,7 @@ Quantity,Name
 1,"Ria Ivor, Bane of Bladehold"
 1,"Rienne, Angel of Rebirth"
 4,Risa
+1,Rise // Fall
 1,Risky Research
 1,"Rith, Liberated Primeval"
 2,"Roads Go Ever, Ever On"
@@ -616,6 +623,7 @@ Quantity,Name
 1,"Selvala, Explorer Returned"
 3,Servant of the Scale
 1,Set Phasers to . . .
+1,Sewn-Eye Drake
 2,Shadow Guildmage
 1,Shatterwing Pegasus
 5,Sheoldred's Headcleaver
@@ -632,6 +640,7 @@ Quantity,Name
 1,Skanos Dragonheart
 1,Skullcrack
 2,Sky Diamond
+1,Slave of Bolas
 2,Sleep
 1,Slime Molding
 2,"Smaug, the Great Calamity // Spew Flame"
@@ -766,6 +775,7 @@ Quantity,Name
 1,Unite the Coalition
 1,Unruly Catapult
 1,"Unscythe, Killer of Kings"
+1,Unstable Frontier
 4,Unsummon
 1,Utter End
 1,"V'Ger, the Intruder"
@@ -773,6 +783,7 @@ Quantity,Name
 1,Vat of Rebirth
 1,Vaultbreaker
 1,"Vazi, Keen Negotiator"
+1,Vectis Agents
 1,Velvetwing Butterflies // Gaze in Wonder
 1,Vengeance Mission
 1,"Verrak, Warped Sengir"
@@ -824,5 +835,6 @@ Quantity,Name
 2,"Zero, Incorporeal Sensate"
 1,"Zetalpa, Primal Dawn"
 1,"Zevlor, Elturel Exile"
+1,Zombie Outlander
 1,Zurgo Bellstriker
 1,Zurgo Helmsmasher

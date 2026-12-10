@@ -7,7 +7,10 @@ import json
 from collections import Counter
 from audit_physical_collection_2026_11_23 import ROOT, BASE, read_csv, available_csv
 
-def verify(write=False, state_dir=BASE):
+def verify(write=False, state_dir=None):
+    if state_dir is None:
+        frozen = BASE / "2026-12-09" / "live_state_before_update"
+        state_dir = frozen if frozen.is_dir() else BASE
     state = json.loads((state_dir / "current_status.json").read_text())
     assert state["collection_revision"] == "2026-12-06-full-update"
     event = json.loads((ROOT / state["reconciliation_event"]).read_text())
