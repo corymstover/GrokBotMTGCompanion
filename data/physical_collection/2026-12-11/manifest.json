@@ -1,0 +1,13 @@
+{
+  "as_of_date": "2026-12-11",
+  "revision": "inventory-update",
+  "source_inventory_filename": "every_card we own irl (17).csv",
+  "source_inventory_sha256": "ef4ed0b77156463d8984c3172f72a8de4bae3ede4eac8fa246460db36356f7a2",
+  "uploaded_inventory_sha256": "69905f43591d948b594bf78e11ed4add9cc705c0db3f4d9c8cab184bbae137b4",
+  "source_archive": "data/physical_collection/2026-12-09/Real_Life_Collection-12-9-2026.zip",
+  "source_archive_sha256": "d182db3cf0dc78fad0ed9696e3eabdceb61c340ab8e9e640fcdda9b04f6e7766",
+  "owned_cards": 2134,
+  "owned_distinct_names": 1147,
+  "reconciliation_event": "data/physical_collection/updates/2026-12-11_collection_reconciliation.json",
+  "source_deck_manifest": "data/physical_collection/2026-12-09/decks/manifest.json"
+}

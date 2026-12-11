@@ -73,7 +73,7 @@ def csv_bytes(counts: Counter[str]) -> bytes:
 
 
 def main(write: bool) -> None:
-    if CURRENT_STATUS.exists() and json.loads(CURRENT_STATUS.read_text(encoding="utf-8")).get("as_of_date") == "2026-12-09":
+    if CURRENT_STATUS.exists() and json.loads(CURRENT_STATUS.read_text(encoding="utf-8")).get("as_of_date") in ("2026-12-09", "2026-12-11"):
         from audit_physical_collection_mail import verify
         verify(write=write)
         return

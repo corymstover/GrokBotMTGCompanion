@@ -1,5 +1,13 @@
 # Physical Magic collection — live status
 
+**December 11, 2026.** [Collection CSV](2026-12-11/Every_Card_we_own_IRL.csv) · [Original export](2026-12-11/Every_Card_we_own_IRL_uploaded.csv) · [Current decklists](current_decks/) · [Available cards](current_available.csv) · [Change record](updates/2026-12-11_collection_reconciliation.json)
+
+The collection contains 2,134 physical copies across 1,147 names. The [December 9 deck archive](2026-12-09/decks/manifest.json) reserves 561 copies across five Commander decks (including Xander’s separate Lutri companion) and Mono-Red Pauper. All six decks can be built together. The remaining 1,573 copies span 843 names.
+
+Four cards entered the available pool, one copy each: Flourishing Hunter, Mesa Cavalier, Scavenged Blade, and Silas Renn, Seeker Adept.
+
+## Historical December 9 update
+
 **December 9, 2026 — mail arrivals.** [Master inventory](2026-12-09/Every_Card_we_own_IRL.csv) · [Exact uploaded CSV](2026-12-09/Every_Card_we_own_IRL_uploaded.csv) · [Deck archive manifest](2026-12-09/decks/manifest.json) · [Card-by-card changes](updates/2026-12-09_collection_reconciliation.json) · [Available pool](current_available.csv) · [Live status](current_status.json)
 
 | Metric | December 6 | December 9 |

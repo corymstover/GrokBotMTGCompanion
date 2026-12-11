@@ -1,0 +1,112 @@
+{
+  "as_of_date": "2026-12-09",
+  "source_master_inventory": "data/physical_collection/2026-12-09/Every_Card_we_own_IRL.csv",
+  "source_master_inventory_filename": "every_card we own irl (16).csv",
+  "source_master_inventory_sha256": "046aaed0da38d7ac1af02676e6b731a5b38a38629a28647701db29b60754f5c6",
+  "source_archive": "Real_Life_Collection-12-9-2026.zip",
+  "source_archive_sha256": "d182db3cf0dc78fad0ed9696e3eabdceb61c340ab8e9e640fcdda9b04f6e7766",
+  "superseded_inventory_archive": "Real_Life_Entire-Collection-11-23-2026.zip",
+  "superseded_inventory_archive_sha256": "79d176872765309285b60dcfee546605a994b8ea4f27acfbebd1939cd715f04f",
+  "owner_confirmation": "Cory reported the mailed cards received December 9 and supplied the complete inventory and six current deck exports.",
+  "built_decks": [
+    "Xander_EDH_IRL.csv",
+    "Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv",
+    "Yshtola_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv"
+  ],
+  "active_built_decklists": {
+    "Xander_EDH_IRL.csv": "data/physical_collection/current_decks/Xander_EDH_IRL.csv",
+    "Dihada_EDH_IRL.csv": "data/physical_collection/current_decks/Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv": "data/physical_collection/current_decks/Korvold_Jund_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv": "data/physical_collection/current_decks/MonoRed_Pauper_IRL.csv",
+    "Yshtola_EDH_IRL.csv": "data/physical_collection/current_decks/Yshtola_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv": "data/physical_collection/current_decks/Wick_EDH_IRL.csv"
+  },
+  "owned_cards": 2130,
+  "owned_distinct_names": 1143,
+  "deck_slots_including_xander_companion": 561,
+  "physical_deck_cards_reserved": 561,
+  "reserved_cards": 561,
+  "proxy_cards_pending": 0,
+  "proxies_by_name": {},
+  "available_cards": 1569,
+  "available_distinct_names": 839,
+  "current_available_pool": "data/physical_collection/current_available.csv",
+  "xander_main_deck_cards_including_commander": 100,
+  "xander_companion": "Lutri, the Spellchaser",
+  "xander_companion_counted_outside_main_deck": true,
+  "xander_companion_status": "banned as official Commander companion; permitted by owner's local game store Rule 0 exception",
+  "historical_decklists_unchanged": true,
+  "original_inventory_snapshot": "2026-11-08",
+  "prior_collection_snapshot": "2026-12-06",
+  "owned_card_oracle_catalogue_as_of": "2026-11-08",
+  "owned_card_oracle_catalogue_is_current": false,
+  "disassembled_built_decks": [
+    "MonoBlack_Pauper_IRL.csv",
+    "Locutus_Orzhov_Borg_EDH_IRL.csv"
+  ],
+  "disassembly_event": "data/physical_collection/updates/2026-11-23_monoblack_devotion_disassembly.json",
+  "reconciliation_event": "data/physical_collection/updates/2026-12-09_collection_reconciliation.json",
+  "notable_absence_in_new_inventory": [],
+  "xander_current_deck_last_confirmed": "2026-12-09",
+  "xander_current_deck_update_event": "data/physical_collection/updates/2026-12-05_xander_owner_approved_upgrade.json",
+  "xander_current_deck_git_blob_sha": "e62de5c81d71e428623c86414909af8c5e1f1fcb",
+  "uploaded_master_inventory_path": "data/physical_collection/2026-12-09/Every_Card_we_own_IRL_uploaded.csv",
+  "uploaded_master_inventory_sha256": "458ffe8f08a69cb2192fa78b9e43534f3f07e48926b3d2167edab843316c9fa1",
+  "last_physical_inventory_correction": "2026-12-09",
+  "inventory_sale_event": "data/physical_collection/updates/2026-11-25_balrog_sale.json",
+  "dihada_current_deck_last_confirmed": "2026-12-09",
+  "dihada_current_deck_update_event": "data/physical_collection/updates/2026-12-04_dihada_owner_approved_upgrade.json",
+  "dihada_current_deck_git_blob_sha": "3947bf9972ed14d7addceb6c80c2f98eff5e268a",
+  "dihada_approved_source": "data/physical_collection/2026-12-04/evening_update/Stefanie_s_Dihada_EDH_approved.csv",
+  "dihada_approved_source_git_blob_sha": "3947bf9972ed14d7addceb6c80c2f98eff5e268a",
+  "korvold_current_deck_last_confirmed": "2026-12-09",
+  "korvold_current_deck_update_event": "data/physical_collection/updates/2026-12-06_collection_reconciliation.json",
+  "korvold_current_deck_git_blob_sha": "bdbb7068225eb819de331fcc802894f3aadd56d5",
+  "source_deck_snapshot": "2026-12-09",
+  "source_deck_manifest": "data/physical_collection/2026-12-09/decks/manifest.json",
+  "xander_current_deck_source": "data/physical_collection/2026-12-05/Cory_s_IRL_Lord_Xander_EDH_approved.csv",
+  "monoblack_infect_build_event": "data/physical_collection/updates/2026-11-30_monoblack_infect_build.json",
+  "xander_current_deck_source_sha256": "741ea7c1090966fedfb14c020b6b9a1a0ede43af496112274754648d147fb587",
+  "borg_disassembly_event": "data/physical_collection/updates/2026-12-04_borg_disassembly.json",
+  "basic_land_building_policy": {
+    "regular_basic_lands_unrestricted": true,
+    "recorded_quantities": {
+      "Plains": 90,
+      "Island": 100,
+      "Swamp": 130,
+      "Mountain": 111,
+      "Forest": 80
+    },
+    "note": "Latest reconciled inventory counts; regular basics unrestricted for deckbuilding."
+  },
+  "collection_revision": "2026-12-09-mail-arrivals",
+  "available_pool_sha256": "6459d08505e38b70e6cd214795721a4ffcd39851e9c1c3f5748d3d19cb24b197",
+  "dihada_current_deck_source_sha256": "baa3269e70faa717088a7f92cb615ed41bf275eb79c6a660675c38c7e3fcc749",
+  "wick_current_deck_source": "data/physical_collection/2026-12-06/decks/Cory_s_IRL_Wick__the_Whorled_Mind_EDH_Deck.csv",
+  "wick_current_deck_update_event": "data/physical_collection/updates/2026-12-06_collection_reconciliation.json",
+  "inactive_decks_absent_from_latest_archive": [
+    "MonoBlack_Infect_Pauper_IRL.csv"
+  ],
+  "duplicate_source_rows_aggregated": {
+    "Corpse Appraiser": [
+      1,
+      1
+    ],
+    "Konstrari Charm": [
+      1,
+      1
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ]
+  },
+  "source_archive_path": "data/physical_collection/2026-12-09/Real_Life_Collection-12-9-2026.zip"
+}

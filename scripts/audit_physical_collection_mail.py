@@ -20,7 +20,8 @@ def verify(write=False, state_dir=BASE):
     previous_dir = (ROOT / event["prior_live_state"]).parent
     previous = json.loads((previous_dir / "current_status.json").read_text())
 
-    assert state["as_of_date"] == manifest["as_of_date"] == decks["as_of_date"] == event["date"]
+    assert state["as_of_date"] == manifest["as_of_date"] == event["date"]
+    assert decks["as_of_date"] == state["source_deck_snapshot"] <= state["as_of_date"]
     assert event["deck_exports_byte_identical_to"] == previous["source_deck_snapshot"]
     assert event["prior_master_inventory"] == previous["source_master_inventory"]
     assert manifest["source_deck_manifest"] == event["source_deck_manifest"] == state["source_deck_manifest"]
