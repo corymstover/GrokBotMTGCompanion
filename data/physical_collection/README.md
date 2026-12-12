@@ -1,6 +1,14 @@
 # Physical Magic collection — live status
 
-**December 11, 2026.** [Collection CSV](2026-12-11/Every_Card_we_own_IRL.csv) · [Original export](2026-12-11/Every_Card_we_own_IRL_uploaded.csv) · [Current decklists](current_decks/) · [Available cards](current_available.csv) · [Change record](updates/2026-12-11_collection_reconciliation.json)
+**December 12, 2026.** The collection contains 2,144 physical copies across 1,155 card names. The six active decks reserve 561 copies, including Xander’s separate house-rule Lutri companion. This leaves 1,583 copies across 851 names available for deckbuilding.
+
+Eight card names joined the collection. Sarkhan the Masterless and Theorix Charm each increased from one copy to two. All ten added copies are available.
+
+[Collection CSV](2026-12-12/Every_Card_we_own_IRL.csv) · [Original export](2026-12-12/Every_Card_we_own_IRL_uploaded.csv) · [Current decklists](current_decks/) · [Available cards](current_available.csv) · [Change record](updates/2026-12-12_collection_reconciliation.json)
+
+## Historical December 11 update
+
+**December 11, 2026.** [Collection CSV](2026-12-11/Every_Card_we_own_IRL.csv) · [Original export](2026-12-11/Every_Card_we_own_IRL_uploaded.csv) · [December 11 decklists](2026-12-12/live_state_before_update/current_decks/) · [December 11 available cards](2026-12-12/live_state_before_update/current_available.csv) · [Change record](updates/2026-12-11_collection_reconciliation.json)
 
 The collection contains 2,134 physical copies across 1,147 names. The [December 9 deck archive](2026-12-09/decks/manifest.json) reserves 561 copies across five Commander decks (including Xander’s separate Lutri companion) and Mono-Red Pauper. All six decks can be built together. The remaining 1,573 copies span 843 names.
 

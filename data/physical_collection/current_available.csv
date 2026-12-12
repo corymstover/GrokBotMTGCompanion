@@ -15,6 +15,7 @@ Quantity,Name
 1,Agony Warp
 1,"Ajani, Caller of the Pride"
 1,Alesha's Legacy
+1,"Alexios, Deimos of Kosmos"
 1,Ambition's Cost
 1,Ambitious Dragonborn
 2,Amok Time
@@ -160,6 +161,7 @@ Quantity,Name
 1,Dark Intimations
 1,Dark Matter Manipulator
 1,Dark Ritual
+1,Darklight Phoenix
 3,Dathon and Picard at El-Adrel
 1,"Davriel, Rogue Shadowmage"
 1,"Davros, Dalek Creator"
@@ -187,6 +189,7 @@ Quantity,Name
 1,Dominion Infiltration
 1,Dominion Supervisor
 1,"Domri, Anarch of Bolas"
+1,"Domri, City Smasher"
 1,"Don Andres, the Renegade"
 2,"Dori, Bearer of Friends"
 2,DOT-7 Repair Squad
@@ -382,6 +385,7 @@ Quantity,Name
 1,Jungle Shrine
 2,"Kai Winn, Faithless Leader"
 1,"Kaya, Bane of the Dead"
+1,"Kaya, Intangible Slayer"
 1,Kaya's Wrath
 1,Kederekt Creeper
 1,Key to the City
@@ -401,11 +405,13 @@ Quantity,Name
 1,Lake-town
 2,Lakeshore Apothecary
 1,Lash of the Balrog
+1,"Lathliss, Dragon Queen"
 1,Lich's Relic
 1,Lightning Berserker
 1,Lightning Javelin
 1,Lightning Shrieker
 1,Lightning Strike
+1,Liliana the Faultless
 4,Liliana's Shade
 2,"Locutus, the One Who Speaks"
 2,Long Lake Nuisance
@@ -557,6 +563,7 @@ Quantity,Name
 1,Pyre Rhymer // Molten Tide
 1,Quest for the Gravelord
 1,Quietus Spike
+1,"Quintorius, Loremaster"
 1,Radiant Flames
 2,Rage into the Valley
 2,Raise the Alarm
@@ -603,9 +610,10 @@ Quantity,Name
 1,Sandsteppe Citadel
 1,"Sarcophagus, Ship of the Dead"
 1,"Sarek, Federation Ambassador"
-1,Sarkhan the Masterless
+2,Sarkhan the Masterless
 1,Sarkhan's Rage
 1,Sarkhan's Triumph
+1,Saruman of Many Colors
 1,"Saruman, the White Hand"
 2,Satyr Grovedancer
 2,"Sauron, Lord of the Rings"
@@ -722,7 +730,7 @@ Quantity,Name
 1,The Wanderer
 1,Theoretical Necromancer
 2,Theorix Annex
-1,Theorix Charm
+2,Theorix Charm
 1,Theorix Metamage // Omit Variables
 2,There's Coffee in that Nebula
 1,Thieves' Tools

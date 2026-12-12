@@ -1,0 +1,75 @@
+{
+  "schema": "mtg-physical-collection-reconciliation/v1",
+  "date": "2026-12-12",
+  "revision": "inventory-update",
+  "owner_confirmed": true,
+  "prior_live_state": "data/physical_collection/2026-12-12/live_state_before_update/current_status.json",
+  "prior_master_inventory": "data/physical_collection/2026-12-11/Every_Card_we_own_IRL.csv",
+  "source_master_inventory": "data/physical_collection/2026-12-12/Every_Card_we_own_IRL.csv",
+  "source_master_inventory_sha256": "e3f5dbbf5ebc461417a53bba65c0213a47228d89a31e26f3334486ca1a73cc51",
+  "uploaded_master_inventory": "data/physical_collection/2026-12-12/Every_Card_we_own_IRL_uploaded.csv",
+  "uploaded_master_inventory_sha256": "e4ee5f4e806793386be8019e477e6f96bcf836060443f4957a76e47082e39afb",
+  "duplicate_source_rows_aggregated": {
+    "Corpse Appraiser": [
+      1,
+      1
+    ],
+    "Sarkhan the Masterless": [
+      1,
+      1
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ]
+  },
+  "source_archive": "data/physical_collection/2026-12-09/Real_Life_Collection-12-9-2026.zip",
+  "source_archive_sha256": "d182db3cf0dc78fad0ed9696e3eabdceb61c340ab8e9e640fcdda9b04f6e7766",
+  "source_deck_manifest": "data/physical_collection/2026-12-09/decks/manifest.json",
+  "deck_exports_byte_identical_to": "2026-12-09",
+  "added_or_increased_by_name": {
+    "Alexios, Deimos of Kosmos": 1,
+    "Darklight Phoenix": 1,
+    "Domri, City Smasher": 1,
+    "Kaya, Intangible Slayer": 1,
+    "Lathliss, Dragon Queen": 1,
+    "Liliana the Faultless": 1,
+    "Quintorius, Loremaster": 1,
+    "Sarkhan the Masterless": 1,
+    "Saruman of Many Colors": 1,
+    "Theorix Charm": 1
+  },
+  "removed_or_decreased_by_name": {},
+  "new_card_names": [
+    "Alexios, Deimos of Kosmos",
+    "Darklight Phoenix",
+    "Domri, City Smasher",
+    "Kaya, Intangible Slayer",
+    "Lathliss, Dragon Queen",
+    "Liliana the Faultless",
+    "Quintorius, Loremaster",
+    "Saruman of Many Colors"
+  ],
+  "previously_owned_increases": {
+    "Sarkhan the Masterless": {
+      "before": 1,
+      "after": 2
+    },
+    "Theorix Charm": {
+      "before": 1,
+      "after": 2
+    }
+  },
+  "added_copies": 10,
+  "owned_cards": 2144,
+  "owned_distinct_names": 1155,
+  "physical_deck_cards_reserved": 561,
+  "available_cards": 1583,
+  "available_distinct_names": 851,
+  "available_pool_sha256": "5983406a213658f59497ab614846a8e267a40b7d447e32b46c1d870d3bdbb3c1",
+  "proxy_cards_pending": 0
+}
