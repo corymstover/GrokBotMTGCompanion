@@ -12,7 +12,7 @@ Quantity,Name
 1,"Aerith, Last Ancient"
 1,Aetherize
 1,Agent of the Shadow Thieves
-1,Agony Warp
+2,Agony Warp
 1,"Ajani, Caller of the Pride"
 1,Alesha's Legacy
 1,"Alexios, Deimos of Kosmos"
@@ -78,7 +78,7 @@ Quantity,Name
 1,Boarding Action
 1,Bolg's Company
 1,Bolt of Keranos
-1,Bone Splinters
+2,Bone Splinters
 1,Bone to Ash
 4,Bonepicker Skirge
 1,Boros Garrison
@@ -146,6 +146,7 @@ Quantity,Name
 1,Crucible of Fire
 2,Crude Bent Blade
 2,Cruel Ultimatum
+1,Crumbling Necropolis
 1,Crusader of Odric
 1,Crypt of the Eternals
 1,Crystal Quarry
@@ -199,6 +200,7 @@ Quantity,Name
 1,Draconic Muralists
 1,Draconic Roar
 4,Dragon Fodder
+1,Dragonfly Swarm
 1,Dragonloft Idol
 1,Dragonlord's Servant
 1,Dragonscale Boon
@@ -209,7 +211,7 @@ Quantity,Name
 1,Dreaded Bat-Cloud
 2,Dreadwaters
 2,Dreadwing
-2,Dregscape Zombie
+3,Dregscape Zombie
 2,Dromoka's Gift
 4,Druid's Deliverance
 1,Duneblast
@@ -248,6 +250,7 @@ Quantity,Name
 1,Feed the Infection
 1,Fiery Impulse
 1,Fire Diamond
+1,Fire Nation Attacks
 1,Fire-Field Ogre
 2,Firemane Avenger
 3,First Contact
@@ -269,6 +272,7 @@ Quantity,Name
 1,Furnace Whelp
 1,Fusion Elemental
 1,Galvanic Blast
+1,Gandalf the White
 1,"Gandalf, Spark Starter"
 2,"Gandalf, Wandering Wizard"
 1,"Garruk, Veiled Butcher"
@@ -412,6 +416,7 @@ Quantity,Name
 1,Lightning Shrieker
 1,Lightning Strike
 1,Liliana the Faultless
+1,Liliana Vess
 4,Liliana's Shade
 2,"Locutus, the One Who Speaks"
 2,Long Lake Nuisance
@@ -427,6 +432,7 @@ Quantity,Name
 1,Maestros Confluence
 1,Maestros Diabolist
 2,Maestros Initiate
+1,Maestros Theater
 4,Magma Jet
 1,Magma Spray
 4,Magnificent End
@@ -574,6 +580,7 @@ Quantity,Name
 1,Rat Out
 2,Ravening Warg
 2,Ravenous Rats
+1,Reanimate
 1,Reaper of Sheoldred
 1,Reckless Impulse
 1,Reckoner's Bargain
@@ -628,6 +635,7 @@ Quantity,Name
 1,Seaside Citadel
 1,Sedraxis Specter
 1,"Sedris, the Traitor King"
+1,Seething Landscape
 1,"Sela, Tal Shiar Paradox"
 2,Selesnya Charm
 2,Selesnya Guildgate
@@ -642,6 +650,7 @@ Quantity,Name
 1,Shivan Dragon
 1,Shivan Gorge
 5,Shock
+1,Shore Snapper
 2,Shuttle Ace
 3,Sign in Blood
 1,"Silas Renn, Seeker Adept"
@@ -657,6 +666,7 @@ Quantity,Name
 1,Slime Molding
 2,"Smaug, the Great Calamity // Spew Flame"
 2,Smaug's Fury
+1,Smoke
 1,Smoldering Spires
 2,Sol'kanar the Swamp King
 1,Sol'Kanar the Tainted
@@ -678,6 +688,7 @@ Quantity,Name
 1,Stir Up Trouble
 2,Stone by Sunlight
 3,Stony-Voiced Goblins
+1,Stormcatch Mentor
 1,Stormrider Rig
 1,Stormwing Dragon
 1,Stray from History
@@ -691,6 +702,7 @@ Quantity,Name
 1,Suus Mahna Practitioner
 93,Swamp
 1,Swift Warkite
+1,Sword of the Animist
 1,Sword of the Chosen
 1,Sylvan Reclamation
 1,"Sylvia Tilly, Joy of Discovery"
@@ -787,7 +799,7 @@ Quantity,Name
 1,Unite the Coalition
 1,Unruly Catapult
 1,"Unscythe, Killer of Kings"
-1,Unstable Frontier
+2,Unstable Frontier
 4,Unsummon
 1,Utter End
 1,"V'Ger, the Intruder"
@@ -795,11 +807,12 @@ Quantity,Name
 1,Vat of Rebirth
 1,Vaultbreaker
 1,"Vazi, Keen Negotiator"
-1,Vectis Agents
+2,Vectis Agents
 1,Velvetwing Butterflies // Gaze in Wonder
 1,Vengeance Mission
 1,"Verrak, Warped Sengir"
 2,Vexing Drone
+1,Viashino Skeleton
 3,Vigorbloom Charm
 1,Vindictive Triumph
 4,Virus Beetle
@@ -847,6 +860,6 @@ Quantity,Name
 2,"Zero, Incorporeal Sensate"
 1,"Zetalpa, Primal Dawn"
 1,"Zevlor, Elturel Exile"
-1,Zombie Outlander
+2,Zombie Outlander
 1,Zurgo Bellstriker
 1,Zurgo Helmsmasher

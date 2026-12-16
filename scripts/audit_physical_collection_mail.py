@@ -1,4 +1,4 @@
-"""Verify an inventory-only mail update against its uploads and prior allocations."""
+"""Verify a physical collection update against its uploads and prior allocations."""
 import csv
 import hashlib
 import json
@@ -22,7 +22,8 @@ def verify(write=False, state_dir=BASE):
 
     assert state["as_of_date"] == manifest["as_of_date"] == event["date"]
     assert decks["as_of_date"] == state["source_deck_snapshot"] <= state["as_of_date"]
-    assert event["deck_exports_byte_identical_to"] == previous["source_deck_snapshot"]
+    if "deck_changes" not in event:
+        assert event["deck_exports_byte_identical_to"] == previous["source_deck_snapshot"]
     assert event["prior_master_inventory"] == previous["source_master_inventory"]
     assert manifest["source_deck_manifest"] == event["source_deck_manifest"] == state["source_deck_manifest"]
     assert manifest["reconciliation_event"] == state["reconciliation_event"]
@@ -61,6 +62,8 @@ def verify(write=False, state_dir=BASE):
     }
 
     allocated = Counter()
+    prior_allocated = Counter()
+    deck_changes = {}
     mapping = decks["source_deck_mapping"]
     assert set(mapping) == set(state["built_decks"]) == set(previous["built_decks"])
     assert set(mapping) == {p.name for p in (state_dir / "current_decks").glob("*.csv")}
@@ -69,20 +72,30 @@ def verify(write=False, state_dir=BASE):
         for name, member in mapping.items():
             live = state_dir / "current_decks" / name
             contents = archive.read(member)
-            assert contents == live.read_bytes() == (previous_dir / "current_decks" / name).read_bytes()
+            prior_deck = previous_dir / "current_decks" / name
+            assert contents == live.read_bytes()
+            if "deck_changes" not in event:
+                assert contents == prior_deck.read_bytes()
             assert contents == (deck_manifest.parent / member).read_bytes()
             assert hashlib.sha256(contents).hexdigest() == decks["file_sha256"][member]
             assert state["active_built_decklists"][name] == str((BASE / "current_decks" / name).relative_to(ROOT))
             counts = read_csv(live)
             assert sum(counts.values()) == decks["deck_counts"][name]
             allocated.update(counts)
+            prior_counts = read_csv(prior_deck)
+            prior_allocated.update(prior_counts)
+            if counts != prior_counts:
+                deck_changes[name] = {"added": dict(counts - prior_counts),
+                                      "removed": dict(prior_counts - counts)}
 
+    assert deck_changes == event.get("deck_changes", {})
     assert not (allocated - owned)
     assert state["proxies_by_name"] == {} and state["proxy_cards_pending"] == event["proxy_cards_pending"] == 0
     assert sum(allocated.values()) == state["reserved_cards"] == state["physical_deck_cards_reserved"]
     assert sum(allocated.values()) == event["physical_deck_cards_reserved"] == state["deck_slots_including_xander_companion"]
     available = owned - allocated
-    assert available == read_csv(previous_dir / "current_available.csv") + added
+    prior_pool = read_csv(previous_dir / "current_available.csv")
+    assert available + allocated == prior_pool + prior_allocated + added
     assert sum(owned.values()) == state["owned_cards"] == event["owned_cards"] == manifest["owned_cards"]
     assert len(owned) == state["owned_distinct_names"] == event["owned_distinct_names"] == manifest["owned_distinct_names"]
     assert sum(available.values()) == state["available_cards"] == event["available_cards"]

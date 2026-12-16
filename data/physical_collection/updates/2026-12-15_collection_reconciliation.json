@@ -1,0 +1,127 @@
+{
+  "schema": "mtg-physical-collection-reconciliation/v1",
+  "date": "2026-12-15",
+  "revision": "inventory-and-deck-update",
+  "owner_confirmed": true,
+  "prior_live_state": "data/physical_collection/2026-12-15/live_state_before_update/current_status.json",
+  "prior_master_inventory": "data/physical_collection/2026-12-12/afternoon_update/Every_Card_we_own_IRL.csv",
+  "added_or_increased_by_name": {
+    "Agony Warp": 1,
+    "Bruvac the Grandiloquent": 1,
+    "Dragonfly Swarm": 1,
+    "Fire Nation Attacks": 1,
+    "Flowering of the White Tree": 1,
+    "Gandalf the White": 1,
+    "Liliana Vess": 1,
+    "Maestros Theater": 1,
+    "Reanimate": 1,
+    "Smoke": 1,
+    "Unstable Frontier": 1,
+    "Zombie Outlander": 1
+  },
+  "removed_or_decreased_by_name": {},
+  "new_card_names": [
+    "Bruvac the Grandiloquent",
+    "Dragonfly Swarm",
+    "Fire Nation Attacks",
+    "Flowering of the White Tree",
+    "Gandalf the White",
+    "Liliana Vess",
+    "Maestros Theater",
+    "Reanimate",
+    "Smoke"
+  ],
+  "previously_owned_increases": {
+    "Agony Warp": {
+      "before": 1,
+      "after": 2
+    },
+    "Unstable Frontier": {
+      "before": 1,
+      "after": 2
+    },
+    "Zombie Outlander": {
+      "before": 1,
+      "after": 2
+    }
+  },
+  "added_copies": 12,
+  "deck_changes": {
+    "Xander_EDH_IRL.csv": {
+      "added": {
+        "Bruvac the Grandiloquent": 1
+      },
+      "removed": {
+        "Stormcatch Mentor": 1
+      }
+    },
+    "Dihada_EDH_IRL.csv": {
+      "added": {
+        "Flowering of the White Tree": 1
+      },
+      "removed": {
+        "Sword of the Animist": 1
+      }
+    }
+  },
+  "source_master_inventory": "data/physical_collection/2026-12-15/Every_Card_we_own_IRL.csv",
+  "source_master_inventory_sha256": "70854b77dec43b26fa39e10ee159cb2a9f474809a340ee683d3addf7cd44b6a4",
+  "uploaded_master_inventory_sha256": "77abe0cb47d2c02640f89268908be00d6e733ede7dd6ff7427556acc8d857837",
+  "source_archive_sha256": "e2fa16e6913fb9ee1fe7d97d99d3ad1c03c697e01d998234ccdf4681287a34bf",
+  "source_deck_manifest": "data/physical_collection/2026-12-15/decks/manifest.json",
+  "duplicate_source_rows_aggregated": {
+    "Agony Warp": [
+      1,
+      1
+    ],
+    "Bone Splinters": [
+      1,
+      1
+    ],
+    "Corpse Appraiser": [
+      1,
+      1
+    ],
+    "Crumbling Necropolis": [
+      1,
+      1
+    ],
+    "Dregscape Zombie": [
+      2,
+      1
+    ],
+    "Sarkhan the Masterless": [
+      1,
+      1
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ],
+    "Unstable Frontier": [
+      1,
+      1
+    ],
+    "Vectis Agents": [
+      1,
+      1
+    ],
+    "Zombie Outlander": [
+      1,
+      1
+    ]
+  },
+  "owned_cards": 2163,
+  "owned_distinct_names": 1167,
+  "physical_deck_cards_reserved": 561,
+  "available_cards": 1602,
+  "available_distinct_names": 864,
+  "proxy_cards_pending": 0,
+  "available_pool_sha256": "c4426313319c68516807750c2bfc316929383aefc11efb59166dd4e5c61a31a8",
+  "uploaded_master_inventory": "data/physical_collection/2026-12-15/Every_Card_we_own_IRL_uploaded.csv",
+  "source_archive": "data/physical_collection/2026-12-15/Real_Life_Collection-12-15-2026.zip"
+}

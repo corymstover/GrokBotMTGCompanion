@@ -1,10 +1,27 @@
 # Physical Magic collection — live status
 
+**December 15, 2026.** The collection contains 2,163 physical cards across 1,167 names. Six decks reserve 561 copies, including the separate house-rule Lutri companion for Lord Xander. All six decks can be built together. The remaining 1,602 copies across 864 names are available.
+
+[Collection CSV](2026-12-15/Every_Card_we_own_IRL.csv) · [Original export](2026-12-15/Every_Card_we_own_IRL_uploaded.csv) · [Deck archive](2026-12-15/decks/manifest.json) · [Available cards](current_available.csv) · [Change record](updates/2026-12-15_collection_reconciliation.json)
+
+The December 15 export added 12 copies across 12 names. Nine were first copies. Agony Warp, Unstable Frontier and Zombie Outlander each increased from one to two.
+
+| Deck | Removed | Added |
+| --- | --- | --- |
+| Lord Xander | Stormcatch Mentor | Bruvac the Grandiloquent |
+| Dihada | Sword of the Animist | Flowering of the White Tree |
+
+## December 12 afternoon update
+
+The afternoon export added seven copies, bringing the collection to 2,151 cards across 1,158 names. Seething Landscape, Shore Snapper and Viashino Skeleton were first copies. Bone Splinters, Crumbling Necropolis, Dregscape Zombie and Vectis Agents each gained one copy. [Collection CSV](2026-12-12/afternoon_update/Every_Card_we_own_IRL.csv) · [Change record](updates/2026-12-12_afternoon_collection_reconciliation.json)
+
+## December 12 earlier update
+
 **December 12, 2026.** The collection contains 2,144 physical copies across 1,155 card names. The six active decks reserve 561 copies, including Xander’s separate house-rule Lutri companion. This leaves 1,583 copies across 851 names available for deckbuilding.
 
 Eight card names joined the collection. Sarkhan the Masterless and Theorix Charm each increased from one copy to two. All ten added copies are available.
 
-[Collection CSV](2026-12-12/Every_Card_we_own_IRL.csv) · [Original export](2026-12-12/Every_Card_we_own_IRL_uploaded.csv) · [Current decklists](current_decks/) · [Available cards](current_available.csv) · [Change record](updates/2026-12-12_collection_reconciliation.json)
+[Collection CSV](2026-12-12/Every_Card_we_own_IRL.csv) · [Original export](2026-12-12/Every_Card_we_own_IRL_uploaded.csv) · [Decklists](2026-12-12/afternoon_update/live_state_before_update/current_decks/) · [Available cards](2026-12-12/afternoon_update/live_state_before_update/current_available.csv) · [Change record](updates/2026-12-12_collection_reconciliation.json)
 
 ## Historical December 11 update
 
