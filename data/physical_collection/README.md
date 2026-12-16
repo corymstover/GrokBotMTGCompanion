@@ -1,8 +1,24 @@
 # Physical Magic collection — live status
 
+**December 16, 2026.** Cory locked Lord Xander at 100 cards including the commander, plus Lutri as the separate local house-rule companion. Six decks reserve 561 of 2,163 owned copies. The available pool contains 1,602 copies across 865 distinct names.
+
+| Returned to the available pool | Reserved for Lord Xander |
+| --- | --- |
+| Marchesa, Dealer of Death | Reanimate |
+| Grixis Panorama | Seething Landscape |
+| Eldritch Pact | Traumatize |
+| Glimpse the Unthinkable | Breaking // Entering |
+| Eject the Warp Core | Theorix Charm |
+
+Each swap moves one copy in each direction. One Theorix Charm and one Maestros Theater remain available. Karlach, Fury of Avernus and Andoria are in the locked deck.
+
+[Locked export](2026-12-16/Cory_s_IRL_Lord_Xander_EDH_approved.csv) · [Available cards](current_available.csv) · [Change record](updates/2026-12-16_xander_owner_approved_upgrade.json) · [Master inventory](2026-12-15/Every_Card_we_own_IRL.csv)
+
+## December 15 inventory and deck update
+
 **December 15, 2026.** The collection contains 2,163 physical cards across 1,167 names. Six decks reserve 561 copies, including the separate house-rule Lutri companion for Lord Xander. All six decks can be built together. The remaining 1,602 copies across 864 names are available.
 
-[Collection CSV](2026-12-15/Every_Card_we_own_IRL.csv) · [Original export](2026-12-15/Every_Card_we_own_IRL_uploaded.csv) · [Deck archive](2026-12-15/decks/manifest.json) · [Available cards](current_available.csv) · [Change record](updates/2026-12-15_collection_reconciliation.json)
+[Collection CSV](2026-12-15/Every_Card_we_own_IRL.csv) · [Original export](2026-12-15/Every_Card_we_own_IRL_uploaded.csv) · [Deck archive](2026-12-15/decks/manifest.json) · [December 15 available cards](2026-12-16/live_state_before_update/current_available.csv) · [Change record](updates/2026-12-15_collection_reconciliation.json)
 
 The December 15 export added 12 copies across 12 names. Nine were first copies. Agony Warp, Unstable Frontier and Zombie Outlander each increased from one to two.
 

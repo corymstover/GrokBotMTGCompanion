@@ -1,0 +1,32 @@
+{
+  "schema": "mtg-physical-deck-update/v1",
+  "date": "2026-12-16",
+  "owner_confirmed": true,
+  "owner_confirmation": "Cory locked the uploaded Lord Xander list and confirmed the five swaps.",
+  "deck": "Xander_EDH_IRL.csv",
+  "source": "data/physical_collection/2026-12-16/Cory_s_IRL_Lord_Xander_EDH_approved.csv",
+  "source_filename": "cory's_irl lord xander edh (3).csv",
+  "source_sha256": "9ccaa53c12538a6b1d9a0ac00547e7e87770e2432c75c2260fba8dd751d84874",
+  "source_git_blob_sha": "a8b9bbf529899c461ce4b2860dd2406eb3ced1cc",
+  "prior_live_state": "data/physical_collection/2026-12-16/live_state_before_update/current_status.json",
+  "prior_source": "data/physical_collection/2026-12-16/live_state_before_update/current_decks/Xander_EDH_IRL.csv",
+  "prior_git_blob_sha": "be7ee184589a7e56dc22127868cb6def9537c888",
+  "added": {
+    "Breaking // Entering": 1,
+    "Reanimate": 1,
+    "Seething Landscape": 1,
+    "Theorix Charm": 1,
+    "Traumatize": 1
+  },
+  "removed": {
+    "Eject the Warp Core": 1,
+    "Eldritch Pact": 1,
+    "Glimpse the Unthinkable": 1,
+    "Grixis Panorama": 1,
+    "Marchesa, Dealer of Death": 1
+  },
+  "main_deck_size": 100,
+  "companion": "Lutri, the Spellchaser",
+  "other_decks_unchanged_within_this_revision": true,
+  "available_pool_sha256": "0fbaeaf64333c7910e9b5838a5a180e6b55d39088b9fe49569d3f0182b4c08a9"
+}

@@ -259,5 +259,19 @@ class December6CollectionTests(unittest.TestCase):
                          (2115, 1131, 1554, 827, 561, 0))
 
 
+class December16XanderTests(unittest.TestCase):
+    def test_approved_export_and_only_five_swaps(self):
+        event = json.loads((BASE / "updates/2026-12-16_xander_owner_approved_upgrade.json").read_text())
+        source = ROOT / event["source"]
+        self.assertEqual(audit.sha256(source.read_bytes()),
+                         "9ccaa53c12538a6b1d9a0ac00547e7e87770e2432c75c2260fba8dd751d84874")
+        before = read_csv(ROOT / event["prior_source"])
+        after = read_csv(source)
+        self.assertEqual(after - before, Counter(["Reanimate", "Seething Landscape", "Traumatize",
+                                                "Breaking // Entering", "Theorix Charm"]))
+        self.assertEqual(before - after, Counter(["Marchesa, Dealer of Death", "Grixis Panorama",
+                                                  "Eldritch Pact", "Glimpse the Unthinkable", "Eject the Warp Core"]))
+
+
 if __name__ == "__main__":
     unittest.main()

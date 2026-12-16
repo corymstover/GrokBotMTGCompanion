@@ -88,7 +88,6 @@ Quantity,Name
 1,Bow of Nylea
 1,"Brad Boimler, Eager Ensign"
 1,Brainbite
-1,Breaking // Entering
 1,Brion Stoutarm
 1,Bubbling Cauldron
 1,Budding Insurgent
@@ -221,7 +220,9 @@ Quantity,Name
 1,Dwarven Provisioner
 2,Dwarven Shortsword
 1,Eardrum Rattler
+1,Eject the Warp Core
 2,Elder Mastery
+1,Eldritch Pact
 1,Elemental Augury
 1,"Elim Garak, Simple Tailor"
 1,Elven Raft-Steerer
@@ -290,6 +291,7 @@ Quantity,Name
 1,Gideon Jura
 1,Gift of Immortality
 1,Glamorous Outlaw
+1,Glimpse the Unthinkable
 1,Glint-Eye Nephilim
 1,Gnashing of Teeth
 1,Goblin Electromancer
@@ -316,6 +318,7 @@ Quantity,Name
 2,Grixis Battlemage
 1,Grixis Grimblade
 1,Grixis Illusionist
+1,Grixis Panorama
 1,Grixis Slavedriver
 1,Grixis Sojourners
 1,Growth Spiral
@@ -441,6 +444,7 @@ Quantity,Name
 1,Make It So
 1,Mana Cannons
 1,Manalith
+1,"Marchesa, Dealer of Death"
 1,Mardu Banner
 1,Mardu Hateblade
 1,Mardu Scout
@@ -580,7 +584,6 @@ Quantity,Name
 1,Rat Out
 2,Ravening Warg
 2,Ravenous Rats
-1,Reanimate
 1,Reaper of Sheoldred
 1,Reckless Impulse
 1,Reckoner's Bargain
@@ -635,7 +638,6 @@ Quantity,Name
 1,Seaside Citadel
 1,Sedraxis Specter
 1,"Sedris, the Traitor King"
-1,Seething Landscape
 1,"Sela, Tal Shiar Paradox"
 2,Selesnya Charm
 2,Selesnya Guildgate
@@ -742,7 +744,7 @@ Quantity,Name
 1,The Wanderer
 1,Theoretical Necromancer
 2,Theorix Annex
-2,Theorix Charm
+1,Theorix Charm
 1,Theorix Metamage // Omit Variables
 2,There's Coffee in that Nebula
 1,Thieves' Tools
@@ -771,7 +773,6 @@ Quantity,Name
 1,Traitorous Instinct
 1,Transguild Courier
 1,Transmogrant Altar
-1,Traumatize
 1,Traveler's Amulet
 1,"Traxos, Academy Guardian"
 1,"Traxos, Scourge Eternal"
