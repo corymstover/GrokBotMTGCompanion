@@ -1,5 +1,39 @@
 # Physical Magic collection — live status
 
+## December 16, 2026 — current collection
+
+The combined export contains **2,363 copies across 1,301 names**. Both 100-card proxy decks account for the entire 200-copy increase, matching by card name and quantity. They introduce 134 names to the export and add copies of 38 names already held as genuine cards. The genuine inventory remains **2,163 copies across 1,167 names**.
+
+| Allocation | Decks | Copies | Distinct names |
+| --- | ---: | ---: | ---: |
+| Genuine cards in decks | 5 | 460 | 298 |
+| Genuine cards available | | **1,703** | **928** |
+| Proxies in decks | 2 | 200 | 172 |
+
+### Current decks
+
+| Deck | Cards | Update |
+| --- | ---: | --- |
+| [Wick, the Whorled Mind](current_decks/Wick_EDH_IRL.csv) | 100 | Nine cards in and nine out. Retains 25 Rat Colony. |
+| [Dihada, Binder of Wills](current_decks/Dihada_EDH_IRL.csv) | 100 | Matches the prior export byte for byte. |
+| [Korvold, Fae-Cursed King](current_decks/Korvold_Jund_EDH_IRL.csv) | 100 | Matches the prior export byte for byte. |
+| [Y'shtola, Night's Blessed](current_decks/Yshtola_EDH_IRL.csv) | 100 | Matches the prior export byte for byte. |
+| [Mono-Red Madness](current_decks/MonoRed_Pauper_IRL.csv) | 60 | Matches the prior export byte for byte. |
+| [Lord Xander, the Collector](current_decks/Xander_Proxy_EDH_IRL.csv) | 100 | New all-proxy list, including the commander. No companion in the export. |
+| [The Ur-Dragon](current_decks/Ur_Dragon_Proxy_EDH_IRL.csv) | 100 | Stefanie’s new all-proxy list, including the commander. |
+
+Cory confirmed the original genuine Lord Xander deck was taken apart. Its 100 main-deck cards and separate local house-rule Lutri companion were released. After Wick’s swaps, availability rose from **1,602 to 1,703 copies** and from **865 to 928 names**. All 200 proxies stay assigned to their respective decks. Hypothetical builds, including RogSi, reserve zero copies.
+
+**Wick added** Blightbelly Rat, Crumbling Necropolis, Dark Ritual, Demonmail Hauberk, Diabolic Tutor, Ingris Stingerquill, Lich's Relic, Maestros Theater, and Mudflat Village.
+
+**Wick removed** Anoint with Affliction, Blazing Crescendo, Crosis's Catacombs, Decanter of Endless Water, Izzet Charm, Izzet Guildgate, Myr Convert, one Swamp, and Undercity Dire Rat.
+
+[Exact inventory upload](2026-12-16/Every_Card_we_own_IRL_uploaded.csv) · [Normalized combined inventory](2026-12-16/Every_Card_we_own_IRL.csv) · [Genuine inventory](2026-12-16/Genuine_inventory.csv) · [Proxy inventory](2026-12-16/Proxy_inventory.csv) · [Available genuine cards](current_available.csv) · [Exact deck ZIP](2026-12-16/Real_Life_Collection-12-16-2026.zip) · [Deck manifest](2026-12-16/decks/manifest.json) · [Card-by-card reconciliation](updates/2026-12-16_collection_reconciliation.json) · [Previous live state](2026-12-16/live_state_before_proxy_update)
+
+Verify with `python3 scripts/audit_physical_collection.py --check`.
+
+## Earlier December 16 genuine Xander lock-in
+
 **December 16, 2026.** Cory locked Lord Xander at 100 cards including the commander, plus Lutri as the separate local house-rule companion. Six decks reserve 561 of 2,163 owned copies. The available pool contains 1,602 copies across 865 distinct names.
 
 | Returned to the available pool | Reserved for Lord Xander |
@@ -12,7 +46,7 @@
 
 Each swap moves one copy in each direction. One Theorix Charm and one Maestros Theater remain available. Karlach, Fury of Avernus and Andoria are in the locked deck.
 
-[Locked export](2026-12-16/Cory_s_IRL_Lord_Xander_EDH_approved.csv) · [Available cards](current_available.csv) · [Change record](updates/2026-12-16_xander_owner_approved_upgrade.json) · [Master inventory](2026-12-15/Every_Card_we_own_IRL.csv)
+[Locked export](2026-12-16/Cory_s_IRL_Lord_Xander_EDH_approved.csv) · [Available cards at lock-in](2026-12-16/live_state_before_proxy_update/current_available.csv) · [Change record](updates/2026-12-16_xander_owner_approved_upgrade.json) · [Master inventory](2026-12-15/Every_Card_we_own_IRL.csv)
 
 ## December 15 inventory and deck update
 
@@ -83,7 +117,7 @@ Audit with `python3 scripts/audit_physical_collection.py --check`.
 
 ## Active decks in the December 6 snapshot
 
-- [Xander_EDH_IRL.csv](current_decks/Xander_EDH_IRL.csv) — 101 cards
+- [Xander_EDH_IRL.csv](2026-12-06/decks/Cory_s_IRL_Lord_Xander_EDH.csv) — 101 cards
 - [Dihada_EDH_IRL.csv](current_decks/Dihada_EDH_IRL.csv) — 100 cards
 - [Korvold_Jund_EDH_IRL.csv](current_decks/Korvold_Jund_EDH_IRL.csv) — 100 cards
 - [MonoRed_Pauper_IRL.csv](current_decks/MonoRed_Pauper_IRL.csv) — 60 cards
@@ -136,7 +170,7 @@ Audit: `python3 scripts/audit_physical_collection.py --check`. Prior live state 
 
 ## Active decks
 
-- [Xander_EDH_IRL.csv](current_decks/Xander_EDH_IRL.csv) — 101 cards
+- [Xander_EDH_IRL.csv](2026-12-04/evening_update/Cory_s_IRL_Lord_Xander_EDH_approved_v2.csv) — 101 cards
 - [Dihada_EDH_IRL.csv](current_decks/Dihada_EDH_IRL.csv) — 100 cards
 - [Korvold_Jund_EDH_IRL.csv](current_decks/Korvold_Jund_EDH_IRL.csv) — 100 cards
 - [MonoRed_Pauper_IRL.csv](current_decks/MonoRed_Pauper_IRL.csv) — 60 cards
@@ -170,7 +204,7 @@ All 100 Borg cards returned to the pool, including 17 Plains and 16 Swamps. Hist
 
 ## Active decks
 
-- [Xander_EDH_IRL.csv](current_decks/Xander_EDH_IRL.csv)
+- [Xander_EDH_IRL.csv](2026-12-04/live_state_before_xander_upgrade/current_decks/Xander_EDH_IRL.csv)
 - [Dihada_EDH_IRL.csv](current_decks/Dihada_EDH_IRL.csv)
 - [Korvold_Jund_EDH_IRL.csv](current_decks/Korvold_Jund_EDH_IRL.csv)
 - [MonoRed_Pauper_IRL.csv](current_decks/MonoRed_Pauper_IRL.csv)
@@ -194,7 +228,7 @@ All 100 Borg cards returned to the pool, including 17 Plains and 16 Swamps. Hist
 
 ## Current decks
 
-- [Xander_EDH_IRL.csv](current_decks/Xander_EDH_IRL.csv) — 101 cards
+- [Xander_EDH_IRL.csv](2026-12-04/Cory_s_IRL_Lord_Xander_EDH_approved.csv) — 101 cards
 - [Dihada_EDH_IRL.csv](current_decks/Dihada_EDH_IRL.csv) — 100 cards
 - [Korvold_Jund_EDH_IRL.csv](current_decks/Korvold_Jund_EDH_IRL.csv) — 100 cards
 - [Locutus_Orzhov_Borg_EDH_IRL.csv](current_decks/Locutus_Orzhov_Borg_EDH_IRL.csv) — 100 cards
@@ -257,7 +291,7 @@ November 29: [reconciliation](updates/2026-11-29_collection_reconciliation.json)
 
 | Deck | Slots |
 | --- | ---: |
-| [Lord Xander](current_decks/Xander_EDH_IRL.csv) | 100 + separate Lutri companion |
+| [Lord Xander](2026-11-30/decks/Cory_s_IRL_Lord_Xander_EDH.csv) | 100 + separate Lutri companion |
 | [Dihada](current_decks/Dihada_EDH_IRL.csv) | 100 |
 | [Korvold](current_decks/Korvold_Jund_EDH_IRL.csv) | 100 |
 | [Locutus](current_decks/Locutus_Orzhov_Borg_EDH_IRL.csv) | 100 |

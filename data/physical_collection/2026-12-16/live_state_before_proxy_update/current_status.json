@@ -1,0 +1,140 @@
+{
+  "as_of_date": "2026-12-16",
+  "source_master_inventory": "data/physical_collection/2026-12-15/Every_Card_we_own_IRL.csv",
+  "source_master_inventory_filename": "every_card we own irl (20).csv",
+  "source_master_inventory_sha256": "70854b77dec43b26fa39e10ee159cb2a9f474809a340ee683d3addf7cd44b6a4",
+  "source_archive": "Real_Life_Collection-12-15-2026.zip",
+  "source_archive_sha256": "e2fa16e6913fb9ee1fe7d97d99d3ad1c03c697e01d998234ccdf4681287a34bf",
+  "superseded_inventory_archive": "Real_Life_Entire-Collection-11-23-2026.zip",
+  "superseded_inventory_archive_sha256": "79d176872765309285b60dcfee546605a994b8ea4f27acfbebd1939cd715f04f",
+  "owner_confirmation": "Cory locked the uploaded Lord Xander list and confirmed the five swaps.",
+  "built_decks": [
+    "Xander_EDH_IRL.csv",
+    "Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv",
+    "Yshtola_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv"
+  ],
+  "active_built_decklists": {
+    "Xander_EDH_IRL.csv": "data/physical_collection/current_decks/Xander_EDH_IRL.csv",
+    "Dihada_EDH_IRL.csv": "data/physical_collection/current_decks/Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv": "data/physical_collection/current_decks/Korvold_Jund_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv": "data/physical_collection/current_decks/MonoRed_Pauper_IRL.csv",
+    "Yshtola_EDH_IRL.csv": "data/physical_collection/current_decks/Yshtola_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv": "data/physical_collection/current_decks/Wick_EDH_IRL.csv"
+  },
+  "owned_cards": 2163,
+  "owned_distinct_names": 1167,
+  "deck_slots_including_xander_companion": 561,
+  "physical_deck_cards_reserved": 561,
+  "reserved_cards": 561,
+  "proxy_cards_pending": 0,
+  "proxies_by_name": {},
+  "available_cards": 1602,
+  "available_distinct_names": 865,
+  "current_available_pool": "data/physical_collection/current_available.csv",
+  "xander_main_deck_cards_including_commander": 100,
+  "xander_companion": "Lutri, the Spellchaser",
+  "xander_companion_counted_outside_main_deck": true,
+  "xander_companion_status": "banned as official Commander companion; permitted by owner's local game store Rule 0 exception",
+  "historical_decklists_unchanged": true,
+  "original_inventory_snapshot": "2026-11-08",
+  "prior_collection_snapshot": "2026-12-12",
+  "owned_card_oracle_catalogue_as_of": "2026-11-08",
+  "owned_card_oracle_catalogue_is_current": false,
+  "disassembled_built_decks": [
+    "MonoBlack_Pauper_IRL.csv",
+    "Locutus_Orzhov_Borg_EDH_IRL.csv"
+  ],
+  "disassembly_event": "data/physical_collection/updates/2026-11-23_monoblack_devotion_disassembly.json",
+  "reconciliation_event": "data/physical_collection/updates/2026-12-15_collection_reconciliation.json",
+  "notable_absence_in_new_inventory": [],
+  "xander_current_deck_last_confirmed": "2026-12-16",
+  "xander_current_deck_update_event": "data/physical_collection/updates/2026-12-16_xander_owner_approved_upgrade.json",
+  "xander_current_deck_git_blob_sha": "a8b9bbf529899c461ce4b2860dd2406eb3ced1cc",
+  "uploaded_master_inventory_path": "data/physical_collection/2026-12-15/Every_Card_we_own_IRL_uploaded.csv",
+  "uploaded_master_inventory_sha256": "77abe0cb47d2c02640f89268908be00d6e733ede7dd6ff7427556acc8d857837",
+  "last_physical_inventory_correction": "2026-12-15",
+  "inventory_sale_event": "data/physical_collection/updates/2026-11-25_balrog_sale.json",
+  "dihada_current_deck_last_confirmed": "2026-12-15",
+  "dihada_current_deck_update_event": "data/physical_collection/updates/2026-12-15_collection_reconciliation.json",
+  "dihada_current_deck_git_blob_sha": "53199ba535b7c70e2bc740d9192cf91a7578afb9",
+  "dihada_approved_source": "data/physical_collection/2026-12-15/decks/Stefanie_s_Dihada_EDH_IRL.csv",
+  "dihada_approved_source_git_blob_sha": "53199ba535b7c70e2bc740d9192cf91a7578afb9",
+  "korvold_current_deck_last_confirmed": "2026-12-15",
+  "korvold_current_deck_update_event": "data/physical_collection/updates/2026-12-06_collection_reconciliation.json",
+  "korvold_current_deck_git_blob_sha": "bdbb7068225eb819de331fcc802894f3aadd56d5",
+  "source_deck_snapshot": "2026-12-15",
+  "source_deck_manifest": "data/physical_collection/2026-12-15/decks/manifest.json",
+  "xander_current_deck_source": "data/physical_collection/2026-12-16/Cory_s_IRL_Lord_Xander_EDH_approved.csv",
+  "monoblack_infect_build_event": "data/physical_collection/updates/2026-11-30_monoblack_infect_build.json",
+  "xander_current_deck_source_sha256": "9ccaa53c12538a6b1d9a0ac00547e7e87770e2432c75c2260fba8dd751d84874",
+  "borg_disassembly_event": "data/physical_collection/updates/2026-12-04_borg_disassembly.json",
+  "basic_land_building_policy": {
+    "regular_basic_lands_unrestricted": true,
+    "recorded_quantities": {
+      "Plains": 90,
+      "Island": 100,
+      "Swamp": 130,
+      "Mountain": 111,
+      "Forest": 80
+    },
+    "note": "Latest reconciled inventory counts; regular basics unrestricted for deckbuilding."
+  },
+  "collection_revision": "2026-12-16-xander-approved",
+  "available_pool_sha256": "0fbaeaf64333c7910e9b5838a5a180e6b55d39088b9fe49569d3f0182b4c08a9",
+  "dihada_current_deck_source_sha256": "e4db96af1bcaa511f4173626c97db22407ae9361424c76ae4d81ee60f7bf99d0",
+  "wick_current_deck_source": "data/physical_collection/2026-12-06/decks/Cory_s_IRL_Wick__the_Whorled_Mind_EDH_Deck.csv",
+  "wick_current_deck_update_event": "data/physical_collection/updates/2026-12-06_collection_reconciliation.json",
+  "inactive_decks_absent_from_latest_archive": [
+    "MonoBlack_Infect_Pauper_IRL.csv"
+  ],
+  "duplicate_source_rows_aggregated": {
+    "Agony Warp": [
+      1,
+      1
+    ],
+    "Bone Splinters": [
+      1,
+      1
+    ],
+    "Corpse Appraiser": [
+      1,
+      1
+    ],
+    "Crumbling Necropolis": [
+      1,
+      1
+    ],
+    "Dregscape Zombie": [
+      2,
+      1
+    ],
+    "Sarkhan the Masterless": [
+      1,
+      1
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ],
+    "Unstable Frontier": [
+      1,
+      1
+    ],
+    "Vectis Agents": [
+      1,
+      1
+    ],
+    "Zombie Outlander": [
+      1,
+      1
+    ]
+  },
+  "source_archive_path": "data/physical_collection/2026-12-15/Real_Life_Collection-12-15-2026.zip"
+}

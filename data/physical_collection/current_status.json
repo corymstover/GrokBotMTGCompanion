@@ -1,75 +1,78 @@
 {
   "as_of_date": "2026-12-16",
-  "source_master_inventory": "data/physical_collection/2026-12-15/Every_Card_we_own_IRL.csv",
-  "source_master_inventory_filename": "every_card we own irl (20).csv",
+  "source_master_inventory": "data/physical_collection/2026-12-16/Genuine_inventory.csv",
+  "source_master_inventory_filename": "every_card we own irl (21).csv",
   "source_master_inventory_sha256": "70854b77dec43b26fa39e10ee159cb2a9f474809a340ee683d3addf7cd44b6a4",
-  "source_archive": "Real_Life_Collection-12-15-2026.zip",
-  "source_archive_sha256": "e2fa16e6913fb9ee1fe7d97d99d3ad1c03c697e01d998234ccdf4681287a34bf",
+  "source_archive": "Real_Life_Collection-12-16-2026.zip",
+  "source_archive_sha256": "af278104b468d1b2dc88fc12f72b8c77c7372abce0aa945c02fe74a9596b6fad",
   "superseded_inventory_archive": "Real_Life_Entire-Collection-11-23-2026.zip",
   "superseded_inventory_archive_sha256": "79d176872765309285b60dcfee546605a994b8ea4f27acfbebd1939cd715f04f",
-  "owner_confirmation": "Cory locked the uploaded Lord Xander list and confirmed the five swaps.",
+  "owner_confirmation": "Cory confirmed the original physical Lord Xander deck was taken apart and its 101 cards released.",
   "built_decks": [
-    "Xander_EDH_IRL.csv",
     "Dihada_EDH_IRL.csv",
     "Korvold_Jund_EDH_IRL.csv",
     "MonoRed_Pauper_IRL.csv",
     "Yshtola_EDH_IRL.csv",
-    "Wick_EDH_IRL.csv"
+    "Wick_EDH_IRL.csv",
+    "Xander_Proxy_EDH_IRL.csv",
+    "Ur_Dragon_Proxy_EDH_IRL.csv"
   ],
   "active_built_decklists": {
-    "Xander_EDH_IRL.csv": "data/physical_collection/current_decks/Xander_EDH_IRL.csv",
     "Dihada_EDH_IRL.csv": "data/physical_collection/current_decks/Dihada_EDH_IRL.csv",
     "Korvold_Jund_EDH_IRL.csv": "data/physical_collection/current_decks/Korvold_Jund_EDH_IRL.csv",
     "MonoRed_Pauper_IRL.csv": "data/physical_collection/current_decks/MonoRed_Pauper_IRL.csv",
     "Yshtola_EDH_IRL.csv": "data/physical_collection/current_decks/Yshtola_EDH_IRL.csv",
-    "Wick_EDH_IRL.csv": "data/physical_collection/current_decks/Wick_EDH_IRL.csv"
+    "Wick_EDH_IRL.csv": "data/physical_collection/current_decks/Wick_EDH_IRL.csv",
+    "Xander_Proxy_EDH_IRL.csv": "data/physical_collection/current_decks/Xander_Proxy_EDH_IRL.csv",
+    "Ur_Dragon_Proxy_EDH_IRL.csv": "data/physical_collection/current_decks/Ur_Dragon_Proxy_EDH_IRL.csv"
   },
   "owned_cards": 2163,
   "owned_distinct_names": 1167,
-  "deck_slots_including_xander_companion": 561,
-  "physical_deck_cards_reserved": 561,
-  "reserved_cards": 561,
+  "deck_slots_including_xander_companion": 660,
+  "physical_deck_cards_reserved": 460,
+  "reserved_cards": 460,
   "proxy_cards_pending": 0,
   "proxies_by_name": {},
-  "available_cards": 1602,
-  "available_distinct_names": 865,
+  "available_cards": 1703,
+  "available_distinct_names": 928,
   "current_available_pool": "data/physical_collection/current_available.csv",
   "xander_main_deck_cards_including_commander": 100,
-  "xander_companion": "Lutri, the Spellchaser",
-  "xander_companion_counted_outside_main_deck": true,
-  "xander_companion_status": "banned as official Commander companion; permitted by owner's local game store Rule 0 exception",
+  "xander_companion": null,
+  "xander_companion_counted_outside_main_deck": false,
+  "xander_companion_status": "No companion in the current proxy list. The previous genuine list included Lutri under a local house rule.",
   "historical_decklists_unchanged": true,
   "original_inventory_snapshot": "2026-11-08",
-  "prior_collection_snapshot": "2026-12-12",
+  "prior_collection_snapshot": "2026-12-15",
   "owned_card_oracle_catalogue_as_of": "2026-11-08",
   "owned_card_oracle_catalogue_is_current": false,
   "disassembled_built_decks": [
     "MonoBlack_Pauper_IRL.csv",
-    "Locutus_Orzhov_Borg_EDH_IRL.csv"
+    "Locutus_Orzhov_Borg_EDH_IRL.csv",
+    "Xander_EDH_IRL.csv"
   ],
   "disassembly_event": "data/physical_collection/updates/2026-11-23_monoblack_devotion_disassembly.json",
-  "reconciliation_event": "data/physical_collection/updates/2026-12-15_collection_reconciliation.json",
+  "reconciliation_event": "data/physical_collection/updates/2026-12-16_collection_reconciliation.json",
   "notable_absence_in_new_inventory": [],
   "xander_current_deck_last_confirmed": "2026-12-16",
-  "xander_current_deck_update_event": "data/physical_collection/updates/2026-12-16_xander_owner_approved_upgrade.json",
-  "xander_current_deck_git_blob_sha": "a8b9bbf529899c461ce4b2860dd2406eb3ced1cc",
-  "uploaded_master_inventory_path": "data/physical_collection/2026-12-15/Every_Card_we_own_IRL_uploaded.csv",
-  "uploaded_master_inventory_sha256": "77abe0cb47d2c02640f89268908be00d6e733ede7dd6ff7427556acc8d857837",
-  "last_physical_inventory_correction": "2026-12-15",
+  "xander_current_deck_update_event": "data/physical_collection/updates/2026-12-16_collection_reconciliation.json",
+  "xander_current_deck_git_blob_sha": "aebbeefdbca6d503569e27ae02edb120d7659d32",
+  "uploaded_master_inventory_path": "data/physical_collection/2026-12-16/Every_Card_we_own_IRL_uploaded.csv",
+  "uploaded_master_inventory_sha256": "6c2860f0b546824bd98d5888d3eeb926b43130172f8059defb536c8fcb40ddc8",
+  "last_physical_inventory_correction": "2026-12-16",
   "inventory_sale_event": "data/physical_collection/updates/2026-11-25_balrog_sale.json",
-  "dihada_current_deck_last_confirmed": "2026-12-15",
+  "dihada_current_deck_last_confirmed": "2026-12-16",
   "dihada_current_deck_update_event": "data/physical_collection/updates/2026-12-15_collection_reconciliation.json",
   "dihada_current_deck_git_blob_sha": "53199ba535b7c70e2bc740d9192cf91a7578afb9",
   "dihada_approved_source": "data/physical_collection/2026-12-15/decks/Stefanie_s_Dihada_EDH_IRL.csv",
   "dihada_approved_source_git_blob_sha": "53199ba535b7c70e2bc740d9192cf91a7578afb9",
-  "korvold_current_deck_last_confirmed": "2026-12-15",
+  "korvold_current_deck_last_confirmed": "2026-12-16",
   "korvold_current_deck_update_event": "data/physical_collection/updates/2026-12-06_collection_reconciliation.json",
   "korvold_current_deck_git_blob_sha": "bdbb7068225eb819de331fcc802894f3aadd56d5",
-  "source_deck_snapshot": "2026-12-15",
-  "source_deck_manifest": "data/physical_collection/2026-12-15/decks/manifest.json",
-  "xander_current_deck_source": "data/physical_collection/2026-12-16/Cory_s_IRL_Lord_Xander_EDH_approved.csv",
+  "source_deck_snapshot": "2026-12-16",
+  "source_deck_manifest": "data/physical_collection/2026-12-16/decks/manifest.json",
+  "xander_current_deck_source": "data/physical_collection/2026-12-16/decks/Lord_Xander__the_Collector___IRL_Proxy_Deck__.csv",
   "monoblack_infect_build_event": "data/physical_collection/updates/2026-11-30_monoblack_infect_build.json",
-  "xander_current_deck_source_sha256": "9ccaa53c12538a6b1d9a0ac00547e7e87770e2432c75c2260fba8dd751d84874",
+  "xander_current_deck_source_sha256": "3befdc711772ad20f27fdebf5c8d21e6c4f5813425987390f0c8781572933ca4",
   "borg_disassembly_event": "data/physical_collection/updates/2026-12-04_borg_disassembly.json",
   "basic_land_building_policy": {
     "regular_basic_lands_unrestricted": true,
@@ -80,24 +83,62 @@
       "Mountain": 111,
       "Forest": 80
     },
-    "note": "Latest reconciled inventory counts; regular basics unrestricted for deckbuilding."
+    "note": "Genuine copies recorded in the collection. Regular basics are unrestricted for deckbuilding."
   },
-  "collection_revision": "2026-12-16-xander-approved",
-  "available_pool_sha256": "0fbaeaf64333c7910e9b5838a5a180e6b55d39088b9fe49569d3f0182b4c08a9",
+  "collection_revision": "2026-12-16-proxy-decks-and-wick",
+  "available_pool_sha256": "6682dad9e794b09ee15ef034189dcdddf6701fba34810a661779da0522d739bd",
   "dihada_current_deck_source_sha256": "e4db96af1bcaa511f4173626c97db22407ae9361424c76ae4d81ee60f7bf99d0",
-  "wick_current_deck_source": "data/physical_collection/2026-12-06/decks/Cory_s_IRL_Wick__the_Whorled_Mind_EDH_Deck.csv",
-  "wick_current_deck_update_event": "data/physical_collection/updates/2026-12-06_collection_reconciliation.json",
+  "wick_current_deck_source": "data/physical_collection/2026-12-16/decks/Cory_s_IRL_Wick__the_Whorled_Mind_EDH_Deck.csv",
+  "wick_current_deck_update_event": "data/physical_collection/updates/2026-12-16_collection_reconciliation.json",
   "inactive_decks_absent_from_latest_archive": [
     "MonoBlack_Infect_Pauper_IRL.csv"
   ],
   "duplicate_source_rows_aggregated": {
+    "Aggravated Assault": [
+      1,
+      1
+    ],
     "Agony Warp": [
+      1,
+      1
+    ],
+    "An Offer You Can't Refuse": [
+      1,
+      1
+    ],
+    "Ancient Tomb": [
+      1,
+      1
+    ],
+    "Arcane Signet": [
+      1,
+      7,
+      1
+    ],
+    "Beast Within": [
+      1,
+      1
+    ],
+    "Blasphemous Act": [
       1,
       1
     ],
     "Bone Splinters": [
       1,
       1
+    ],
+    "Bruvac the Grandiloquent": [
+      1,
+      1
+    ],
+    "City of Brass": [
+      1,
+      1
+    ],
+    "Command Tower": [
+      1,
+      1,
+      4
     ],
     "Corpse Appraiser": [
       1,
@@ -107,19 +148,140 @@
       1,
       1
     ],
+    "Crux of Fate": [
+      1,
+      1
+    ],
+    "Dark Ritual": [
+      1,
+      1
+    ],
+    "Demonic Tutor": [
+      1,
+      1
+    ],
+    "Dragonlord's Servant": [
+      1,
+      1
+    ],
     "Dregscape Zombie": [
       2,
+      1
+    ],
+    "Exotic Orchard": [
+      1,
+      2
+    ],
+    "Faeburrow Elder": [
+      1,
+      1
+    ],
+    "Farseek": [
+      1,
+      1
+    ],
+    "Fellwar Stone": [
+      1,
+      3
+    ],
+    "Forest": [
+      1,
+      80
+    ],
+    "Fraying Sanity": [
+      1,
+      1
+    ],
+    "Island": [
+      1,
+      102
+    ],
+    "Karlach, Fury of Avernus": [
+      1,
+      1
+    ],
+    "Lathliss, Dragon Queen": [
+      1,
+      1
+    ],
+    "Mana Confluence": [
+      1,
+      1
+    ],
+    "Marsh Flats": [
+      1,
+      1
+    ],
+    "Mindcrank": [
+      1,
+      1
+    ],
+    "Mountain": [
+      1,
+      113
+    ],
+    "Plains": [
+      1,
+      90
+    ],
+    "Reanimate": [
+      1,
+      1
+    ],
+    "Rhystic Study": [
+      1,
       1
     ],
     "Sarkhan the Masterless": [
       1,
       1
     ],
+    "Scalding Tarn": [
+      1,
+      1
+    ],
+    "Sol Ring": [
+      1,
+      1,
+      3
+    ],
     "Spread the Sickness": [
       1,
       1
     ],
+    "Stomping Ground": [
+      1,
+      1
+    ],
+    "Swamp": [
+      1,
+      132
+    ],
+    "Swiftfoot Boots": [
+      1,
+      2
+    ],
+    "Swords to Plowshares": [
+      1,
+      1
+    ],
+    "Syr Konrad, the Grim": [
+      1,
+      1
+    ],
+    "Talisman of Dominance": [
+      1,
+      2
+    ],
+    "Talisman of Indulgence": [
+      1,
+      1
+    ],
     "Temple of the False God": [
+      1,
+      1
+    ],
+    "Toxic Deluge": [
       1,
       1
     ],
@@ -136,5 +298,39 @@
       1
     ]
   },
-  "source_archive_path": "data/physical_collection/2026-12-15/Real_Life_Collection-12-15-2026.zip"
+  "source_archive_path": "data/physical_collection/2026-12-16/Real_Life_Collection-12-16-2026.zip",
+  "reported_inventory": "data/physical_collection/2026-12-16/Every_Card_we_own_IRL.csv",
+  "reported_inventory_sha256": "aff91e82c904cf442fadc95e00aa225fce1b90088d6b47e96c6ef4c8ba667cdd",
+  "reported_cards": 2363,
+  "reported_distinct_names": 1301,
+  "proxy_inventory": "data/physical_collection/2026-12-16/Proxy_inventory.csv",
+  "proxy_inventory_sha256": "3fdec2308d41761167c3418d3b8e0ea3f0c7664b88290ddc04a13e9cb486c10a",
+  "proxy_cards_in_built_decks": 200,
+  "proxy_distinct_names": 172,
+  "available_proxy_cards": 0,
+  "genuine_decks": [
+    "Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv",
+    "Yshtola_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv"
+  ],
+  "proxy_decks": [
+    "Xander_Proxy_EDH_IRL.csv",
+    "Ur_Dragon_Proxy_EDH_IRL.csv"
+  ],
+  "deck_slots": 660,
+  "xander_genuine_disassembly_event": "data/physical_collection/updates/2026-12-16_collection_reconciliation.json",
+  "ur_dragon_current_deck_update_event": "data/physical_collection/updates/2026-12-16_collection_reconciliation.json",
+  "ur_dragon_current_deck_source": "data/physical_collection/2026-12-16/decks/Stefanie_s_Ur_Dragon___IRL_Proxy_Deck__.csv",
+  "ur_dragon_current_deck_source_sha256": "0c7f2061f9379d21591c3ccb7ed12f85bc04eddc1d890e825fac7ba6ef36e31b",
+  "ur_dragon_current_deck_git_blob_sha": "bb513f5a5fe6d33e3bd0c91ab953d74fec247e0a",
+  "ur_dragon_current_deck_last_confirmed": "2026-12-16",
+  "wick_current_deck_source_sha256": "bb31564f5b8b530745aea7e06ac8bc394d6982105511d200b55bcc0c53049a79",
+  "wick_current_deck_git_blob_sha": "f946e9ecf46aa29a54ae6e036e7b421be692372d",
+  "wick_current_deck_last_confirmed": "2026-12-16",
+  "korvold_current_deck_source": "data/physical_collection/2026-12-16/decks/Stefanie_s_IRL_Jund_EDH.csv",
+  "korvold_current_deck_source_sha256": "49c18d47d2a9f9cd1cc80d1b533723f30d6c8daba3ea657595bf8ecbb90e9688",
+  "dihada_current_deck_source": "data/physical_collection/2026-12-16/decks/Stefanie_s_Dihada_EDH_IRL.csv",
+  "inventory_counting_policy": "Reported totals include both genuine cards and the two proxy decks. Owned, reserved, and available quantities count genuine cards. Pending proxies are unfilled slots; all 200 deck proxies are present."
 }

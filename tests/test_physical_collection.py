@@ -273,5 +273,29 @@ class December16XanderTests(unittest.TestCase):
                                                   "Eldritch Pact", "Glimpse the Unthinkable", "Eject the Warp Core"]))
 
 
+class December16ProxyCollectionTests(unittest.TestCase):
+    def test_owner_uploads_and_proxy_allocation(self):
+        snapshot = BASE / "2026-12-16"
+        self.assertEqual(audit.sha256((snapshot / "Every_Card_we_own_IRL_uploaded.csv").read_bytes()),
+                         "6c2860f0b546824bd98d5888d3eeb926b43130172f8059defb536c8fcb40ddc8")
+        self.assertEqual(audit.sha256((snapshot / "Real_Life_Collection-12-16-2026.zip").read_bytes()),
+                         "af278104b468d1b2dc88fc12f72b8c77c7372abce0aa945c02fe74a9596b6fad")
+        genuine = read_csv(snapshot / "Genuine_inventory.csv")
+        proxy = read_csv(snapshot / "Proxy_inventory.csv")
+        self.assertEqual((sum(genuine.values()), len(genuine)), (2163, 1167))
+        self.assertEqual((sum(proxy.values()), len(proxy)), (200, 172))
+        self.assertEqual((genuine["Bruvac the Grandiloquent"], proxy["Bruvac the Grandiloquent"]), (1, 1))
+        self.assertEqual((genuine["Underground Sea"], proxy["Underground Sea"]), (0, 2))
+
+    def test_previous_same_day_xander_lock_remains_reproducible(self):
+        from audit_physical_collection_mail import verify as verify_inventory
+        from audit_physical_collection_xander import verify_locked_update
+
+        frozen = BASE / "2026-12-16" / "live_state_before_proxy_update"
+        with redirect_stdout(io.StringIO()):
+            result = verify_locked_update(frozen, False, verify_inventory)
+        self.assertEqual((result["physical_reserved"], result["available"], result["available_names"]), (561, 1602, 865))
+
+
 if __name__ == "__main__":
     unittest.main()

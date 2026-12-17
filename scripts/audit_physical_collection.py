@@ -73,6 +73,10 @@ def csv_bytes(counts: Counter[str]) -> bytes:
 
 
 def main(write: bool) -> None:
+    if CURRENT_STATUS.exists() and json.loads(CURRENT_STATUS.read_bytes()).get("collection_revision") == "2026-12-16-proxy-decks-and-wick":
+        from audit_physical_collection_proxy_decks import verify
+        verify(write=write)
+        return
     if CURRENT_STATUS.exists() and json.loads(CURRENT_STATUS.read_text()).get("collection_revision") == "2026-12-16-xander-approved":
         from audit_physical_collection_mail import verify as verify_inventory
         from audit_physical_collection_xander import verify_locked_update

@@ -1,15 +1,16 @@
 Quantity,Name
 1,Aetherize
 1,Andoria
-1,Anoint with Affliction
 1,Arcane Signet
 1,Ashnod the Uncaring
-1,Blazing Crescendo
+1,Blightbelly Rat
 1,Charcoal Diamond
 1,Chittering Witch
-1,Crosis's Catacombs
 1,Crosis's Charm
-1,Decanter of Endless Water
+1,Crumbling Necropolis
+1,Dark Ritual
+1,Demonmail Hauberk
+1,Diabolic Tutor
 1,Dimir Guildgate
 1,Dimir Signet
 1,Dismal Backwater
@@ -23,13 +24,14 @@ Quantity,Name
 1,Grixis Charm
 1,Hammer of Purphoros
 1,Ichor Rats
+1,Ingris Stingerquill
 7,Island
-1,Izzet Charm
-1,Izzet Guildgate
 1,Izzet Signet
 1,"Karumonix, the Rat King"
+1,Lich's Relic
+1,Maestros Theater
 7,Mountain
-1,Myr Convert
+1,Mudflat Village
 1,Phyresis
 1,Piper of the Swarm
 1,Psychic Strike
@@ -41,13 +43,12 @@ Quantity,Name
 1,Romulus
 1,Scrounge for Eternity
 1,Sky Diamond
-13,Swamp
+12,Swamp
 1,Swiftwater Cliffs
 1,Terramorphic Expanse
 1,Test of Priorities
 1,"Tetsuko Umezawa, Fugitive"
 1,Thrumming Stone
-1,Undercity Dire Rat
 1,Wayfarer's Bauble
 1,"Wick, the Whorled Mind"
 1,Wizard's Staff
