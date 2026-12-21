@@ -1,4 +1,4 @@
-"""Verify the December 16 mixed collection export against the previous genuine inventory."""
+"""Reconcile genuine holdings and built proxy decks against the owner's exports."""
 import csv
 import hashlib
 import json
@@ -61,8 +61,10 @@ def verify(write=False, state_dir=BASE):
     old = json.loads((old_dir / "current_status.json").read_bytes())
     assert old["source_master_inventory"] == event["prior_master_inventory"]
     prior = read_csv(ROOT / old["source_master_inventory"])
-    assert changes(prior, reported) == event["reported_inventory_changes"]
-    assert sorted(reported.keys() - prior.keys()) == event["new_export_names"]
+    inventory_only = event["revision"] == "inventory-refresh"
+    previous_reported = read_csv(ROOT / old["reported_inventory"]) if inventory_only else prior
+    assert changes(previous_reported, reported) == event["reported_inventory_changes"]
+    assert sorted(reported.keys() - previous_reported.keys()) == event["new_export_names"]
 
     proxies, reserved = Counter(), Counter()
     unchanged, modified = [], {}
@@ -70,7 +72,16 @@ def verify(write=False, state_dir=BASE):
     active = state_dir / "current_decks"
     assert set(mapping) == set(state["built_decks"]) == {p.name for p in active.glob("*.csv")}
     assert state["active_built_decklists"] == {n: str((BASE / "current_decks" / n).relative_to(ROOT)) for n in mapping}
-    assert set(state["proxy_decks"]) == set(event["new_proxy_decks"]) == set(mapping) - set(old["built_decks"])
+    if inventory_only:
+        assert set(mapping) == set(old["built_decks"])
+        assert set(state["proxy_decks"]) == set(old["proxy_decks"])
+        old_manifest = json.loads((ROOT / old["source_deck_manifest"]).read_bytes())
+        old_mapping = old_manifest["source_deck_mapping"]
+        assert event["renamed_archive_members"] == {
+            old_mapping[name]: member for name, member in mapping.items() if old_mapping[name] != member
+        }
+    else:
+        assert set(state["proxy_decks"]) == set(event["new_proxy_decks"]) == set(mapping) - set(old["built_decks"])
     assert set(state["genuine_decks"]) == set(mapping) - set(state["proxy_decks"])
     assert set(decks["allocation_by_deck"]) == set(decks["deck_counts"]) == set(mapping)
     assert set(decks["file_sha256"]) == set(mapping.values())
@@ -92,20 +103,22 @@ def verify(write=False, state_dir=BASE):
                 assert name == "MonoRed_Pauper_IRL.csv" and size == 60
             if name in state["proxy_decks"]:
                 assert decks["allocation_by_deck"][name] == "proxy" and "Proxy" in member
-                assert event["new_proxy_decks"][name] == size
+                if not inventory_only:
+                    assert event["new_proxy_decks"][name] == size
                 proxies.update(cards)
             else:
                 assert decks["allocation_by_deck"][name] == "genuine" and "Proxy" not in member
                 reserved.update(cards)
+            if name in old["built_decks"]:
                 previous = old_dir / "current_decks" / name
                 if live.read_bytes() == previous.read_bytes():
                     unchanged.append(name)
                 else:
                     modified[name] = changes(read_csv(previous), cards)
     assert sorted(unchanged) == event["byte_identical_decks"] and modified == event["deck_changes"]
-    assert prior + proxies == reported
     genuine = read_csv(ROOT / state["source_master_inventory"])
-    assert genuine == prior and changes(prior, genuine) == event["genuine_inventory_changes"]
+    assert genuine + proxies == reported
+    assert changes(prior, genuine) == event["genuine_inventory_changes"]
     assert proxies == read_csv(ROOT / state["proxy_inventory"])
     assert not (reserved - genuine)
     available = genuine - reserved
@@ -122,20 +135,26 @@ def verify(write=False, state_dir=BASE):
     assert state["proxy_cards_pending"] == state["available_proxy_cards"] == 0 and not state["proxies_by_name"]
     assert not state["xander_companion"] and not state["xander_companion_counted_outside_main_deck"]
 
-    release = event["disassembly"]
-    assert {release["deck"]} == set(old["built_decks"]) - set(mapping)
-    assert release["deck"] in state["disassembled_built_decks"]
-    assert ROOT / release["previous_deck"] == old_dir / "current_decks" / release["deck"]
-    released = read_csv(ROOT / release["previous_deck"])
-    assert released == Counter(release["released_by_name"])
-    assert released[release["companion"]] == 1 and sum(released.values()) == release["copies_released"] == release["main_including_commander"] + 1
     previous_pool = read_csv(old_dir / "current_available.csv")
     assert changes(previous_pool, available) == event["available_pool_changes"]
-    reconstructed = previous_pool + released
-    for delta in modified.values():
-        reconstructed.update(delta["removed"])
-        reconstructed.subtract(delta["added"])
-    assert reconstructed == available
+    if inventory_only:
+        assert set(unchanged) == set(mapping)
+        assert proxies == read_csv(ROOT / old["proxy_inventory"])
+        assert changes(previous_pool, available) == changes(prior, genuine)
+    else:
+        assert genuine == prior
+        release = event["disassembly"]
+        assert {release["deck"]} == set(old["built_decks"]) - set(mapping)
+        assert release["deck"] in state["disassembled_built_decks"]
+        assert ROOT / release["previous_deck"] == old_dir / "current_decks" / release["deck"]
+        released = read_csv(ROOT / release["previous_deck"])
+        assert released == Counter(release["released_by_name"])
+        assert released[release["companion"]] == 1 and sum(released.values()) == release["copies_released"] == release["main_including_commander"] + 1
+        reconstructed = previous_pool + released
+        for delta in modified.values():
+            reconstructed.update(delta["removed"])
+            reconstructed.subtract(delta["added"])
+        assert reconstructed == available
     assert (sum(available.values()), len(available)) == (state["available_cards"], state["available_distinct_names"])
     pool = available_csv(available, genuine)
     assert hashlib.sha256(pool).hexdigest() == state["available_pool_sha256"] == event["available_pool_sha256"]

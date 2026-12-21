@@ -1,6 +1,21 @@
 # Physical Magic collection — live status
 
-## December 16, 2026 — current collection
+## December 20, 2026 — current collection
+
+The combined export contains **2,388 copies across 1,317 names**. The December 20 update adds 25 genuine copies across 21 names. Of those, 16 names are new to the combined export. Cruel Calculations, Malakir Rebirth // Malakir Mire, and Strionic Resonator each gained a first genuine copy alongside an existing deck proxy.
+
+| Collection | Copies | Distinct names |
+| --- | ---: | ---: |
+| Genuine cards owned | 2,188 | 1,186 |
+| Genuine cards in five built decks | 460 | 298 |
+| Genuine cards available | **1,728** | **948** |
+| Proxies in the Xander and Ur-Dragon decks | 200 | 172 |
+
+All seven deck CSVs match December 16 byte for byte. The ZIP uses a new filename for Cory's Xander proxy list. All 25 added cards are available for deckbuilding.
+
+[Available genuine cards](current_available.csv) · [Genuine inventory](2026-12-20/Genuine_inventory.csv) · [Exact inventory upload](2026-12-20/Every_Card_we_own_IRL_uploaded.csv) · [Exact deck ZIP](2026-12-20/Real_Life_Collection-12-20-2026.zip) · [Snapshot manifest](2026-12-20/manifest.json) · [Card-by-card changes](updates/2026-12-20_collection_reconciliation.json)
+
+## December 16, 2026 — proxy decks and Wick update
 
 The combined export contains **2,363 copies across 1,301 names**. Both 100-card proxy decks account for the entire 200-copy increase, matching by card name and quantity. They introduce 134 names to the export and add copies of 38 names already held as genuine cards. The genuine inventory remains **2,163 copies across 1,167 names**.
 
@@ -10,7 +25,7 @@ The combined export contains **2,363 copies across 1,301 names**. Both 100-card 
 | Genuine cards available | | **1,703** | **928** |
 | Proxies in decks | 2 | 200 | 172 |
 
-### Current decks
+### December 16 decks
 
 | Deck | Cards | Update |
 | --- | ---: | --- |
@@ -28,7 +43,7 @@ Cory confirmed the original genuine Lord Xander deck was taken apart. Its 100 ma
 
 **Wick removed** Anoint with Affliction, Blazing Crescendo, Crosis's Catacombs, Decanter of Endless Water, Izzet Charm, Izzet Guildgate, Myr Convert, one Swamp, and Undercity Dire Rat.
 
-[Exact inventory upload](2026-12-16/Every_Card_we_own_IRL_uploaded.csv) · [Normalized combined inventory](2026-12-16/Every_Card_we_own_IRL.csv) · [Genuine inventory](2026-12-16/Genuine_inventory.csv) · [Proxy inventory](2026-12-16/Proxy_inventory.csv) · [Available genuine cards](current_available.csv) · [Exact deck ZIP](2026-12-16/Real_Life_Collection-12-16-2026.zip) · [Deck manifest](2026-12-16/decks/manifest.json) · [Card-by-card reconciliation](updates/2026-12-16_collection_reconciliation.json) · [Previous live state](2026-12-16/live_state_before_proxy_update)
+[Exact inventory upload](2026-12-16/Every_Card_we_own_IRL_uploaded.csv) · [Normalized combined inventory](2026-12-16/Every_Card_we_own_IRL.csv) · [Genuine inventory](2026-12-16/Genuine_inventory.csv) · [Proxy inventory](2026-12-16/Proxy_inventory.csv) · [December 16 available cards](2026-12-20/live_state_before_update/current_available.csv) · [Exact deck ZIP](2026-12-16/Real_Life_Collection-12-16-2026.zip) · [Deck manifest](2026-12-16/decks/manifest.json) · [Card-by-card reconciliation](updates/2026-12-16_collection_reconciliation.json) · [Previous live state](2026-12-16/live_state_before_proxy_update)
 
 Verify with `python3 scripts/audit_physical_collection.py --check`.
 

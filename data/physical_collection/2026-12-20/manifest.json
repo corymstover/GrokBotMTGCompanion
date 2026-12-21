@@ -1,0 +1,29 @@
+{
+  "as_of_date": "2026-12-20",
+  "revision": "inventory-refresh",
+  "source_inventory_filename": "every_card we own irl (22).csv",
+  "uploaded_master_inventory": "data/physical_collection/2026-12-20/Every_Card_we_own_IRL_uploaded.csv",
+  "uploaded_inventory_sha256": "d45db4be8db40ad148c2751953110ae112374f5699927ee444dfe6ecae80f943",
+  "reported_inventory": "data/physical_collection/2026-12-20/Every_Card_we_own_IRL.csv",
+  "reported_inventory_sha256": "1a9486b62f9693470ff9025dd32d53a99d336c16a6a4b5c7ff06c6bb5b0d8963",
+  "source_master_inventory": "data/physical_collection/2026-12-20/Genuine_inventory.csv",
+  "source_inventory_sha256": "3bb291ada500eec27a4ff2f11b7ca60b5bd5f8f745e926d00678ee7de8aaf572",
+  "proxy_inventory": "data/physical_collection/2026-12-20/Proxy_inventory.csv",
+  "proxy_inventory_sha256": "3fdec2308d41761167c3418d3b8e0ea3f0c7664b88290ddc04a13e9cb486c10a",
+  "source_archive": "data/physical_collection/2026-12-20/Real_Life_Collection-12-20-2026.zip",
+  "source_archive_sha256": "03a769ff12c572130019f42356aad2f6a21324e7cd5bb37b4d50ae6fe9cab17f",
+  "source_deck_manifest": "data/physical_collection/2026-12-20/decks/manifest.json",
+  "reported": {
+    "copies": 2388,
+    "distinct_names": 1317
+  },
+  "genuine": {
+    "copies": 2188,
+    "distinct_names": 1186
+  },
+  "proxy": {
+    "copies": 200,
+    "distinct_names": 172
+  },
+  "reconciliation_event": "data/physical_collection/updates/2026-12-20_collection_reconciliation.json"
+}

@@ -297,5 +297,25 @@ class December16ProxyCollectionTests(unittest.TestCase):
         self.assertEqual((result["physical_reserved"], result["available"], result["available_names"]), (561, 1602, 865))
 
 
+class December20CollectionTests(unittest.TestCase):
+    def test_archived_uploads_and_first_genuine_copies(self):
+        snapshot = BASE / "2026-12-20"
+        self.assertEqual(audit.sha256((snapshot / "Every_Card_we_own_IRL_uploaded.csv").read_bytes()),
+                         "d45db4be8db40ad148c2751953110ae112374f5699927ee444dfe6ecae80f943")
+        self.assertEqual(audit.sha256((snapshot / "Real_Life_Collection-12-20-2026.zip").read_bytes()),
+                         "03a769ff12c572130019f42356aad2f6a21324e7cd5bb37b4d50ae6fe9cab17f")
+        prior = read_csv(BASE / "2026-12-16" / "Genuine_inventory.csv")
+        genuine = read_csv(snapshot / "Genuine_inventory.csv")
+        proxies = read_csv(snapshot / "Proxy_inventory.csv")
+        self.assertEqual((sum(genuine.values()), len(genuine)), (2188, 1186))
+        for name in ["Cruel Calculations", "Malakir Rebirth // Malakir Mire", "Strionic Resonator"]:
+            self.assertEqual((prior[name], genuine[name], proxies[name]), (0, 1, 1))
+
+    def test_previous_proxy_deck_transition_remains_reproducible(self):
+        from audit_physical_collection_proxy_decks import verify
+        with redirect_stdout(io.StringIO()):
+            verify(state_dir=BASE / "2026-12-20" / "live_state_before_update")
+
+
 if __name__ == "__main__":
     unittest.main()

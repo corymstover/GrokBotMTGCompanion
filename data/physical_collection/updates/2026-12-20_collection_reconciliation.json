@@ -1,0 +1,364 @@
+{
+  "schema": "mtg-physical-collection-reconciliation/v2",
+  "date": "2026-12-20",
+  "revision": "inventory-refresh",
+  "prior_live_state": "data/physical_collection/2026-12-20/live_state_before_update/current_status.json",
+  "prior_master_inventory": "data/physical_collection/2026-12-16/Genuine_inventory.csv",
+  "snapshot_manifest": "data/physical_collection/2026-12-20/manifest.json",
+  "source_deck_manifest": "data/physical_collection/2026-12-20/decks/manifest.json",
+  "reported_inventory_changes": {
+    "added": {
+      "Ayara, First of Locthwain": 1,
+      "Blood Artist": 1,
+      "Clearwater Pathway // Murkwater Pathway": 1,
+      "Cruel Calculations": 1,
+      "Faithless Looting": 2,
+      "Hexing Squelcher": 1,
+      "Lightning Bolt": 1,
+      "Longshot, Rebel Bowman": 1,
+      "Malakir Rebirth // Malakir Mire": 1,
+      "Minas Tirith": 1,
+      "Mr. Spock, Science Officer": 1,
+      "Norman Osborn // Green Goblin": 1,
+      "Painful Quandary": 1,
+      "Red Elemental Blast": 4,
+      "Rivendell": 1,
+      "Strionic Resonator": 1,
+      "The Master of Lake-town": 1,
+      "The Water Crystal": 1,
+      "Vivi Ornitier": 1,
+      "Wastewood Verge": 1,
+      "Windbrisk Heights": 1
+    },
+    "removed": {}
+  },
+  "new_export_names": [
+    "Ayara, First of Locthwain",
+    "Blood Artist",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Hexing Squelcher",
+    "Longshot, Rebel Bowman",
+    "Minas Tirith",
+    "Mr. Spock, Science Officer",
+    "Norman Osborn // Green Goblin",
+    "Painful Quandary",
+    "Red Elemental Blast",
+    "Rivendell",
+    "The Master of Lake-town",
+    "The Water Crystal",
+    "Vivi Ornitier",
+    "Wastewood Verge",
+    "Windbrisk Heights"
+  ],
+  "genuine_inventory_changes": {
+    "added": {
+      "Ayara, First of Locthwain": 1,
+      "Blood Artist": 1,
+      "Clearwater Pathway // Murkwater Pathway": 1,
+      "Cruel Calculations": 1,
+      "Faithless Looting": 2,
+      "Hexing Squelcher": 1,
+      "Lightning Bolt": 1,
+      "Longshot, Rebel Bowman": 1,
+      "Malakir Rebirth // Malakir Mire": 1,
+      "Minas Tirith": 1,
+      "Mr. Spock, Science Officer": 1,
+      "Norman Osborn // Green Goblin": 1,
+      "Painful Quandary": 1,
+      "Red Elemental Blast": 4,
+      "Rivendell": 1,
+      "Strionic Resonator": 1,
+      "The Master of Lake-town": 1,
+      "The Water Crystal": 1,
+      "Vivi Ornitier": 1,
+      "Wastewood Verge": 1,
+      "Windbrisk Heights": 1
+    },
+    "removed": {}
+  },
+  "duplicate_source_rows_aggregated": {
+    "Aggravated Assault": [
+      1,
+      1
+    ],
+    "Agony Warp": [
+      1,
+      1
+    ],
+    "An Offer You Can't Refuse": [
+      1,
+      1
+    ],
+    "Ancient Tomb": [
+      1,
+      1
+    ],
+    "Arcane Signet": [
+      1,
+      7,
+      1
+    ],
+    "Beast Within": [
+      1,
+      1
+    ],
+    "Blasphemous Act": [
+      1,
+      1
+    ],
+    "Bone Splinters": [
+      1,
+      1
+    ],
+    "Bruvac the Grandiloquent": [
+      1,
+      1
+    ],
+    "City of Brass": [
+      1,
+      1
+    ],
+    "Command Tower": [
+      1,
+      1,
+      4
+    ],
+    "Corpse Appraiser": [
+      1,
+      1
+    ],
+    "Cruel Calculations": [
+      1,
+      1
+    ],
+    "Crumbling Necropolis": [
+      1,
+      1
+    ],
+    "Crux of Fate": [
+      1,
+      1
+    ],
+    "Dark Ritual": [
+      1,
+      1
+    ],
+    "Demonic Tutor": [
+      1,
+      1
+    ],
+    "Dragonlord's Servant": [
+      1,
+      1
+    ],
+    "Dregscape Zombie": [
+      2,
+      1
+    ],
+    "Exotic Orchard": [
+      1,
+      2
+    ],
+    "Faeburrow Elder": [
+      1,
+      1
+    ],
+    "Faithless Looting": [
+      5,
+      2
+    ],
+    "Farseek": [
+      1,
+      1
+    ],
+    "Fellwar Stone": [
+      1,
+      3
+    ],
+    "Forest": [
+      1,
+      80
+    ],
+    "Fraying Sanity": [
+      1,
+      1
+    ],
+    "Island": [
+      1,
+      102
+    ],
+    "Karlach, Fury of Avernus": [
+      1,
+      1
+    ],
+    "Lathliss, Dragon Queen": [
+      1,
+      1
+    ],
+    "Lightning Bolt": [
+      4,
+      1
+    ],
+    "Malakir Rebirth // Malakir Mire": [
+      1,
+      1
+    ],
+    "Mana Confluence": [
+      1,
+      1
+    ],
+    "Marsh Flats": [
+      1,
+      1
+    ],
+    "Mindcrank": [
+      1,
+      1
+    ],
+    "Mountain": [
+      1,
+      113
+    ],
+    "Plains": [
+      1,
+      90
+    ],
+    "Reanimate": [
+      1,
+      1
+    ],
+    "Rhystic Study": [
+      1,
+      1
+    ],
+    "Sarkhan the Masterless": [
+      1,
+      1
+    ],
+    "Scalding Tarn": [
+      1,
+      1
+    ],
+    "Sol Ring": [
+      1,
+      1,
+      3
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Stomping Ground": [
+      1,
+      1
+    ],
+    "Strionic Resonator": [
+      1,
+      1
+    ],
+    "Swamp": [
+      1,
+      132
+    ],
+    "Swiftfoot Boots": [
+      1,
+      2
+    ],
+    "Swords to Plowshares": [
+      1,
+      1
+    ],
+    "Syr Konrad, the Grim": [
+      1,
+      1
+    ],
+    "Talisman of Dominance": [
+      1,
+      2
+    ],
+    "Talisman of Indulgence": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ],
+    "Toxic Deluge": [
+      1,
+      1
+    ],
+    "Unstable Frontier": [
+      1,
+      1
+    ],
+    "Vectis Agents": [
+      1,
+      1
+    ],
+    "Zombie Outlander": [
+      1,
+      1
+    ]
+  },
+  "exported_inventory": {
+    "copies": 2388,
+    "distinct_names": 1317
+  },
+  "genuine_inventory": {
+    "copies": 2188,
+    "distinct_names": 1186
+  },
+  "proxy_inventory": {
+    "copies": 200,
+    "distinct_names": 172
+  },
+  "genuine_reserved": {
+    "copies": 460,
+    "distinct_names": 298
+  },
+  "available_genuine": {
+    "copies": 1728,
+    "distinct_names": 948
+  },
+  "deck_changes": {},
+  "byte_identical_decks": [
+    "Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv",
+    "Ur_Dragon_Proxy_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv",
+    "Xander_Proxy_EDH_IRL.csv",
+    "Yshtola_EDH_IRL.csv"
+  ],
+  "renamed_archive_members": {
+    "Lord_Xander__the_Collector___IRL_Proxy_Deck__.csv": "Cory_s_Xander___IRL_Proxy_Deck__.csv"
+  },
+  "available_pool_changes": {
+    "added": {
+      "Ayara, First of Locthwain": 1,
+      "Blood Artist": 1,
+      "Clearwater Pathway // Murkwater Pathway": 1,
+      "Cruel Calculations": 1,
+      "Faithless Looting": 2,
+      "Hexing Squelcher": 1,
+      "Lightning Bolt": 1,
+      "Longshot, Rebel Bowman": 1,
+      "Malakir Rebirth // Malakir Mire": 1,
+      "Minas Tirith": 1,
+      "Mr. Spock, Science Officer": 1,
+      "Norman Osborn // Green Goblin": 1,
+      "Painful Quandary": 1,
+      "Red Elemental Blast": 4,
+      "Rivendell": 1,
+      "Strionic Resonator": 1,
+      "The Master of Lake-town": 1,
+      "The Water Crystal": 1,
+      "Vivi Ornitier": 1,
+      "Wastewood Verge": 1,
+      "Windbrisk Heights": 1
+    },
+    "removed": {}
+  },
+  "available_pool_sha256": "473a67b12de6498a2925f107a34d19b760237660a855a3ee1b8d5f5742139c24"
+}

@@ -50,6 +50,7 @@ Quantity,Name
 1,Automated Warfare System
 4,Avatar of the Resolute
 1,Awaken the Inferno
+1,"Ayara, First of Locthwain"
 1,Bad River
 1,"Baird, Argivian Recruiter"
 1,Bajor
@@ -78,6 +79,7 @@ Quantity,Name
 1,Blazing Crescendo
 3,Blightbelly Rat
 1,Blightning
+1,Blood Artist
 1,Blood Crypt
 1,Blood Tyrant
 1,Blood-Chin Rager
@@ -134,6 +136,7 @@ Quantity,Name
 2,Circle of Power
 2,Citadel Castellan
 6,Class-F Shuttlecraft
+1,Clearwater Pathway // Murkwater Pathway
 2,Cloak and Phaser
 2,Cloistered Telepath
 1,Coalition Relic
@@ -159,6 +162,7 @@ Quantity,Name
 1,Crosis's Catacombs
 1,Crucible of Fire
 2,Crude Bent Blade
+1,Cruel Calculations
 2,Cruel Ultimatum
 1,Crumbling Necropolis
 1,Crusader of Odric
@@ -263,7 +267,7 @@ Quantity,Name
 3,Explosive Vegetation
 1,Extended Absence
 1,Faeburrow Elder
-1,Faithless Looting
+3,Faithless Looting
 1,Fallaji Wayfarer
 1,Fatehold Annex
 1,Fatehold Chronologist // Peer Review
@@ -368,6 +372,7 @@ Quantity,Name
 1,Hero's Blade
 2,Heroes' Reunion
 1,Hexhaven Battalion
+1,Hexing Squelcher
 1,Hidden Necropolis
 1,Hideous Visage
 1,Hologram Janeway
@@ -445,6 +450,7 @@ Quantity,Name
 1,Lash of the Balrog
 1,"Lathliss, Dragon Queen"
 1,Lightning Berserker
+1,Lightning Bolt
 1,Lightning Javelin
 1,Lightning Shrieker
 1,Lightning Strike
@@ -454,6 +460,7 @@ Quantity,Name
 2,"Locutus, the One Who Speaks"
 2,Long Lake Nuisance
 2,Long-Bodied Grey Dog
+1,"Longshot, Rebel Bowman"
 1,Lord of Tresserhorn
 1,"Lord Xander, the Collector"
 1,Lose Calm
@@ -475,6 +482,7 @@ Quantity,Name
 1,Mai and Zuko
 1,"Mairsil, the Pretender"
 1,Make It So
+1,Malakir Rebirth // Malakir Mire
 1,Mana Cannons
 1,Manalith
 1,"Marchesa, Dealer of Death"
@@ -494,6 +502,7 @@ Quantity,Name
 1,"Miles O'Brien, Transporter Ops"
 1,Millstone
 1,Mimic
+1,Minas Tirith
 2,Mind Funeral
 4,Mind Rot
 4,Mind Sculpt
@@ -516,6 +525,7 @@ Quantity,Name
 1,Morgue Toad
 1,Most Decrepit Old Bird // Speak Secrets
 71,Mountain
+1,"Mr. Spock, Science Officer"
 1,Mudbutton Torchrunner
 3,Murder
 2,Murder Investigation
@@ -544,6 +554,7 @@ Quantity,Name
 2,No Admittance
 4,Nomad Outpost
 2,"Nori, Teller of Tales"
+1,Norman Osborn // Green Goblin
 1,"O-Kagachi, Vengeful Kami"
 1,"Obeka, Brute Chronologist"
 1,"Obeka, Splitter of Seconds"
@@ -568,6 +579,7 @@ Quantity,Name
 1,Orzhov Locket
 1,Oscorp Industries
 1,Outland Colossus
+1,Painful Quandary
 1,Painful Truths
 1,Parasitic Strix
 1,"Parnesse, the Subtle Brush"
@@ -630,6 +642,7 @@ Quantity,Name
 1,Reckless Impulse
 1,Reckoner's Bargain
 1,Reclaim
+4,Red Elemental Blast
 2,Reduce in Stature
 1,Refurbished Familiar
 3,Relentless Drednok
@@ -644,6 +657,7 @@ Quantity,Name
 1,Rise // Fall
 1,Risky Research
 1,"Rith, Liberated Primeval"
+1,Rivendell
 2,"Roads Go Ever, Ever On"
 1,Rocky Tar Pit
 1,"Rograkh, Son of Rohgahh"
@@ -741,6 +755,7 @@ Quantity,Name
 1,Stormrider Rig
 1,Stormwing Dragon
 1,Stray from History
+1,Strionic Resonator
 1,Subterranean Scout
 4,Suffocating Fumes
 1,Sulfur Vent
@@ -792,12 +807,14 @@ Quantity,Name
 1,The Dross Pits
 1,The Eagles Are Coming!
 1,The Horus Heresy
+1,The Master of Lake-town
 2,The Measure of a Man
 1,The Naked Time
 1,The Rani
 1,The Unicomplex
 1,The Valeyard
 1,The Wanderer
+1,The Water Crystal
 1,Theoretical Necromancer
 2,Theorix Annex
 2,Theorix Charm
@@ -879,6 +896,7 @@ Quantity,Name
 1,Vindictive Triumph
 4,Virus Beetle
 1,Visage of Bolas
+1,Vivi Ornitier
 1,Vivid Meadow
 1,Vivien Reid
 1,Voices from the Void
@@ -897,6 +915,7 @@ Quantity,Name
 3,Warg Tactics
 1,Warp Core
 1,Warrior's Blades
+1,Wastewood Verge
 1,Way of the Mind Sculptor
 1,Wayfarer's Bauble
 1,Welder Automaton
@@ -908,6 +927,7 @@ Quantity,Name
 1,Wilderland Scrounger
 1,Wildfire Cerberus
 1,Wind-Scarred Crag
+1,Windbrisk Heights
 1,"Winter, Team Player"
 1,"Winter, Tormented Loner"
 1,Wood Elves
