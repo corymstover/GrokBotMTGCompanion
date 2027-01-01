@@ -2,7 +2,7 @@
 
 ## January 1, 2027 — current collection
 
-**1,680 genuine cards across 922 names are available for deckbuilding.** The export includes 2,239 genuine cards and 200 proxies. All six genuine lists fit the inventory together, including Kess's separate companion. Wick has two open slots.
+**1,678 genuine cards across 920 names are available for deckbuilding.** Cory gave friends one Sword of the Animist and one Kirk, Commanding Officer. Both were unassigned. After [those gifts](updates/2027-01-01_gifts.json), the collection has 2,237 genuine cards and 200 proxies. All six genuine lists fit the inventory together, including Kess's separate companion. Wick has two open slots.
 
 | Player | Deck | Format | Cards assigned |
 | --- | --- | --- | --- |
@@ -15,19 +15,19 @@
 | Cory | [Lord Xander, the Collector](current_decks/Xander_Proxy_EDH_IRL.csv) | EDH | 100 proxies |
 | Cory | [Mono-Red Madness](current_decks/MonoRed_Pauper_IRL.csv) | Pauper | 60 genuine |
 
-**Changes since December 20.** The collection gained 51 genuine copies and lost none. Kess joined the roster with 101 cards, including the one genuine copy of Lutri, the Spellchaser allowed as a companion at Cory's local shop. Dark Ritual and Lich's Relic moved from Wick to Kess. Cory has yet to select their replacements, so those slots reserve nothing. Wick still has 25 copies of Rat Colony. The other six deck exports are byte-for-byte unchanged.
+**Changes since December 20.** The January 1 export added 51 genuine copies. The two gifts bring the net gain to 49. Kess joined the roster with 101 cards, including the one genuine copy of Lutri, the Spellchaser allowed as a companion at Cory's local shop. Dark Ritual and Lich's Relic moved from Wick to Kess. Cory has yet to select their replacements, so those slots reserve nothing. Wick still has 25 copies of Rat Colony. The other six deck exports are byte-for-byte unchanged.
 
 | Inventory | Copies | Distinct names |
 | --- | ---: | ---: |
-| Combined export | 2,439 | 1,356 |
+| [Current combined inventory](live_inventory/2027-01-01_combined_after_gifts.csv) | 2,437 | 1,354 |
 | Proxies assigned to Xander and The Ur-Dragon | 200 | 172 |
-| Genuine cards owned | 2,239 | 1,226 |
+| Genuine cards owned | 2,237 | 1,224 |
 | Genuine cards assigned | 559 | 358 |
-| Genuine cards available | **1,680** | **922** |
+| Genuine cards available | **1,678** | **920** |
 
 Subtract the two proxy lists once by quantity. For example, one of the two copies of Dark Ritual is a proxy in Xander and the genuine copy is in Kess. No copy is available. Regular basic lands remain unrestricted for deckbuilding.
 
-[Available cards](current_available.csv) · [Genuine inventory](2027-01-01/Genuine_inventory.csv) · [Proxy inventory](2027-01-01/Proxy_inventory.csv) · [Current status](current_status.json) · [Deck manifest](2027-01-01/decks/manifest.json) · [Original inventory](2027-01-01/Every_Card_we_own_IRL_uploaded.csv) · [Original deck ZIP](2027-01-01/Real_Life_Collection-1-1-2027.zip) · [Snapshot manifest](2027-01-01/manifest.json) · [Card-by-card changes](updates/2027-01-01_collection_reconciliation.json)
+[Available cards](current_available.csv) · [Genuine inventory](live_inventory/2027-01-01_genuine_after_gifts.csv) · [Proxy inventory](2027-01-01/Proxy_inventory.csv) · [Current status](current_status.json) · [Deck manifest](2027-01-01/decks/manifest.json) · [Original inventory before gifts](2027-01-01/Every_Card_we_own_IRL_uploaded.csv) · [Original deck ZIP](2027-01-01/Real_Life_Collection-1-1-2027.zip) · [Snapshot manifest](2027-01-01/manifest.json) · [Card-by-card changes](updates/2027-01-01_collection_reconciliation.json)
 
 Run `python3 scripts/audit_physical_collection.py --check` to verify the exports and allocations. This check covers inventory and deck counts only.
 

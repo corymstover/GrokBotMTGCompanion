@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "owner_confirmed": true,
+  "reason": "Cory gave both unassigned cards to friends.",
+  "given_away": {
+    "Kirk, Commanding Officer": 1,
+    "Sword of the Animist": 1
+  },
+  "source_reconciliation": "data/physical_collection/updates/2027-01-01_collection_reconciliation.json",
+  "active_decks_unchanged": true,
+  "source_master_inventory": "data/physical_collection/live_inventory/2027-01-01_genuine_after_gifts.csv",
+  "source_inventory_sha256": "21c268aa161f09b0ff7f9c18eb9a919a41270c1d968c7795a9855a5779d8a80e",
+  "reported_inventory": "data/physical_collection/live_inventory/2027-01-01_combined_after_gifts.csv",
+  "reported_inventory_sha256": "0a6e3c37c4ff2fc09b8de92169d6880fea478f30c1d36d30bd6c29483cb6e2cf",
+  "available_pool_sha256": "71df071756d12a4873f6f35991cc9d1e9eac4141598af26c000a8b38ac239d77",
+  "reported": {
+    "copies": 2437,
+    "distinct_names": 1354
+  },
+  "genuine": {
+    "copies": 2237,
+    "distinct_names": 1224
+  },
+  "available": {
+    "copies": 1678,
+    "distinct_names": 920
+  }
+}

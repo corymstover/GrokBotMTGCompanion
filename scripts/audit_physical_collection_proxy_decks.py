@@ -66,6 +66,8 @@ def verify(write=False, state_dir=BASE):
     assert str(deck_manifest.relative_to(ROOT)) == manifest["source_deck_manifest"] == event["source_deck_manifest"]
     assert event["date"] == manifest["as_of_date"] == decks["as_of_date"] == state["as_of_date"]
 
+    # Reconcile the original export first. A later gift changes only the live inventories.
+    gifts = json.loads((ROOT / state["gift_event"]).read_bytes()) if "gift_event" in state else None
     for state_key, manifest_key, state_hash, manifest_hash in [
         ("uploaded_master_inventory_path", "uploaded_master_inventory", "uploaded_master_inventory_sha256", "uploaded_inventory_sha256"),
         ("source_master_inventory", "source_master_inventory", "source_master_inventory_sha256", "source_inventory_sha256"),
@@ -73,11 +75,15 @@ def verify(write=False, state_dir=BASE):
         ("proxy_inventory", "proxy_inventory", "proxy_inventory_sha256", "proxy_inventory_sha256"),
         ("source_archive_path", "source_archive", "source_archive_sha256", "source_archive_sha256"),
     ]:
-        assert state[state_key] == manifest[manifest_key]
-        assert digest(ROOT / state[state_key]) == state[state_hash] == manifest[manifest_hash], state_key
+        record = manifest
+        if gifts is not None and state_key in ("source_master_inventory", "reported_inventory"):
+            assert digest(ROOT / manifest[manifest_key]) == manifest[manifest_hash]
+            record = gifts
+        assert state[state_key] == record[manifest_key]
+        assert digest(ROOT / state[state_key]) == state[state_hash] == record[manifest_hash], state_key
 
     reported, duplicates = read_export(ROOT / state["uploaded_master_inventory_path"])
-    assert reported == read_csv(ROOT / state["reported_inventory"])
+    assert reported == read_csv(ROOT / manifest["reported_inventory"])
     assert duplicates == state["duplicate_source_rows_aggregated"] == event["duplicate_source_rows_aggregated"]
     old_dir = (ROOT / event["prior_live_state"]).parent
     old = json.loads((old_dir / "current_status.json").read_bytes())
@@ -156,19 +162,15 @@ def verify(write=False, state_dir=BASE):
                 else:
                     modified[name] = changes(read_csv(previous), cards)
     assert sorted(unchanged) == event["byte_identical_decks"] and modified == event["deck_changes"]
-    genuine = read_csv(ROOT / state["source_master_inventory"])
+    genuine = read_csv(ROOT / manifest["source_master_inventory"])
     assert genuine + proxies == reported
     assert changes(prior, genuine) == event["genuine_inventory_changes"]
     assert proxies == read_csv(ROOT / state["proxy_inventory"])
     assert not (reserved - genuine)
     available = genuine - reserved
-    for counts, state_cards, state_names, event_key, manifest_key in [
-        (reported, "reported_cards", "reported_distinct_names", "exported_inventory", "reported"),
-        (genuine, "owned_cards", "owned_distinct_names", "genuine_inventory", "genuine"),
-        (proxies, "proxy_cards_in_built_decks", "proxy_distinct_names", "proxy_inventory", "proxy"),
-    ]:
-        assert summary(counts) == event[event_key] == manifest[manifest_key]
-        assert (sum(counts.values()), len(counts)) == (state[state_cards], state[state_names])
+    assert summary(reported) == event["exported_inventory"] == manifest["reported"]
+    assert summary(genuine) == event["genuine_inventory"] == manifest["genuine"]
+    assert summary(proxies) == event["proxy_inventory"] == manifest["proxy"]
     assert summary(available) == event["available_genuine"] and summary(reserved) == event["genuine_reserved"]
     assert sum(reserved.values()) == state["reserved_cards"] == state["physical_deck_cards_reserved"]
     assert sum(decks["deck_counts"].values()) == state["deck_slots"] == sum((reserved + proxies).values())
@@ -207,9 +209,29 @@ def verify(write=False, state_dir=BASE):
             reconstructed.update(delta["removed"])
             reconstructed.subtract(delta["added"])
         assert reconstructed == available
-    assert (sum(available.values()), len(available)) == (state["available_cards"], state["available_distinct_names"])
+    assert hashlib.sha256(available_csv(available, genuine)).hexdigest() == event["available_pool_sha256"]
+    if gifts is not None:
+        assert gifts["owner_confirmed"] is True and gifts["active_decks_unchanged"] is True
+        assert gifts["date"] == state["last_physical_inventory_correction"]
+        assert gifts["source_reconciliation"] == state["reconciliation_event"]
+        removed = Counter(gifts["given_away"])
+        assert removed and all(type(q) is int and 0 < q <= available[n] for n, q in removed.items())
+        reported, genuine, available = reported - removed, genuine - removed, available - removed
+        assert read_csv(ROOT / state["reported_inventory"]) == reported == genuine + proxies
+        assert read_csv(ROOT / state["source_master_inventory"]) == genuine == available + reserved
+        assert summary(reported) == gifts["reported"] and summary(genuine) == gifts["genuine"]
+        assert summary(available) == gifts["available"]
+        assert state["available_pool_sha256"] == gifts["available_pool_sha256"]
+
+    for counts, cards, names in [
+        (reported, "reported_cards", "reported_distinct_names"),
+        (genuine, "owned_cards", "owned_distinct_names"),
+        (proxies, "proxy_cards_in_built_decks", "proxy_distinct_names"),
+        (available, "available_cards", "available_distinct_names"),
+    ]:
+        assert (sum(counts.values()), len(counts)) == (state[cards], state[names])
     pool = available_csv(available, genuine)
-    assert hashlib.sha256(pool).hexdigest() == state["available_pool_sha256"] == event["available_pool_sha256"]
+    assert hashlib.sha256(pool).hexdigest() == state["available_pool_sha256"]
     pool_path = state_dir / "current_available.csv"
     if write:
         pool_path.write_bytes(pool)

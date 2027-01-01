@@ -320,6 +320,27 @@ class December20CollectionTests(unittest.TestCase):
 class January1CollectionTests(unittest.TestCase):
     snapshot = BASE / "2027-01-01"
 
+    def test_gifts_remove_only_unassigned_genuine_copies(self):
+        event = json.loads((BASE / "updates/2027-01-01_gifts.json").read_bytes())
+        removed = Counter(["Sword of the Animist", "Kirk, Commanding Officer"])
+        self.assertEqual(event["given_away"], dict(removed))
+        genuine = read_csv(ROOT / event["source_master_inventory"])
+        combined = read_csv(ROOT / event["reported_inventory"])
+        self.assertEqual(genuine + removed, read_csv(self.snapshot / "Genuine_inventory.csv"))
+        self.assertEqual(combined + removed, read_csv(self.snapshot / "Every_Card_we_own_IRL.csv"))
+        self.assertEqual(combined, genuine + read_csv(self.snapshot / "Proxy_inventory.csv"))
+        self.assertFalse(combined & removed)
+        decks = self.snapshot / "decks"
+        manifest = json.loads((decks / "manifest.json").read_bytes())
+        assigned = sum((read_csv(decks / member) for member in manifest["source_deck_mapping"].values()), Counter())
+        self.assertFalse(assigned & removed)
+        self.assertEqual((sum(combined.values()), len(combined)), (2437, 1354))
+        self.assertEqual((sum(genuine.values()), len(genuine)), (2237, 1224))
+        available = combined - assigned
+        self.assertEqual((sum(available.values()), len(available)), (1678, 920))
+        from audit_physical_collection_2026_11_23 import available_csv
+        self.assertEqual(audit.sha256(available_csv(available, genuine)), event["available_pool_sha256"])
+
     def test_december_20_state_remains_reproducible(self):
         from audit_physical_collection_proxy_decks import verify
         with redirect_stdout(io.StringIO()):
