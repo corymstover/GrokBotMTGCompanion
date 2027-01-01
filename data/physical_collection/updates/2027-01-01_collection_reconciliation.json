@@ -1,0 +1,602 @@
+{
+  "schema": "mtg-physical-collection-reconciliation/v3",
+  "date": "2027-01-01",
+  "revision": "inventory-and-deck-refresh",
+  "prior_live_state": "data/physical_collection/2027-01-01/live_state_before_update/current_status.json",
+  "prior_master_inventory": "data/physical_collection/2026-12-20/Genuine_inventory.csv",
+  "snapshot_manifest": "data/physical_collection/2027-01-01/manifest.json",
+  "source_deck_manifest": "data/physical_collection/2027-01-01/decks/manifest.json",
+  "owner_confirmation": "Cory confirmed both players' rosters, the Y'shtola base precon and two fully proxied decks. Kess has 100 cards plus Lutri as a separate companion under the local shop's house rule. Wick has 98 cards including the commander. Two replacements remain undecided.",
+  "reported_inventory_changes": {
+    "added": {
+      "Argivian Restoration": 1,
+      "Basalt Monolith": 1,
+      "Blasphemous Act": 1,
+      "Bolas's Citadel": 1,
+      "Builder's Talent": 1,
+      "Chromatic Star": 1,
+      "Conjurer's Closet": 1,
+      "Cormela, Glamour Thief": 1,
+      "Crude Bent Blade": 1,
+      "Dire Fleet Hoarder": 1,
+      "Druid of the Spade": 1,
+      "Dwarven Mauler": 1,
+      "Emrakul, the Aeons Torn": 1,
+      "Flamecache Gecko": 1,
+      "Fraying Sanity": 1,
+      "Galadriel, Light of Valinor": 1,
+      "Ganax, Astral Hunter": 1,
+      "Gandalf, Wandering Wizard": 1,
+      "Giant's Boulder": 1,
+      "Goblin Gaveleer": 1,
+      "High Stride": 1,
+      "Kozilek's Predator": 1,
+      "Liliana of the Dark Realms": 1,
+      "Lupinflower Village": 1,
+      "Magnifying Glass": 1,
+      "Master Splicer": 1,
+      "Mind Drill Assailant": 1,
+      "Mirkwood Meditator": 1,
+      "Nocturnal Hunger": 1,
+      "Nori, Teller of Tales": 1,
+      "Óin the Brave": 1,
+      "Ovalchase Daredevil": 1,
+      "Persistent Marshstalker": 1,
+      "Purphoros, God of the Forge": 1,
+      "Quarrel": 1,
+      "Raccoon Rallier": 1,
+      "Remember the Fallen": 1,
+      "Rush of Knowledge": 1,
+      "Sandstone Oracle": 1,
+      "Sheoldred, Whispering One": 1,
+      "Sonar Strike": 1,
+      "Tender Wildguide": 1,
+      "The Chief Warg": 1,
+      "Thorin, Mountain-king": 1,
+      "Thorin's Last Stand": 1,
+      "Thought Shucker": 1,
+      "Troll Negotiations": 1,
+      "Tumble Magnet": 1,
+      "Vow to Erebor": 1,
+      "Wandertale Mentor": 1,
+      "Wooded Bastion": 1
+    },
+    "removed": {}
+  },
+  "new_export_names": [
+    "Argivian Restoration",
+    "Basalt Monolith",
+    "Bolas's Citadel",
+    "Builder's Talent",
+    "Chromatic Star",
+    "Conjurer's Closet",
+    "Dire Fleet Hoarder",
+    "Druid of the Spade",
+    "Dwarven Mauler",
+    "Emrakul, the Aeons Torn",
+    "Flamecache Gecko",
+    "Galadriel, Light of Valinor",
+    "Goblin Gaveleer",
+    "High Stride",
+    "Kozilek's Predator",
+    "Liliana of the Dark Realms",
+    "Lupinflower Village",
+    "Magnifying Glass",
+    "Master Splicer",
+    "Mind Drill Assailant",
+    "Nocturnal Hunger",
+    "Ovalchase Daredevil",
+    "Persistent Marshstalker",
+    "Purphoros, God of the Forge",
+    "Quarrel",
+    "Raccoon Rallier",
+    "Remember the Fallen",
+    "Rush of Knowledge",
+    "Sandstone Oracle",
+    "Sheoldred, Whispering One",
+    "Sonar Strike",
+    "Tender Wildguide",
+    "The Chief Warg",
+    "Thorin's Last Stand",
+    "Thorin, Mountain-king",
+    "Thought Shucker",
+    "Tumble Magnet",
+    "Wandertale Mentor",
+    "Wooded Bastion"
+  ],
+  "genuine_inventory_changes": {
+    "added": {
+      "Argivian Restoration": 1,
+      "Basalt Monolith": 1,
+      "Blasphemous Act": 1,
+      "Bolas's Citadel": 1,
+      "Builder's Talent": 1,
+      "Chromatic Star": 1,
+      "Conjurer's Closet": 1,
+      "Cormela, Glamour Thief": 1,
+      "Crude Bent Blade": 1,
+      "Dire Fleet Hoarder": 1,
+      "Druid of the Spade": 1,
+      "Dwarven Mauler": 1,
+      "Emrakul, the Aeons Torn": 1,
+      "Flamecache Gecko": 1,
+      "Fraying Sanity": 1,
+      "Galadriel, Light of Valinor": 1,
+      "Ganax, Astral Hunter": 1,
+      "Gandalf, Wandering Wizard": 1,
+      "Giant's Boulder": 1,
+      "Goblin Gaveleer": 1,
+      "High Stride": 1,
+      "Kozilek's Predator": 1,
+      "Liliana of the Dark Realms": 1,
+      "Lupinflower Village": 1,
+      "Magnifying Glass": 1,
+      "Master Splicer": 1,
+      "Mind Drill Assailant": 1,
+      "Mirkwood Meditator": 1,
+      "Nocturnal Hunger": 1,
+      "Nori, Teller of Tales": 1,
+      "Óin the Brave": 1,
+      "Ovalchase Daredevil": 1,
+      "Persistent Marshstalker": 1,
+      "Purphoros, God of the Forge": 1,
+      "Quarrel": 1,
+      "Raccoon Rallier": 1,
+      "Remember the Fallen": 1,
+      "Rush of Knowledge": 1,
+      "Sandstone Oracle": 1,
+      "Sheoldred, Whispering One": 1,
+      "Sonar Strike": 1,
+      "Tender Wildguide": 1,
+      "The Chief Warg": 1,
+      "Thorin, Mountain-king": 1,
+      "Thorin's Last Stand": 1,
+      "Thought Shucker": 1,
+      "Troll Negotiations": 1,
+      "Tumble Magnet": 1,
+      "Vow to Erebor": 1,
+      "Wandertale Mentor": 1,
+      "Wooded Bastion": 1
+    },
+    "removed": {}
+  },
+  "duplicate_source_rows_aggregated": {
+    "Aggravated Assault": [
+      1,
+      1
+    ],
+    "Agony Warp": [
+      1,
+      1
+    ],
+    "An Offer You Can't Refuse": [
+      1,
+      1
+    ],
+    "Ancient Tomb": [
+      1,
+      1
+    ],
+    "Arcane Signet": [
+      1,
+      7,
+      1
+    ],
+    "Beast Within": [
+      1,
+      1
+    ],
+    "Blasphemous Act": [
+      1,
+      1,
+      1
+    ],
+    "Bone Splinters": [
+      1,
+      1
+    ],
+    "Bruvac the Grandiloquent": [
+      1,
+      1
+    ],
+    "City of Brass": [
+      1,
+      1
+    ],
+    "Command Tower": [
+      1,
+      1,
+      4
+    ],
+    "Corpse Appraiser": [
+      1,
+      1
+    ],
+    "Crude Bent Blade": [
+      1,
+      2
+    ],
+    "Cruel Calculations": [
+      1,
+      1
+    ],
+    "Crumbling Necropolis": [
+      1,
+      1
+    ],
+    "Crux of Fate": [
+      1,
+      1
+    ],
+    "Dark Ritual": [
+      1,
+      1
+    ],
+    "Demonic Tutor": [
+      1,
+      1
+    ],
+    "Dragonlord's Servant": [
+      1,
+      1
+    ],
+    "Dregscape Zombie": [
+      2,
+      1
+    ],
+    "Exotic Orchard": [
+      1,
+      2
+    ],
+    "Faeburrow Elder": [
+      1,
+      1
+    ],
+    "Faithless Looting": [
+      5,
+      2
+    ],
+    "Farseek": [
+      1,
+      1
+    ],
+    "Fellwar Stone": [
+      1,
+      3
+    ],
+    "Forest": [
+      1,
+      80
+    ],
+    "Fraying Sanity": [
+      1,
+      2
+    ],
+    "Ganax, Astral Hunter": [
+      1,
+      1
+    ],
+    "Gandalf, Wandering Wizard": [
+      1,
+      2
+    ],
+    "Giant's Boulder": [
+      1,
+      1
+    ],
+    "Island": [
+      1,
+      102
+    ],
+    "Karlach, Fury of Avernus": [
+      1,
+      1
+    ],
+    "Lathliss, Dragon Queen": [
+      1,
+      1
+    ],
+    "Lightning Bolt": [
+      4,
+      1
+    ],
+    "Malakir Rebirth // Malakir Mire": [
+      1,
+      1
+    ],
+    "Mana Confluence": [
+      1,
+      1
+    ],
+    "Marsh Flats": [
+      1,
+      1
+    ],
+    "Mindcrank": [
+      1,
+      1
+    ],
+    "Mirkwood Meditator": [
+      1,
+      3
+    ],
+    "Mountain": [
+      1,
+      113
+    ],
+    "Nori, Teller of Tales": [
+      1,
+      2
+    ],
+    "Óin the Brave": [
+      1,
+      1
+    ],
+    "Plains": [
+      1,
+      90
+    ],
+    "Reanimate": [
+      1,
+      1
+    ],
+    "Rhystic Study": [
+      1,
+      1
+    ],
+    "Sarkhan the Masterless": [
+      1,
+      1
+    ],
+    "Scalding Tarn": [
+      1,
+      1
+    ],
+    "Sol Ring": [
+      1,
+      1,
+      3
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Stomping Ground": [
+      1,
+      1
+    ],
+    "Strionic Resonator": [
+      1,
+      1
+    ],
+    "Swamp": [
+      1,
+      132
+    ],
+    "Swiftfoot Boots": [
+      1,
+      2
+    ],
+    "Swords to Plowshares": [
+      1,
+      1
+    ],
+    "Syr Konrad, the Grim": [
+      1,
+      1
+    ],
+    "Talisman of Dominance": [
+      1,
+      2
+    ],
+    "Talisman of Indulgence": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ],
+    "Toxic Deluge": [
+      1,
+      1
+    ],
+    "Troll Negotiations": [
+      1,
+      1
+    ],
+    "Unstable Frontier": [
+      1,
+      1
+    ],
+    "Vectis Agents": [
+      1,
+      1
+    ],
+    "Vow to Erebor": [
+      1,
+      1
+    ],
+    "Zombie Outlander": [
+      1,
+      1
+    ]
+  },
+  "exported_inventory": {
+    "copies": 2439,
+    "distinct_names": 1356
+  },
+  "genuine_inventory": {
+    "copies": 2239,
+    "distinct_names": 1226
+  },
+  "proxy_inventory": {
+    "copies": 200,
+    "distinct_names": 172
+  },
+  "genuine_reserved": {
+    "copies": 559,
+    "distinct_names": 358
+  },
+  "available_genuine": {
+    "copies": 1680,
+    "distinct_names": 922
+  },
+  "added_decks": {
+    "Kess_EDH_IRL.csv": 101
+  },
+  "deck_changes": {
+    "Wick_EDH_IRL.csv": {
+      "added": {},
+      "removed": {
+        "Dark Ritual": 1,
+        "Lich's Relic": 1
+      }
+    }
+  },
+  "byte_identical_decks": [
+    "Dihada_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv",
+    "Ur_Dragon_Proxy_EDH_IRL.csv",
+    "Xander_Proxy_EDH_IRL.csv",
+    "Yshtola_EDH_IRL.csv"
+  ],
+  "renamed_archive_members": {},
+  "available_pool_changes": {
+    "added": {
+      "Argivian Restoration": 1,
+      "Basalt Monolith": 1,
+      "Bolas's Citadel": 1,
+      "Builder's Talent": 1,
+      "Chromatic Star": 1,
+      "Conjurer's Closet": 1,
+      "Cormela, Glamour Thief": 1,
+      "Crude Bent Blade": 1,
+      "Dire Fleet Hoarder": 1,
+      "Druid of the Spade": 1,
+      "Dwarven Mauler": 1,
+      "Emrakul, the Aeons Torn": 1,
+      "Flamecache Gecko": 1,
+      "Galadriel, Light of Valinor": 1,
+      "Ganax, Astral Hunter": 1,
+      "Gandalf, Wandering Wizard": 1,
+      "Giant's Boulder": 1,
+      "Goblin Gaveleer": 1,
+      "High Stride": 1,
+      "Kozilek's Predator": 1,
+      "Liliana of the Dark Realms": 1,
+      "Lupinflower Village": 1,
+      "Magnifying Glass": 1,
+      "Master Splicer": 1,
+      "Mind Drill Assailant": 1,
+      "Mirkwood Meditator": 1,
+      "Nocturnal Hunger": 1,
+      "Nori, Teller of Tales": 1,
+      "Óin the Brave": 1,
+      "Ovalchase Daredevil": 1,
+      "Persistent Marshstalker": 1,
+      "Purphoros, God of the Forge": 1,
+      "Quarrel": 1,
+      "Raccoon Rallier": 1,
+      "Remember the Fallen": 1,
+      "Rush of Knowledge": 1,
+      "Sandstone Oracle": 1,
+      "Sheoldred, Whispering One": 1,
+      "Sonar Strike": 1,
+      "Tender Wildguide": 1,
+      "The Chief Warg": 1,
+      "Thorin, Mountain-king": 1,
+      "Thorin's Last Stand": 1,
+      "Thought Shucker": 1,
+      "Troll Negotiations": 1,
+      "Tumble Magnet": 1,
+      "Vow to Erebor": 1,
+      "Wandertale Mentor": 1,
+      "Wooded Bastion": 1
+    },
+    "removed": {
+      "Altar of Dementia": 1,
+      "Anthropological Mission": 1,
+      "Arcane Signet": 1,
+      "Bad River": 1,
+      "Baleful Strix": 1,
+      "Blood Crypt": 1,
+      "Bojuka Bog": 1,
+      "Breaking // Entering": 1,
+      "Bruvac the Grandiloquent": 1,
+      "Clearwater Pathway // Murkwater Pathway": 1,
+      "Command Tower": 1,
+      "Consuming Aberration": 1,
+      "Cruel Calculations": 1,
+      "Crumbling Necropolis": 1,
+      "Cut Your Losses": 1,
+      "Deadly Rollick": 1,
+      "Diabolic Revelation": 1,
+      "Dimir Signet": 1,
+      "Dispel": 1,
+      "Drown in the Loch": 1,
+      "Duskmantle Guildmage": 1,
+      "Echoing Truth": 1,
+      "Evolving Wilds": 1,
+      "Exotic Orchard": 1,
+      "Faithless Looting": 1,
+      "Fellwar Stone": 1,
+      "Fractured Sanity": 1,
+      "Gandalf, Goblins' Bane // Flameshape": 1,
+      "Geier Reach Sanitarium": 1,
+      "Grixis Panorama": 1,
+      "Hedron Crab": 1,
+      "Hexing Squelcher": 1,
+      "Island": 9,
+      "Izzet Charm": 1,
+      "Izzet Signet": 1,
+      "Kefka, Court Mage // Kefka, Ruler of Ruin": 1,
+      "Kess, Dissident Mage": 1,
+      "Liliana Vess": 1,
+      "Longshot, Rebel Bowman": 1,
+      "Lutri, the Spellchaser": 1,
+      "Maddening Cacophony": 1,
+      "Maestros Charm": 1,
+      "Malakir Rebirth // Malakir Mire": 1,
+      "Mind Stone": 1,
+      "Mindcrank": 1,
+      "Mountain": 4,
+      "Mr. Spock, Science Officer": 1,
+      "Nightscape Familiar": 1,
+      "Norman Osborn // Green Goblin": 1,
+      "Oscorp Industries": 1,
+      "Painful Truths": 1,
+      "Plunder the Trollshaws": 1,
+      "Psychic Strike": 1,
+      "Quark's Bar": 1,
+      "Rakdos Charm": 1,
+      "Reanimate": 1,
+      "Risky Research": 1,
+      "Rocky Tar Pit": 1,
+      "Ruin Crab": 1,
+      "Samut, Tyrant of Naktamun": 1,
+      "Seething Landscape": 1,
+      "Smoldering Marsh": 1,
+      "Sol Ring": 1,
+      "Sunken Hollow": 1,
+      "Swamp": 7,
+      "Syr Konrad, the Grim": 1,
+      "Talisman of Dominance": 1,
+      "Talisman of Indulgence": 1,
+      "Terminate": 1,
+      "Test of Priorities": 1,
+      "The Master of Lake-town": 1,
+      "The Unicomplex": 1,
+      "The Water Crystal": 1,
+      "Theorix Charm": 1,
+      "Thought Scour": 1,
+      "Toxic Deluge": 1,
+      "Victimize": 1,
+      "Vivi Ornitier": 1,
+      "Vraska's Final Mercy": 1,
+      "Zellix, Sanity Flayer": 1
+    }
+  },
+  "available_pool_sha256": "462c83097e07afda06bc0c99a4da3c52669305087d66120cacc89dccdbbe1a06"
+}

@@ -1,6 +1,37 @@
 # Physical Magic collection — live status
 
-## December 20, 2026 — current collection
+## January 1, 2027 — current collection
+
+**1,680 genuine cards across 922 names are available for deckbuilding.** The export includes 2,239 genuine cards and 200 proxies. All six genuine lists fit the inventory together, including Kess's separate companion. Wick has two open slots.
+
+| Player | Deck | Format | Cards assigned |
+| --- | --- | --- | --- |
+| Stefanie | [Dihada, Binder of Wills](current_decks/Dihada_EDH_IRL.csv) | EDH | 100 genuine |
+| Stefanie | [Y'shtola, Night's Blessed](current_decks/Yshtola_EDH_IRL.csv) | EDH | 100 genuine · [Scions & Spellcraft base precon](https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists) |
+| Stefanie | [Korvold, Fae-Cursed King](current_decks/Korvold_Jund_EDH_IRL.csv) | EDH | 100 genuine |
+| Stefanie | [The Ur-Dragon](current_decks/Ur_Dragon_Proxy_EDH_IRL.csv) | EDH | 100 proxies |
+| Cory | [Kess, Dissident Mage](current_decks/Kess_EDH_IRL.csv) | EDH | 100 genuine + Lutri as a separate house-rule companion |
+| Cory | [Wick, the Whorled Mind](current_decks/Wick_EDH_IRL.csv) | EDH | 98 genuine · 2 slots open |
+| Cory | [Lord Xander, the Collector](current_decks/Xander_Proxy_EDH_IRL.csv) | EDH | 100 proxies |
+| Cory | [Mono-Red Madness](current_decks/MonoRed_Pauper_IRL.csv) | Pauper | 60 genuine |
+
+**Changes since December 20.** The collection gained 51 genuine copies and lost none. Kess joined the roster with 101 cards, including the one genuine copy of Lutri, the Spellchaser allowed as a companion at Cory's local shop. Dark Ritual and Lich's Relic moved from Wick to Kess. Cory has yet to select their replacements, so those slots reserve nothing. Wick still has 25 copies of Rat Colony. The other six deck exports are byte-for-byte unchanged.
+
+| Inventory | Copies | Distinct names |
+| --- | ---: | ---: |
+| Combined export | 2,439 | 1,356 |
+| Proxies assigned to Xander and The Ur-Dragon | 200 | 172 |
+| Genuine cards owned | 2,239 | 1,226 |
+| Genuine cards assigned | 559 | 358 |
+| Genuine cards available | **1,680** | **922** |
+
+Subtract the two proxy lists once by quantity. For example, one of the two copies of Dark Ritual is a proxy in Xander and the genuine copy is in Kess. No copy is available. Regular basic lands remain unrestricted for deckbuilding.
+
+[Available cards](current_available.csv) · [Genuine inventory](2027-01-01/Genuine_inventory.csv) · [Proxy inventory](2027-01-01/Proxy_inventory.csv) · [Current status](current_status.json) · [Deck manifest](2027-01-01/decks/manifest.json) · [Original inventory](2027-01-01/Every_Card_we_own_IRL_uploaded.csv) · [Original deck ZIP](2027-01-01/Real_Life_Collection-1-1-2027.zip) · [Snapshot manifest](2027-01-01/manifest.json) · [Card-by-card changes](updates/2027-01-01_collection_reconciliation.json)
+
+Run `python3 scripts/audit_physical_collection.py --check` to verify the exports and allocations. This check covers inventory and deck counts only.
+
+## December 20, 2026 — collection update
 
 The combined export contains **2,388 copies across 1,317 names**. The December 20 update adds 25 genuine copies across 21 names. Of those, 16 names are new to the combined export. Cruel Calculations, Malakir Rebirth // Malakir Mire, and Strionic Resonator each gained a first genuine copy alongside an existing deck proxy.
 
@@ -13,7 +44,7 @@ The combined export contains **2,388 copies across 1,317 names**. The December 2
 
 All seven deck CSVs match December 16 byte for byte. The ZIP uses a new filename for Cory's Xander proxy list. All 25 added cards are available for deckbuilding.
 
-[Available genuine cards](current_available.csv) · [Genuine inventory](2026-12-20/Genuine_inventory.csv) · [Exact inventory upload](2026-12-20/Every_Card_we_own_IRL_uploaded.csv) · [Exact deck ZIP](2026-12-20/Real_Life_Collection-12-20-2026.zip) · [Snapshot manifest](2026-12-20/manifest.json) · [Card-by-card changes](updates/2026-12-20_collection_reconciliation.json)
+[December 20 available cards](2027-01-01/live_state_before_update/current_available.csv) · [Genuine inventory](2026-12-20/Genuine_inventory.csv) · [Exact inventory upload](2026-12-20/Every_Card_we_own_IRL_uploaded.csv) · [Exact deck ZIP](2026-12-20/Real_Life_Collection-12-20-2026.zip) · [Snapshot manifest](2026-12-20/manifest.json) · [Card-by-card changes](updates/2026-12-20_collection_reconciliation.json)
 
 ## December 16, 2026 — proxy decks and Wick update
 
@@ -29,7 +60,7 @@ The combined export contains **2,363 copies across 1,301 names**. Both 100-card 
 
 | Deck | Cards | Update |
 | --- | ---: | --- |
-| [Wick, the Whorled Mind](current_decks/Wick_EDH_IRL.csv) | 100 | Nine cards in and nine out. Retains 25 Rat Colony. |
+| [Wick, the Whorled Mind](2026-12-16/decks/Cory_s_IRL_Wick__the_Whorled_Mind_EDH_Deck.csv) | 100 | Nine cards in and nine out. Retains 25 Rat Colony. |
 | [Dihada, Binder of Wills](current_decks/Dihada_EDH_IRL.csv) | 100 | Matches the prior export byte for byte. |
 | [Korvold, Fae-Cursed King](current_decks/Korvold_Jund_EDH_IRL.csv) | 100 | Matches the prior export byte for byte. |
 | [Y'shtola, Night's Blessed](current_decks/Yshtola_EDH_IRL.csv) | 100 | Matches the prior export byte for byte. |
@@ -137,7 +168,7 @@ Audit with `python3 scripts/audit_physical_collection.py --check`.
 - [Korvold_Jund_EDH_IRL.csv](current_decks/Korvold_Jund_EDH_IRL.csv) — 100 cards
 - [MonoRed_Pauper_IRL.csv](current_decks/MonoRed_Pauper_IRL.csv) — 60 cards
 - [Yshtola_EDH_IRL.csv](current_decks/Yshtola_EDH_IRL.csv) — 100 cards
-- [Wick_EDH_IRL.csv](current_decks/Wick_EDH_IRL.csv) — 100 cards
+- [Wick_EDH_IRL.csv](2026-12-06/decks/Cory_s_IRL_Wick__the_Whorled_Mind_EDH_Deck.csv) — 100 cards
 
 Audit: `python3 scripts/audit_physical_collection.py --check`. [Frozen December 5 state](2026-12-06/live_state_before_update/).
 

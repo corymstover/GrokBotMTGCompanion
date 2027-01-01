@@ -1,4 +1,4 @@
-"""Regression tests for historic source integrity and current five-deck allocation."""
+"""Regression tests for historic source integrity and current deck allocation."""
 from __future__ import annotations
 
 import importlib.util
@@ -315,6 +315,72 @@ class December20CollectionTests(unittest.TestCase):
         from audit_physical_collection_proxy_decks import verify
         with redirect_stdout(io.StringIO()):
             verify(state_dir=BASE / "2026-12-20" / "live_state_before_update")
+
+
+class January1CollectionTests(unittest.TestCase):
+    snapshot = BASE / "2027-01-01"
+
+    def test_december_20_state_remains_reproducible(self):
+        from audit_physical_collection_proxy_decks import verify
+        with redirect_stdout(io.StringIO()):
+            verify(state_dir=self.snapshot / "live_state_before_update")
+
+    def test_inventory_and_proxy_overlap(self):
+        self.assertEqual(audit.sha256((self.snapshot / "Every_Card_we_own_IRL_uploaded.csv").read_bytes()),
+                         "420ab6b83cf5af1614de6d580e1644cc66c46d492846c63a3f87dfc61b4c9375")
+        self.assertEqual(audit.sha256((self.snapshot / "Real_Life_Collection-1-1-2027.zip").read_bytes()),
+                         "6dfcd117c180cbecd7c52647981a9e874a2a07cab7a10d4dca3930dddebd6d71")
+        prior = read_csv(BASE / "2026-12-20/Genuine_inventory.csv")
+        genuine = read_csv(self.snapshot / "Genuine_inventory.csv")
+        proxy = read_csv(self.snapshot / "Proxy_inventory.csv")
+        self.assertEqual(genuine + proxy, read_csv(self.snapshot / "Every_Card_we_own_IRL.csv"))
+        self.assertEqual((sum(genuine.values()), len(genuine)), (2239, 1226))
+        self.assertEqual((sum((genuine - prior).values()), prior - genuine), (51, Counter()))
+        self.assertEqual(proxy, read_csv(BASE / "2026-12-20/Proxy_inventory.csv"))
+        self.assertEqual((genuine["Ganax, Astral Hunter"], proxy["Ganax, Astral Hunter"]), (1, 1))
+
+    def test_unexplained_deck_sizes_are_rejected(self):
+        from audit_physical_collection_proxy_decks import verify_roster
+
+        for key in ("house_rule_companion_by_deck", "open_slots_by_deck"):
+            with self.subTest(key=key):
+                manifest = json.loads((self.snapshot / "decks/manifest.json").read_bytes())
+                manifest[key] = {}
+                with self.assertRaises(AssertionError):
+                    verify_roster(manifest.copy(), manifest)
+
+    def test_owner_roster_and_allocation(self):
+        from audit_physical_collection_2026_11_23 import available_csv
+
+        decks = self.snapshot / "decks"
+        manifest = json.loads((decks / "manifest.json").read_bytes())
+        mapping = manifest["source_deck_mapping"]
+        kess, wick = "Kess_EDH_IRL.csv", "Wick_EDH_IRL.csv"
+        self.assertEqual(manifest["owner_by_deck"], {
+            "Dihada_EDH_IRL.csv": "Stefanie", "Yshtola_EDH_IRL.csv": "Stefanie",
+            "Korvold_Jund_EDH_IRL.csv": "Stefanie", "Ur_Dragon_Proxy_EDH_IRL.csv": "Stefanie",
+            kess: "Cory", wick: "Cory", "Xander_Proxy_EDH_IRL.csv": "Cory", "MonoRed_Pauper_IRL.csv": "Cory",
+        })
+        self.assertEqual(manifest["base_precon_by_deck"], {"Yshtola_EDH_IRL.csv": "Scions & Spellcraft"})
+        self.assertEqual(manifest["house_rule_companion_by_deck"], {kess: "Lutri, the Spellchaser"})
+        self.assertEqual(manifest["open_slots_by_deck"], {wick: 2})
+        self.assertEqual((manifest["main_deck_counts"][kess], manifest["main_deck_counts"][wick]), (100, 98))
+        lists = {name: read_csv(decks / member) for name, member in mapping.items()}
+        self.assertEqual(lists[kess]["Lutri, the Spellchaser"], 1)
+        self.assertEqual(lists[wick]["Rat Colony"], 25)
+        previous = read_csv(self.snapshot / "live_state_before_update/current_decks" / wick)
+        moved = Counter(["Dark Ritual", "Lich's Relic"])
+        self.assertEqual(lists[wick] + moved, previous)
+        self.assertEqual(lists[kess] & moved, moved)
+        proxy_names = {"Xander_Proxy_EDH_IRL.csv", "Ur_Dragon_Proxy_EDH_IRL.csv"}
+        reserved = sum((cards for name, cards in lists.items() if name not in proxy_names), Counter())
+        genuine = read_csv(self.snapshot / "Genuine_inventory.csv")
+        available = genuine - reserved
+        self.assertEqual((sum(reserved.values()), len(reserved)), (559, 358))
+        self.assertEqual((sum(available.values()), len(available)), (1680, 922))
+        self.assertFalse(available & (moved + Counter(["Lutri, the Spellchaser"])))
+        event = json.loads((BASE / "updates/2027-01-01_collection_reconciliation.json").read_bytes())
+        self.assertEqual(audit.sha256(available_csv(available, genuine)), event["available_pool_sha256"])
 
 
 if __name__ == "__main__":

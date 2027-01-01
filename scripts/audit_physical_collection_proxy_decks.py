@@ -34,6 +34,28 @@ def read_export(path):
     return counts, {name: values for name, values in rows.items() if len(values) > 1}
 
 
+def verify_roster(state, decks):
+    """Check declared exceptions without filling slots or dropping a companion."""
+    for key in ("owner_by_deck", "format_by_deck", "base_precon_by_deck",
+                "house_rule_companion_by_deck", "open_slots_by_deck"):
+        assert state[key] == decks[key], key
+    names = set(decks["source_deck_mapping"])
+    commanders = set(decks["commander_by_deck"])
+    assert set(decks["owner_by_deck"]) == set(decks["main_deck_counts"]) == names
+    assert set(decks["base_precon_by_deck"]) <= commanders <= names
+    assert decks["format_by_deck"] == {
+        name: "Commander" if name in commanders else "Pauper" for name in names
+    }
+    companions = decks["house_rule_companion_by_deck"]
+    vacancies = decks["open_slots_by_deck"]
+    assert (set(companions) | set(vacancies)) <= commanders
+    assert all(isinstance(card, str) and card.strip() for card in companions.values())
+    assert all(type(n) is int and 0 < n < 100 for n in vacancies.values())
+    for name, main in decks["main_deck_counts"].items():
+        assert main + vacancies.get(name, 0) == (100 if name in commanders else 60)
+        assert main + int(name in companions) == decks["deck_counts"][name]
+
+
 def verify(write=False, state_dir=BASE):
     state = json.loads((state_dir / "current_status.json").read_bytes())
     event = json.loads((ROOT / state["reconciliation_event"]).read_bytes())
@@ -61,8 +83,12 @@ def verify(write=False, state_dir=BASE):
     old = json.loads((old_dir / "current_status.json").read_bytes())
     assert old["source_master_inventory"] == event["prior_master_inventory"]
     prior = read_csv(ROOT / old["source_master_inventory"])
-    inventory_only = event["revision"] == "inventory-refresh"
-    previous_reported = read_csv(ROOT / old["reported_inventory"]) if inventory_only else prior
+    revision = event["revision"]
+    assert revision == manifest["revision"]
+    assert revision in {"proxy-decks-and-wick", "inventory-refresh", "inventory-and-deck-refresh"}
+    first_proxies = revision == "proxy-decks-and-wick"
+    inventory_only = revision == "inventory-refresh"
+    previous_reported = prior if first_proxies else read_csv(ROOT / old["reported_inventory"])
     assert changes(previous_reported, reported) == event["reported_inventory_changes"]
     assert sorted(reported.keys() - previous_reported.keys()) == event["new_export_names"]
 
@@ -72,16 +98,24 @@ def verify(write=False, state_dir=BASE):
     active = state_dir / "current_decks"
     assert set(mapping) == set(state["built_decks"]) == {p.name for p in active.glob("*.csv")}
     assert state["active_built_decklists"] == {n: str((BASE / "current_decks" / n).relative_to(ROOT)) for n in mapping}
-    if inventory_only:
-        assert set(mapping) == set(old["built_decks"])
+    if not first_proxies:
+        assert set(old["built_decks"]) <= set(mapping)
         assert set(state["proxy_decks"]) == set(old["proxy_decks"])
         old_manifest = json.loads((ROOT / old["source_deck_manifest"]).read_bytes())
         old_mapping = old_manifest["source_deck_mapping"]
         assert event["renamed_archive_members"] == {
-            old_mapping[name]: member for name, member in mapping.items() if old_mapping[name] != member
+            member: mapping[name] for name, member in old_mapping.items() if member != mapping[name]
         }
+        added = set(mapping) - set(old["built_decks"])
+        if inventory_only:
+            assert not added
+        else:
+            assert event["added_decks"] == {name: decks["deck_counts"][name] for name in added}
+            assert event["owner_confirmation"] == state["owner_confirmation"]
     else:
         assert set(state["proxy_decks"]) == set(event["new_proxy_decks"]) == set(mapping) - set(old["built_decks"])
+    if revision == "inventory-and-deck-refresh" or "main_deck_counts" in decks:
+        verify_roster(state, decks)
     assert set(state["genuine_decks"]) == set(mapping) - set(state["proxy_decks"])
     assert set(decks["allocation_by_deck"]) == set(decks["deck_counts"]) == set(mapping)
     assert set(decks["file_sha256"]) == set(mapping.values())
@@ -98,12 +132,18 @@ def verify(write=False, state_dir=BASE):
             size = decks["deck_counts"][name]
             assert sum(cards.values()) == size
             if name in decks["commander_by_deck"]:
-                assert size == 100 and cards[decks["commander_by_deck"][name]] == 1
+                commander = decks["commander_by_deck"][name]
+                assert cards[commander] == 1
+                if "main_deck_counts" not in decks:
+                    assert size == 100
+                companion = decks.get("house_rule_companion_by_deck", {}).get(name)
+                if companion is not None:
+                    assert companion != commander and cards[companion] == 1
             else:
                 assert name == "MonoRed_Pauper_IRL.csv" and size == 60
             if name in state["proxy_decks"]:
                 assert decks["allocation_by_deck"][name] == "proxy" and "Proxy" in member
-                if not inventory_only:
+                if first_proxies:
                     assert event["new_proxy_decks"][name] == size
                 proxies.update(cards)
             else:
@@ -137,10 +177,22 @@ def verify(write=False, state_dir=BASE):
 
     previous_pool = read_csv(old_dir / "current_available.csv")
     assert changes(previous_pool, available) == event["available_pool_changes"]
-    if inventory_only:
-        assert set(unchanged) == set(mapping)
+    if not first_proxies:
         assert proxies == read_csv(ROOT / old["proxy_inventory"])
-        assert changes(previous_pool, available) == changes(prior, genuine)
+        if inventory_only:
+            assert set(unchanged) == set(mapping)
+            assert changes(previous_pool, available) == changes(prior, genuine)
+        else:
+            # Replay the moves from the previous pool, independently of the new totals.
+            reconstructed = previous_pool.copy()
+            reconstructed.update(genuine - prior)
+            reconstructed.subtract(prior - genuine)
+            for delta in modified.values():
+                reconstructed.update(delta["removed"])
+                reconstructed.subtract(delta["added"])
+            for name in added:
+                reconstructed.subtract(read_csv(active / name))
+            assert reconstructed == available
     else:
         assert genuine == prior
         release = event["disassembly"]
