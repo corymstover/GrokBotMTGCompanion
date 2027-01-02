@@ -1,21 +1,50 @@
 # Physical Magic collection — live status
 
-## January 1, 2027 — Dihada 3.1, Kess and Wick locked in
+## January 2, 2027 — Korvold 3.0
 
-**1,676 genuine cards across 921 names are available for deckbuilding.** All eight lists are complete. The [two gifts](updates/2027-01-01_gifts.json) remain excluded. The collection still contains 2,237 genuine cards and 200 proxies.
+**1,676 genuine cards across 916 names are available for deckbuilding.** All eight lists are complete. The [two gifts](updates/2027-01-01_gifts.json) remain excluded. The collection still contains 2,237 genuine cards and 200 proxies.
 
 | Player | Deck | Format | Cards assigned |
 | --- | --- | --- | --- |
 | Stefanie | [Dihada, Binder of Wills · 3.1](current_decks/Dihada_EDH_IRL.csv) | EDH | 100 genuine |
 | Stefanie | [Y'shtola, Night's Blessed](current_decks/Yshtola_EDH_IRL.csv) | EDH | 100 genuine · [Scions & Spellcraft base precon](https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists) |
-| Stefanie | [Korvold, Fae-Cursed King](current_decks/Korvold_Jund_EDH_IRL.csv) | EDH | 100 genuine |
+| Stefanie | [Korvold, Fae-Cursed King · 3.0](current_decks/Korvold_Jund_EDH_IRL.csv) | EDH | 100 genuine |
 | Stefanie | [The Ur-Dragon](current_decks/Ur_Dragon_Proxy_EDH_IRL.csv) | EDH | 100 proxies |
 | Cory | [Kess, Dissident Mage](current_decks/Kess_EDH_IRL.csv) | EDH | 100 genuine + Lutri as a separate house-rule companion |
 | Cory | [Wick, the Whorled Mind](current_decks/Wick_EDH_IRL.csv) | EDH | 100 genuine · 25 Rat Colony |
 | Cory | [Lord Xander, the Collector](current_decks/Xander_Proxy_EDH_IRL.csv) | EDH | 100 proxies |
 | Cory | [Mono-Red Madness](current_decks/MonoRed_Pauper_IRL.csv) | Pauper | 60 genuine |
 
-### Card transfers
+### Korvold 3.0
+
+Stefanie changed 21 of Korvold’s 100 cards. All 21 additions came from the available pool, and all 21 cuts returned to it. The other seven decklists match the January 1 export byte for byte.
+
+| Card | In Korvold | Available in inventory |
+| --- | ---: | ---: |
+| Mirkwood | 1 | 0 |
+| Supernatural Stamina | 1 | 0 |
+| Undying Malice | 0 | 1 |
+| Wastewood Verge | 0 | 1 |
+
+The [January 2 archive](2027-01-02/Real_Life_Collection-1-2-2027.zip) contains decklists only. The inventory still uses the January 1 export with the two gifts deducted. The available count for Undying Malice comes from that inventory.
+
+| Inventory | Copies | Distinct names |
+| --- | ---: | ---: |
+| [Current combined inventory](live_inventory/2027-01-01_combined_after_gifts.csv) | 2,437 | 1,354 |
+| Proxies assigned to Xander and The Ur-Dragon | 200 | 172 |
+| Genuine cards owned | 2,237 | 1,224 |
+| Genuine cards assigned | 561 | 353 |
+| Genuine cards available | **1,676** | **916** |
+
+Subtract the two proxy lists once by quantity. For example, one of the two copies of Dark Ritual is a proxy in Xander and the genuine copy is in Kess. No copy is available. Regular basic lands remain unrestricted for deckbuilding.
+
+[Available cards](current_available.csv) · [Genuine inventory](live_inventory/2027-01-01_genuine_after_gifts.csv) · [Proxy inventory](2027-01-01/Proxy_inventory.csv) · [Current status](current_status.json) · [Deck manifest](2027-01-02/decks/manifest.json) · [Snapshot manifest](2027-01-02/manifest.json) · [Card-by-card changes](updates/2027-01-02_korvold_3_0.json) · [Original inventory before gifts](2027-01-01/Every_Card_we_own_IRL_uploaded.csv)
+
+Run `python3 scripts/audit_physical_collection.py --check` to verify the exports and allocations. This check covers inventory and deck counts only.
+
+## January 1, 2027 — Dihada 3.1, Kess and Wick locked in
+
+All eight decks were complete. The six genuine decks used 561 cards across 355 names, leaving 1,676 copies across 921 names.
 
 - **Dihada 3.1** changed 28 slots. Kess supplied *Reanimate*, *Victimize*, *Syr Konrad, the Grim* and *The Master of Lake-town*. Wick supplied *Diabolic Tutor*. The other 23 copies came from the available pool. *Primevals' Glorious Rebirth* stayed in the deck.
 - **Kess** received *Kolaghan's Command* from Dihada plus *Glimpse the Unthinkable*, *Traumatize* and *Zevlor, Elturel Exile* from the pool. Lutri remains separate from the 100.
@@ -23,19 +52,7 @@
 
 In total, 28 copies left the available pool and 26 returned. The five other deck exports are byte-for-byte unchanged.
 
-| Inventory | Copies | Distinct names |
-| --- | ---: | ---: |
-| [Current combined inventory](live_inventory/2027-01-01_combined_after_gifts.csv) | 2,437 | 1,354 |
-| Proxies assigned to Xander and The Ur-Dragon | 200 | 172 |
-| Genuine cards owned | 2,237 | 1,224 |
-| Genuine cards assigned | 561 | 355 |
-| Genuine cards available | **1,676** | **921** |
-
-Subtract the two proxy lists once by quantity. For example, one of the two copies of Dark Ritual is a proxy in Xander and the genuine copy is in Kess. No copy is available. Regular basic lands remain unrestricted for deckbuilding.
-
-[Available cards](current_available.csv) · [Genuine inventory](live_inventory/2027-01-01_genuine_after_gifts.csv) · [Proxy inventory](2027-01-01/Proxy_inventory.csv) · [Current status](current_status.json) · [Deck manifest](2027-01-01-deck-lock/decks/manifest.json) · [Latest deck ZIP](<2027-01-01-deck-lock/Real_Life_Collection-1-1-2027 (1).zip>) · [Snapshot manifest](2027-01-01-deck-lock/manifest.json) · [Card-by-card changes](updates/2027-01-01_deck_lock.json) · [Original inventory before gifts](2027-01-01/Every_Card_we_own_IRL_uploaded.csv)
-
-Run `python3 scripts/audit_physical_collection.py --check` to verify the exports and allocations. This check covers inventory and deck counts only.
+[January 1 deck ZIP](<2027-01-01-deck-lock/Real_Life_Collection-1-1-2027 (1).zip>) · [Deck manifest](2027-01-01-deck-lock/decks/manifest.json) · [Snapshot manifest](2027-01-01-deck-lock/manifest.json) · [Card-by-card changes](updates/2027-01-01_deck_lock.json) · [Available cards after the changes](2027-01-02/live_state_before_update/current_available.csv)
 
 ## January 1, 2027 — before the deck changes
 

@@ -1,0 +1,414 @@
+{
+  "schema": "mtg-physical-collection-reconciliation/v3",
+  "date": "2027-01-02",
+  "revision": "deck-refresh",
+  "prior_live_state": "data/physical_collection/2027-01-02/live_state_before_update/current_status.json",
+  "prior_master_inventory": "data/physical_collection/live_inventory/2027-01-01_genuine_after_gifts.csv",
+  "snapshot_manifest": "data/physical_collection/2027-01-02/manifest.json",
+  "source_deck_manifest": "data/physical_collection/2027-01-02/decks/manifest.json",
+  "owner_confirmation": "Cory confirmed the January 2 deck export. Stefanie’s Korvold 3.0 keeps Mirkwood and uses Supernatural Stamina. The other seven lists are unchanged. The January 1 inventory corrections and separate proxy allocations still apply.",
+  "gift_event": "data/physical_collection/updates/2027-01-01_gifts.json",
+  "reported_inventory_changes": {
+    "added": {},
+    "removed": {}
+  },
+  "new_export_names": [],
+  "genuine_inventory_changes": {
+    "added": {},
+    "removed": {}
+  },
+  "duplicate_source_rows_aggregated": {
+    "Aggravated Assault": [
+      1,
+      1
+    ],
+    "Agony Warp": [
+      1,
+      1
+    ],
+    "An Offer You Can't Refuse": [
+      1,
+      1
+    ],
+    "Ancient Tomb": [
+      1,
+      1
+    ],
+    "Arcane Signet": [
+      1,
+      7,
+      1
+    ],
+    "Beast Within": [
+      1,
+      1
+    ],
+    "Blasphemous Act": [
+      1,
+      1,
+      1
+    ],
+    "Bone Splinters": [
+      1,
+      1
+    ],
+    "Bruvac the Grandiloquent": [
+      1,
+      1
+    ],
+    "City of Brass": [
+      1,
+      1
+    ],
+    "Command Tower": [
+      1,
+      1,
+      4
+    ],
+    "Corpse Appraiser": [
+      1,
+      1
+    ],
+    "Crude Bent Blade": [
+      1,
+      2
+    ],
+    "Cruel Calculations": [
+      1,
+      1
+    ],
+    "Crumbling Necropolis": [
+      1,
+      1
+    ],
+    "Crux of Fate": [
+      1,
+      1
+    ],
+    "Dark Ritual": [
+      1,
+      1
+    ],
+    "Demonic Tutor": [
+      1,
+      1
+    ],
+    "Dragonlord's Servant": [
+      1,
+      1
+    ],
+    "Dregscape Zombie": [
+      2,
+      1
+    ],
+    "Exotic Orchard": [
+      1,
+      2
+    ],
+    "Faeburrow Elder": [
+      1,
+      1
+    ],
+    "Faithless Looting": [
+      5,
+      2
+    ],
+    "Farseek": [
+      1,
+      1
+    ],
+    "Fellwar Stone": [
+      1,
+      3
+    ],
+    "Forest": [
+      1,
+      80
+    ],
+    "Fraying Sanity": [
+      1,
+      2
+    ],
+    "Ganax, Astral Hunter": [
+      1,
+      1
+    ],
+    "Gandalf, Wandering Wizard": [
+      1,
+      2
+    ],
+    "Giant's Boulder": [
+      1,
+      1
+    ],
+    "Island": [
+      1,
+      102
+    ],
+    "Karlach, Fury of Avernus": [
+      1,
+      1
+    ],
+    "Lathliss, Dragon Queen": [
+      1,
+      1
+    ],
+    "Lightning Bolt": [
+      4,
+      1
+    ],
+    "Malakir Rebirth // Malakir Mire": [
+      1,
+      1
+    ],
+    "Mana Confluence": [
+      1,
+      1
+    ],
+    "Marsh Flats": [
+      1,
+      1
+    ],
+    "Mindcrank": [
+      1,
+      1
+    ],
+    "Mirkwood Meditator": [
+      1,
+      3
+    ],
+    "Mountain": [
+      1,
+      113
+    ],
+    "Nori, Teller of Tales": [
+      1,
+      2
+    ],
+    "Óin the Brave": [
+      1,
+      1
+    ],
+    "Plains": [
+      1,
+      90
+    ],
+    "Reanimate": [
+      1,
+      1
+    ],
+    "Rhystic Study": [
+      1,
+      1
+    ],
+    "Sarkhan the Masterless": [
+      1,
+      1
+    ],
+    "Scalding Tarn": [
+      1,
+      1
+    ],
+    "Sol Ring": [
+      1,
+      1,
+      3
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Stomping Ground": [
+      1,
+      1
+    ],
+    "Strionic Resonator": [
+      1,
+      1
+    ],
+    "Swamp": [
+      1,
+      132
+    ],
+    "Swiftfoot Boots": [
+      1,
+      2
+    ],
+    "Swords to Plowshares": [
+      1,
+      1
+    ],
+    "Syr Konrad, the Grim": [
+      1,
+      1
+    ],
+    "Talisman of Dominance": [
+      1,
+      2
+    ],
+    "Talisman of Indulgence": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ],
+    "Toxic Deluge": [
+      1,
+      1
+    ],
+    "Troll Negotiations": [
+      1,
+      1
+    ],
+    "Unstable Frontier": [
+      1,
+      1
+    ],
+    "Vectis Agents": [
+      1,
+      1
+    ],
+    "Vow to Erebor": [
+      1,
+      1
+    ],
+    "Zombie Outlander": [
+      1,
+      1
+    ]
+  },
+  "exported_inventory": {
+    "copies": 2437,
+    "distinct_names": 1354
+  },
+  "genuine_inventory": {
+    "copies": 2237,
+    "distinct_names": 1224
+  },
+  "proxy_inventory": {
+    "copies": 200,
+    "distinct_names": 172
+  },
+  "genuine_reserved": {
+    "copies": 561,
+    "distinct_names": 353
+  },
+  "available_genuine": {
+    "copies": 1676,
+    "distinct_names": 916
+  },
+  "added_decks": {},
+  "deck_changes": {
+    "Korvold_Jund_EDH_IRL.csv": {
+      "added": {
+        "Blood Artist": 1,
+        "Budding Insurgent": 1,
+        "Dathon and Picard at El-Adrel": 1,
+        "Eject the Warp Core": 1,
+        "Garna, Bloodfist of Keld": 1,
+        "Goblin-town Flunkies": 1,
+        "Heartwood Crafter // Soul Tether": 1,
+        "Kardur, Doomscourge": 1,
+        "Kozilek's Predator": 1,
+        "Mind Stone": 1,
+        "My Precious // Allure of Power": 1,
+        "Omen of the Dead": 1,
+        "Pia, Aether Ascetic": 1,
+        "Starfleet Security": 1,
+        "Supernatural Stamina": 1,
+        "Swamp": 1,
+        "Temur Battle Rage": 1,
+        "Tender Wildguide": 1,
+        "The Reaver Cleaver": 1,
+        "Village Rites": 1,
+        "Winter, Tormented Loner": 1
+      },
+      "removed": {
+        "Automated Warfare System": 1,
+        "Beetleback Chief": 1,
+        "Beorn, Reluctant Host // Till and Tend": 1,
+        "Compel Brutality": 1,
+        "Dori, Bearer of Friends": 1,
+        "Explore": 1,
+        "Fleshbag Marauder": 1,
+        "Garruk, Curse Breaker": 1,
+        "In the Pale Moonlight": 1,
+        "Inspiring Call": 1,
+        "Kodama's Reach": 1,
+        "Krenko's Command": 1,
+        "Lavalanche": 1,
+        "Massacre Girl, Most Wanted": 1,
+        "Migration Path": 1,
+        "Mountain": 1,
+        "Obelisk of Jund": 1,
+        "Savvy Hunter": 1,
+        "Silence the Echo": 1,
+        "Supper for Spiders": 1,
+        "Wasitora, Nekoru Queen": 1
+      }
+    }
+  },
+  "byte_identical_decks": [
+    "Dihada_EDH_IRL.csv",
+    "Kess_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv",
+    "Ur_Dragon_Proxy_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv",
+    "Xander_Proxy_EDH_IRL.csv",
+    "Yshtola_EDH_IRL.csv"
+  ],
+  "renamed_archive_members": {
+    "Stefanie_s_IRL_Jund_EDH.csv": "Korvold_3_0.csv"
+  },
+  "available_pool_changes": {
+    "added": {
+      "Automated Warfare System": 1,
+      "Beetleback Chief": 1,
+      "Beorn, Reluctant Host // Till and Tend": 1,
+      "Compel Brutality": 1,
+      "Dori, Bearer of Friends": 1,
+      "Explore": 1,
+      "Fleshbag Marauder": 1,
+      "Garruk, Curse Breaker": 1,
+      "In the Pale Moonlight": 1,
+      "Inspiring Call": 1,
+      "Kodama's Reach": 1,
+      "Krenko's Command": 1,
+      "Lavalanche": 1,
+      "Massacre Girl, Most Wanted": 1,
+      "Migration Path": 1,
+      "Mountain": 1,
+      "Obelisk of Jund": 1,
+      "Savvy Hunter": 1,
+      "Silence the Echo": 1,
+      "Supper for Spiders": 1,
+      "Wasitora, Nekoru Queen": 1
+    },
+    "removed": {
+      "Blood Artist": 1,
+      "Budding Insurgent": 1,
+      "Dathon and Picard at El-Adrel": 1,
+      "Eject the Warp Core": 1,
+      "Garna, Bloodfist of Keld": 1,
+      "Goblin-town Flunkies": 1,
+      "Heartwood Crafter // Soul Tether": 1,
+      "Kardur, Doomscourge": 1,
+      "Kozilek's Predator": 1,
+      "Mind Stone": 1,
+      "My Precious // Allure of Power": 1,
+      "Omen of the Dead": 1,
+      "Pia, Aether Ascetic": 1,
+      "Starfleet Security": 1,
+      "Supernatural Stamina": 1,
+      "Swamp": 1,
+      "Temur Battle Rage": 1,
+      "Tender Wildguide": 1,
+      "The Reaver Cleaver": 1,
+      "Village Rites": 1,
+      "Winter, Tormented Loner": 1
+    }
+  },
+  "available_pool_sha256": "21a4800ce920443311d7dc6e818f45042b8f6c33cd8c8969f748e487952b8b2e"
+}

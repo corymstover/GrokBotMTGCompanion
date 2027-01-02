@@ -466,5 +466,48 @@ class January1DeckLockTests(unittest.TestCase):
         self.assertEqual(audit.sha256(available_csv(free, owned)), event["available_pool_sha256"])
 
 
+class January2KorvoldTests(unittest.TestCase):
+    snapshot = BASE / "2027-01-02"
+    previous = snapshot / "live_state_before_update"
+
+    def test_january_1_deck_lock_remains_reproducible(self):
+        from audit_physical_collection_proxy_decks import verify
+        with redirect_stdout(io.StringIO()):
+            verify(state_dir=self.previous)
+
+    def test_korvold_export_and_available_cards(self):
+        from audit_physical_collection_2026_11_23 import available_csv
+        archive = self.snapshot / "Real_Life_Collection-1-2-2027.zip"
+        self.assertEqual(audit.sha256(archive.read_bytes()),
+                         "369e13315dfa0c941d7a5e7068a95b78ad419a47ce42fc5bf9853fa4a45d36d2")
+        event = json.loads((BASE / "updates/2027-01-02_korvold_3_0.json").read_bytes())
+        manifest = json.loads((self.snapshot / "decks/manifest.json").read_bytes())
+        name = "Korvold_Jund_EDH_IRL.csv"
+        self.assertEqual(manifest["source_deck_mapping"][name], "Korvold_3_0.csv")
+        self.assertEqual(set(event["deck_changes"]), {name})
+        old = read_csv(self.previous / "current_decks" / name)
+        with ZipFile(archive) as z:
+            self.assertEqual(len(z.namelist()), 8)
+            for deck, member in manifest["source_deck_mapping"].items():
+                self.assertEqual(z.read(member), (self.snapshot / "decks" / member).read_bytes())
+                if deck != name:
+                    self.assertEqual(z.read(member), (self.previous / "current_decks" / deck).read_bytes())
+        new = read_csv(self.snapshot / "decks/Korvold_3_0.csv")
+        self.assertEqual((sum(new.values()), new["Korvold, Fae-Cursed King"]), (100, 1))
+        added, removed = new - old, old - new
+        self.assertEqual((sum(added.values()), sum(removed.values())), (21, 21))
+        self.assertEqual(event["deck_changes"][name], {"added": added, "removed": removed})
+        free = read_csv(self.previous / "current_available.csv")
+        self.assertFalse(added - free)
+        free = free - added + removed
+        self.assertEqual((sum(free.values()), len(free)), (1676, 916))
+        for card in ("Mirkwood", "Supernatural Stamina"):
+            self.assertEqual((new[card], free[card]), (1, 0), card)
+        for card in ("Wastewood Verge", "Undying Malice"):
+            self.assertEqual((new[card], free[card]), (0, 1), card)
+        owned = read_csv(ROOT / event["prior_master_inventory"])
+        self.assertEqual(audit.sha256(available_csv(free, owned)), event["available_pool_sha256"])
+
+
 if __name__ == "__main__":
     unittest.main()
