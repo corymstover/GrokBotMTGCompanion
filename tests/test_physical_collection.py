@@ -509,5 +509,58 @@ class January2KorvoldTests(unittest.TestCase):
         self.assertEqual(audit.sha256(available_csv(free, owned)), event["available_pool_sha256"])
 
 
+class January2YshtolaLockTests(unittest.TestCase):
+    snapshot = BASE / "2027-01-02-yshtola-lock"
+    previous = snapshot / "live_state_before_update"
+
+    def test_january_2_korvold_state_remains_reproducible(self):
+        from audit_physical_collection_proxy_decks import verify
+        with redirect_stdout(io.StringIO()):
+            verify(state_dir=self.previous)
+
+    def test_approved_list_and_29_swaps(self):
+        from audit_physical_collection_2026_11_23 import available_csv
+        event = json.loads((BASE / "updates/2027-01-02_yshtola_lock.json").read_bytes())
+        source = self.snapshot / "Yshtola_approved_Archidekt.txt"
+        self.assertEqual(ROOT / event["approved_decklist"], source)
+        self.assertEqual(audit.sha256(source.read_bytes()),
+                         "bff1e0dcf0307c30509e34496385de16019da6f77e02f7a2000ac01ee549fbcd")
+        self.assertEqual(event["approved_decklist_sha256"], audit.sha256(source.read_bytes()))
+        name = "Yshtola_EDH_IRL.csv"
+        manifest = json.loads((self.snapshot / "decks/manifest.json").read_bytes())
+        commander = manifest["commander_by_deck"][name]
+        self.assertEqual(commander, "Y'shtola, Night's Blessed")
+        self.assertNotIn(name, manifest["base_precon_by_deck"])
+        approved = Counter()
+        for line in source.read_text(encoding="utf-8").splitlines():
+            quantity, card = line.partition(" (")[0].split("x ", 1)
+            self.assertEqual("[Commander{top}]" in line, card == commander)
+            approved[card] += int(quantity)
+        self.assertEqual((sum(approved.values()), len(approved), approved[commander]), (100, 89, 1))
+        self.assertEqual({k: v for k, v in approved.items() if v > 1},
+                         {"Island": 5, "Plains": 4, "Swamp": 5})
+        mapping = manifest["source_deck_mapping"]
+        with ZipFile(self.snapshot / manifest["source_archive"]) as archive:
+            self.assertCountEqual(archive.namelist(), mapping.values())
+            for deck, member in mapping.items():
+                self.assertEqual(archive.read(member), (self.snapshot / "decks" / member).read_bytes())
+                if deck != name:
+                    self.assertEqual(archive.read(member), (self.previous / "current_decks" / deck).read_bytes())
+        self.assertEqual(read_csv(self.snapshot / "decks" / mapping[name]), approved)
+        old = read_csv(self.previous / "current_decks" / name)
+        added, removed = approved - old, old - approved
+        self.assertEqual(event["deck_changes"], {name: {"added": added, "removed": removed}})
+        swaps = event["one_for_one_swaps"]
+        self.assertEqual(len(swaps), 29)
+        self.assertEqual(Counter(row["in"] for row in swaps), added)
+        self.assertEqual(Counter(row["out"] for row in swaps), removed)
+        free = read_csv(self.previous / "current_available.csv")
+        self.assertFalse(added - free)
+        free = free - added + removed
+        self.assertEqual((sum(free.values()), len(free)), (1676, 930))
+        owned = read_csv(ROOT / event["prior_master_inventory"])
+        self.assertEqual(audit.sha256(available_csv(free, owned)), event["available_pool_sha256"])
+
+
 if __name__ == "__main__":
     unittest.main()

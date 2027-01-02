@@ -1,13 +1,13 @@
 # Physical Magic collection — live status
 
-## January 2, 2027 — Korvold 3.0
+## January 2, 2027 — Y’shtola spellslinger control
 
-**1,676 genuine cards across 916 names are available for deckbuilding.** All eight lists are complete. The [two gifts](updates/2027-01-01_gifts.json) remain excluded. The collection still contains 2,237 genuine cards and 200 proxies.
+**1,676 genuine cards across 930 names are available for deckbuilding.** All eight lists are complete. The [two gifts](updates/2027-01-01_gifts.json) remain excluded. The collection still contains 2,237 genuine cards and 200 proxies.
 
 | Player | Deck | Format | Cards assigned |
 | --- | --- | --- | --- |
 | Stefanie | [Dihada, Binder of Wills · 3.1](current_decks/Dihada_EDH_IRL.csv) | EDH | 100 genuine |
-| Stefanie | [Y'shtola, Night's Blessed](current_decks/Yshtola_EDH_IRL.csv) | EDH | 100 genuine · [Scions & Spellcraft base precon](https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists) |
+| Stefanie | [Y'shtola, Night's Blessed](current_decks/Yshtola_EDH_IRL.csv) | EDH | 100 genuine · Spellslinger control |
 | Stefanie | [Korvold, Fae-Cursed King · 3.0](current_decks/Korvold_Jund_EDH_IRL.csv) | EDH | 100 genuine |
 | Stefanie | [The Ur-Dragon](current_decks/Ur_Dragon_Proxy_EDH_IRL.csv) | EDH | 100 proxies |
 | Cory | [Kess, Dissident Mage](current_decks/Kess_EDH_IRL.csv) | EDH | 100 genuine + Lutri as a separate house-rule companion |
@@ -15,9 +15,29 @@
 | Cory | [Lord Xander, the Collector](current_decks/Xander_Proxy_EDH_IRL.csv) | EDH | 100 proxies |
 | Cory | [Mono-Red Madness](current_decks/MonoRed_Pauper_IRL.csv) | Pauper | 60 genuine |
 
-### Korvold 3.0
+### Y’shtola, Night’s Blessed
 
-Stefanie changed 21 of Korvold’s 100 cards. All 21 additions came from the available pool, and all 21 cuts returned to it. The other seven decklists match the January 1 export byte for byte.
+Stefanie’s [approved Archidekt list](2027-01-02-yshtola-lock/Yshtola_approved_Archidekt.txt) changes 29 of the 100 cards in [Scions & Spellcraft](https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists). All 29 additions came from the available pool and all 29 cuts returned to it. The list includes Archaeomancer, five Islands, four Plains and five Swamps.
+
+The [updated deck archive](2027-01-02-yshtola-lock/Real_Life_Collection-1-2-2027-Yshtola-Lock.zip) combines the approved list with the seven unchanged January 2 exports. The source text preserves set codes and tags. The inventory tracks names and quantities. The [previous decklists and pool](2027-01-02-yshtola-lock/live_state_before_update) preserve the state immediately before these swaps.
+
+| Inventory | Copies | Distinct names |
+| --- | ---: | ---: |
+| [Current combined inventory](live_inventory/2027-01-01_combined_after_gifts.csv) | 2,437 | 1,354 |
+| Proxies assigned to Xander and The Ur-Dragon | 200 | 172 |
+| Genuine cards owned | 2,237 | 1,224 |
+| Genuine cards assigned | 561 | 344 |
+| Genuine cards available | **1,676** | **930** |
+
+Subtract the two proxy lists once by quantity. For example, one of the two copies of Dark Ritual is a proxy in Xander and the genuine copy is in Kess. No copy is available. Regular basic lands remain unrestricted for deckbuilding.
+
+[Available cards](current_available.csv) · [Genuine inventory](live_inventory/2027-01-01_genuine_after_gifts.csv) · [Proxy inventory](2027-01-01/Proxy_inventory.csv) · [Current status](current_status.json) · [Deck manifest](2027-01-02-yshtola-lock/decks/manifest.json) · [Snapshot manifest](2027-01-02-yshtola-lock/manifest.json) · [All 29 swaps](updates/2027-01-02_yshtola_lock.json) · [Original inventory before gifts](2027-01-01/Every_Card_we_own_IRL_uploaded.csv)
+
+Run `python3 scripts/audit_physical_collection.py --check` to verify the exports and allocations. This check covers inventory and deck counts only.
+
+## January 2, 2027 — Korvold 3.0
+
+In the [earlier January 2 update](updates/2027-01-02_korvold_3_0.json), Stefanie changed 21 of Korvold’s 100 cards. All 21 additions came from the available pool, and all 21 cuts returned to it. At that point the other seven lists still matched the January 1 export, leaving 1,676 copies across 916 available names.
 
 | Card | In Korvold | Available in inventory |
 | --- | ---: | ---: |
@@ -27,20 +47,6 @@ Stefanie changed 21 of Korvold’s 100 cards. All 21 additions came from the ava
 | Wastewood Verge | 0 | 1 |
 
 The [January 2 archive](2027-01-02/Real_Life_Collection-1-2-2027.zip) contains decklists only. The inventory still uses the January 1 export with the two gifts deducted. The available count for Undying Malice comes from that inventory.
-
-| Inventory | Copies | Distinct names |
-| --- | ---: | ---: |
-| [Current combined inventory](live_inventory/2027-01-01_combined_after_gifts.csv) | 2,437 | 1,354 |
-| Proxies assigned to Xander and The Ur-Dragon | 200 | 172 |
-| Genuine cards owned | 2,237 | 1,224 |
-| Genuine cards assigned | 561 | 353 |
-| Genuine cards available | **1,676** | **916** |
-
-Subtract the two proxy lists once by quantity. For example, one of the two copies of Dark Ritual is a proxy in Xander and the genuine copy is in Kess. No copy is available. Regular basic lands remain unrestricted for deckbuilding.
-
-[Available cards](current_available.csv) · [Genuine inventory](live_inventory/2027-01-01_genuine_after_gifts.csv) · [Proxy inventory](2027-01-01/Proxy_inventory.csv) · [Current status](current_status.json) · [Deck manifest](2027-01-02/decks/manifest.json) · [Snapshot manifest](2027-01-02/manifest.json) · [Card-by-card changes](updates/2027-01-02_korvold_3_0.json) · [Original inventory before gifts](2027-01-01/Every_Card_we_own_IRL_uploaded.csv)
-
-Run `python3 scripts/audit_physical_collection.py --check` to verify the exports and allocations. This check covers inventory and deck counts only.
 
 ## January 1, 2027 — Dihada 3.1, Kess and Wick locked in
 

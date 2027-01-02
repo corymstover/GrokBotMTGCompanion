@@ -1,0 +1,89 @@
+1x Aetherize (fdn) [Removal]
+1x Alisaie Leveilleur (fic) [Ramp]
+1x Alphinaud Leveilleur (fic) [Draw]
+1x Anthropological Mission (trk)
+1x Arcane Sanctum (trc)
+1x Arcane Signet (trc) [Ramp]
+1x Archaeomancer (j25) [Recursion]
+1x Archaeomancer's Map (soc) [Ramp]
+1x Archmage Emeritus (soc) [Draw]
+1x Ash Barrens (tmc)
+1x Austere Command (trc) [Removal]
+1x Authority of the Consuls (fic) [Lifegain]
+1x Chandra, Chill of Compliance (fra) [Draw]
+1x Charcoal Diamond (fdc) [Ramp]
+1x Choked Estuary (trc)
+1x Circle of Power (fin) [Draw]
+1x Command Tower (trc)
+1x Consider the Prime Directive (trk) [Removal]
+1x Contaminated Aquifer (fic)
+1x Cornered by Black Mages (fin) [Removal]
+1x Crawlspace (dmr) [Protection]
+1x Darkwater Catacombs (fic)
+1x Desolate Mire (soc)
+1x Dig Through Time (soc) [Draw]
+1x Drowned Catacomb (trc)
+1x Emet-Selch of the Third Seat (fic) [Recursion]
+1x Evolving Wilds (trc)
+1x Exotic Orchard (trc)
+1x Exsanguinate (fic) [Finisher]
+1x Fetid Heath (frc)
+1x G'raha Tia, Scion Reborn (fic) [Tokens]
+1x Garruk, Veiled Butcher (fra) [Removal]
+1x Glacial Fortress (trc)
+1x Gray Merchant of Asphodel (fdc) [Drain]
+1x Greed (mh2) [Draw]
+1x Hypnotic Sprite // Mesmeric Glare (fic) [Removal]
+1x Icy Reception (fra) [Removal]
+1x Idyllic Beachfront (fic)
+5x Island (mdd) 294
+1x Isolated Chapel (trc)
+1x Lethal Scheme (msc) [Removal]
+1x Lingering Souls (frc) [Tokens]
+1x Lyse Hext (fic) [Ramp]
+1x Murderous Rider // Swift End (fic) [Removal]
+1x Nightscape Familiar (dmr) [Ramp]
+1x Observed Stasis (fic) [Removal]
+1x Painful Quandary (fdn) [Discard]
+1x Papalymo Totolymo (fic) [Drain]
+1x Path of Ancestry (trc)
+4x Plains (mdd) 292
+1x Port Town (trc)
+1x Prairie Stream (trc)
+1x Propaganda (msc) [Protection]
+1x Relic of Legends (msc) [Ramp]
+1x Rite of Replication (soc) [Copy]
+1x Rootborn Defenses (clu) [Protection]
+1x Rug of Smothering (clb) [Burn]
+1x Scavenger Grounds (msc)
+1x Shields Up! (trk) [Protection]
+1x Shineshadow Snarl (trc)
+1x Sky Diamond (scd) [Ramp]
+1x Skycloud Expanse (trc)
+1x Snuff Out (fic) [Removal]
+1x Sol Ring (trc) [Ramp]
+1x Sphinx's Approach (fra) [Draw]
+1x Stone by Sunlight (hob) [Removal]
+1x Strionic Resonator (moc) [Copy]
+1x Sublime Epiphany (fic) [Removal]
+1x Sunken Hollow (trc)
+1x Sunken Ruins (frc)
+1x Sunlit Marsh (soc)
+5x Swamp (mdd) 296
+1x Swords to Plowshares (trc) [Removal]
+1x Syphon Mind (msc) [Draw]
+1x Talisman of Dominance (trc) [Ramp]
+1x Talisman of Hierarchy (trc) [Ramp]
+1x Talisman of Progress (trc) [Ramp]
+1x Tataru Taru (fic) [Ramp]
+1x Theorix Charm (fra) [Removal]
+1x Thought Vessel (trc) [Ramp]
+1x Time Wipe (tdc) [Removal]
+1x Torrential Gearhulk (fic) [Recursion]
+1x Transpose (fic) [Draw]
+1x Underground River (trc)
+1x Utter End (dsc) [Removal]
+1x Vindicate (trc) [Removal]
+1x Void Rend (fic) [Removal]
+1x Vraska's Fall (one) [Removal]
+1x Y'shtola, Night's Blessed (fic) [Commander{top}]

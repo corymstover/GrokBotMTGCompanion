@@ -1,0 +1,566 @@
+{
+  "schema": "mtg-physical-collection-reconciliation/v3",
+  "date": "2027-01-02",
+  "revision": "deck-refresh",
+  "prior_live_state": "data/physical_collection/2027-01-02-yshtola-lock/live_state_before_update/current_status.json",
+  "prior_master_inventory": "data/physical_collection/live_inventory/2027-01-01_genuine_after_gifts.csv",
+  "snapshot_manifest": "data/physical_collection/2027-01-02-yshtola-lock/manifest.json",
+  "source_deck_manifest": "data/physical_collection/2027-01-02-yshtola-lock/decks/manifest.json",
+  "owner_confirmation": "Cory locked Stefanie’s 100-card Y’shtola spellslinger control list. The 29 replacements come from the genuine pool. All 29 cuts return to it. The other seven decks are unchanged.",
+  "gift_event": "data/physical_collection/updates/2027-01-01_gifts.json",
+  "reported_inventory_changes": {
+    "added": {},
+    "removed": {}
+  },
+  "new_export_names": [],
+  "genuine_inventory_changes": {
+    "added": {},
+    "removed": {}
+  },
+  "duplicate_source_rows_aggregated": {
+    "Aggravated Assault": [
+      1,
+      1
+    ],
+    "Agony Warp": [
+      1,
+      1
+    ],
+    "An Offer You Can't Refuse": [
+      1,
+      1
+    ],
+    "Ancient Tomb": [
+      1,
+      1
+    ],
+    "Arcane Signet": [
+      1,
+      7,
+      1
+    ],
+    "Beast Within": [
+      1,
+      1
+    ],
+    "Blasphemous Act": [
+      1,
+      1,
+      1
+    ],
+    "Bone Splinters": [
+      1,
+      1
+    ],
+    "Bruvac the Grandiloquent": [
+      1,
+      1
+    ],
+    "City of Brass": [
+      1,
+      1
+    ],
+    "Command Tower": [
+      1,
+      1,
+      4
+    ],
+    "Corpse Appraiser": [
+      1,
+      1
+    ],
+    "Crude Bent Blade": [
+      1,
+      2
+    ],
+    "Cruel Calculations": [
+      1,
+      1
+    ],
+    "Crumbling Necropolis": [
+      1,
+      1
+    ],
+    "Crux of Fate": [
+      1,
+      1
+    ],
+    "Dark Ritual": [
+      1,
+      1
+    ],
+    "Demonic Tutor": [
+      1,
+      1
+    ],
+    "Dragonlord's Servant": [
+      1,
+      1
+    ],
+    "Dregscape Zombie": [
+      2,
+      1
+    ],
+    "Exotic Orchard": [
+      1,
+      2
+    ],
+    "Faeburrow Elder": [
+      1,
+      1
+    ],
+    "Faithless Looting": [
+      5,
+      2
+    ],
+    "Farseek": [
+      1,
+      1
+    ],
+    "Fellwar Stone": [
+      1,
+      3
+    ],
+    "Forest": [
+      1,
+      80
+    ],
+    "Fraying Sanity": [
+      1,
+      2
+    ],
+    "Ganax, Astral Hunter": [
+      1,
+      1
+    ],
+    "Gandalf, Wandering Wizard": [
+      1,
+      2
+    ],
+    "Giant's Boulder": [
+      1,
+      1
+    ],
+    "Island": [
+      1,
+      102
+    ],
+    "Karlach, Fury of Avernus": [
+      1,
+      1
+    ],
+    "Lathliss, Dragon Queen": [
+      1,
+      1
+    ],
+    "Lightning Bolt": [
+      4,
+      1
+    ],
+    "Malakir Rebirth // Malakir Mire": [
+      1,
+      1
+    ],
+    "Mana Confluence": [
+      1,
+      1
+    ],
+    "Marsh Flats": [
+      1,
+      1
+    ],
+    "Mindcrank": [
+      1,
+      1
+    ],
+    "Mirkwood Meditator": [
+      1,
+      3
+    ],
+    "Mountain": [
+      1,
+      113
+    ],
+    "Nori, Teller of Tales": [
+      1,
+      2
+    ],
+    "Óin the Brave": [
+      1,
+      1
+    ],
+    "Plains": [
+      1,
+      90
+    ],
+    "Reanimate": [
+      1,
+      1
+    ],
+    "Rhystic Study": [
+      1,
+      1
+    ],
+    "Sarkhan the Masterless": [
+      1,
+      1
+    ],
+    "Scalding Tarn": [
+      1,
+      1
+    ],
+    "Sol Ring": [
+      1,
+      1,
+      3
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Stomping Ground": [
+      1,
+      1
+    ],
+    "Strionic Resonator": [
+      1,
+      1
+    ],
+    "Swamp": [
+      1,
+      132
+    ],
+    "Swiftfoot Boots": [
+      1,
+      2
+    ],
+    "Swords to Plowshares": [
+      1,
+      1
+    ],
+    "Syr Konrad, the Grim": [
+      1,
+      1
+    ],
+    "Talisman of Dominance": [
+      1,
+      2
+    ],
+    "Talisman of Indulgence": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ],
+    "Toxic Deluge": [
+      1,
+      1
+    ],
+    "Troll Negotiations": [
+      1,
+      1
+    ],
+    "Unstable Frontier": [
+      1,
+      1
+    ],
+    "Vectis Agents": [
+      1,
+      1
+    ],
+    "Vow to Erebor": [
+      1,
+      1
+    ],
+    "Zombie Outlander": [
+      1,
+      1
+    ]
+  },
+  "exported_inventory": {
+    "copies": 2437,
+    "distinct_names": 1354
+  },
+  "genuine_inventory": {
+    "copies": 2237,
+    "distinct_names": 1224
+  },
+  "proxy_inventory": {
+    "copies": 200,
+    "distinct_names": 172
+  },
+  "genuine_reserved": {
+    "copies": 561,
+    "distinct_names": 344
+  },
+  "available_genuine": {
+    "copies": 1676,
+    "distinct_names": 930
+  },
+  "added_decks": {},
+  "deck_changes": {
+    "Yshtola_EDH_IRL.csv": {
+      "added": {
+        "Aetherize": 1,
+        "Anthropological Mission": 1,
+        "Archaeomancer": 1,
+        "Austere Command": 1,
+        "Chandra, Chill of Compliance": 1,
+        "Charcoal Diamond": 1,
+        "Consider the Prime Directive": 1,
+        "Cornered by Black Mages": 1,
+        "Crawlspace": 1,
+        "Garruk, Veiled Butcher": 1,
+        "Gray Merchant of Asphodel": 1,
+        "Greed": 1,
+        "Icy Reception": 1,
+        "Island": 2,
+        "Nightscape Familiar": 1,
+        "Painful Quandary": 1,
+        "Rootborn Defenses": 1,
+        "Rug of Smothering": 1,
+        "Shields Up!": 1,
+        "Sky Diamond": 1,
+        "Sphinx's Approach": 1,
+        "Stone by Sunlight": 1,
+        "Strionic Resonator": 1,
+        "Swamp": 1,
+        "Theorix Charm": 1,
+        "Time Wipe": 1,
+        "Utter End": 1,
+        "Vraska's Fall": 1
+      },
+      "removed": {
+        "Ardbert, Warrior of Darkness": 1,
+        "Astrologian's Planisphere": 1,
+        "Baleful Strix": 1,
+        "Bastion of Remembrance": 1,
+        "Blue Mage's Cane": 1,
+        "Champions from Beyond": 1,
+        "Cleansing Nova": 1,
+        "Coveted Jewel": 1,
+        "Crux of Fate": 1,
+        "Cut a Deal": 1,
+        "Dancer's Chakrams": 1,
+        "Demolition Field": 1,
+        "Estinien Varlineau": 1,
+        "Eye of Nidhogg": 1,
+        "Fandaniel, Telophoroi Ascian": 1,
+        "Final Judgment": 1,
+        "Hermes, Overseer of Elpis": 1,
+        "Hildibrand Manderville // Gentleman's Rise": 1,
+        "Hraesvelgr of the First Brood": 1,
+        "Into the Story": 1,
+        "Krile Baldesion": 1,
+        "Reaper's Scythe": 1,
+        "Sage's Nouliths": 1,
+        "Summon: Good King Mog XII": 1,
+        "Temple of the False God": 1,
+        "Thancred Waters": 1,
+        "Tome of Legends": 1,
+        "Urianger Augurelt": 1,
+        "White Auracite": 1
+      }
+    }
+  },
+  "byte_identical_decks": [
+    "Dihada_EDH_IRL.csv",
+    "Kess_EDH_IRL.csv",
+    "Korvold_Jund_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv",
+    "Ur_Dragon_Proxy_EDH_IRL.csv",
+    "Wick_EDH_IRL.csv",
+    "Xander_Proxy_EDH_IRL.csv"
+  ],
+  "renamed_archive_members": {
+    "Stefanie_s_Y_shtola_IRL_Deck.csv": "Yshtola_Spellslinger_Control.csv"
+  },
+  "available_pool_changes": {
+    "added": {
+      "Ardbert, Warrior of Darkness": 1,
+      "Astrologian's Planisphere": 1,
+      "Baleful Strix": 1,
+      "Bastion of Remembrance": 1,
+      "Blue Mage's Cane": 1,
+      "Champions from Beyond": 1,
+      "Cleansing Nova": 1,
+      "Coveted Jewel": 1,
+      "Crux of Fate": 1,
+      "Cut a Deal": 1,
+      "Dancer's Chakrams": 1,
+      "Demolition Field": 1,
+      "Estinien Varlineau": 1,
+      "Eye of Nidhogg": 1,
+      "Fandaniel, Telophoroi Ascian": 1,
+      "Final Judgment": 1,
+      "Hermes, Overseer of Elpis": 1,
+      "Hildibrand Manderville // Gentleman's Rise": 1,
+      "Hraesvelgr of the First Brood": 1,
+      "Into the Story": 1,
+      "Krile Baldesion": 1,
+      "Reaper's Scythe": 1,
+      "Sage's Nouliths": 1,
+      "Summon: Good King Mog XII": 1,
+      "Temple of the False God": 1,
+      "Thancred Waters": 1,
+      "Tome of Legends": 1,
+      "Urianger Augurelt": 1,
+      "White Auracite": 1
+    },
+    "removed": {
+      "Aetherize": 1,
+      "Anthropological Mission": 1,
+      "Archaeomancer": 1,
+      "Austere Command": 1,
+      "Chandra, Chill of Compliance": 1,
+      "Charcoal Diamond": 1,
+      "Consider the Prime Directive": 1,
+      "Cornered by Black Mages": 1,
+      "Crawlspace": 1,
+      "Garruk, Veiled Butcher": 1,
+      "Gray Merchant of Asphodel": 1,
+      "Greed": 1,
+      "Icy Reception": 1,
+      "Island": 2,
+      "Nightscape Familiar": 1,
+      "Painful Quandary": 1,
+      "Rootborn Defenses": 1,
+      "Rug of Smothering": 1,
+      "Shields Up!": 1,
+      "Sky Diamond": 1,
+      "Sphinx's Approach": 1,
+      "Stone by Sunlight": 1,
+      "Strionic Resonator": 1,
+      "Swamp": 1,
+      "Theorix Charm": 1,
+      "Time Wipe": 1,
+      "Utter End": 1,
+      "Vraska's Fall": 1
+    }
+  },
+  "available_pool_sha256": "4f941e231486564e6fe40f7fd2b6e47b8936459c28323fe3f21edc0d188afcc9",
+  "one_for_one_swaps": [
+    {
+      "out": "Temple of the False God",
+      "in": "Island"
+    },
+    {
+      "out": "Demolition Field",
+      "in": "Swamp"
+    },
+    {
+      "out": "Hermes, Overseer of Elpis",
+      "in": "Island"
+    },
+    {
+      "out": "Sage's Nouliths",
+      "in": "Sky Diamond"
+    },
+    {
+      "out": "Astrologian's Planisphere",
+      "in": "Charcoal Diamond"
+    },
+    {
+      "out": "Krile Baldesion",
+      "in": "Nightscape Familiar"
+    },
+    {
+      "out": "Tome of Legends",
+      "in": "Anthropological Mission"
+    },
+    {
+      "out": "Coveted Jewel",
+      "in": "Greed"
+    },
+    {
+      "out": "Bastion of Remembrance",
+      "in": "Painful Quandary"
+    },
+    {
+      "out": "Reaper's Scythe",
+      "in": "Strionic Resonator"
+    },
+    {
+      "out": "Estinien Varlineau",
+      "in": "Rug of Smothering"
+    },
+    {
+      "out": "Hildibrand Manderville // Gentleman's Rise",
+      "in": "Cornered by Black Mages"
+    },
+    {
+      "out": "Champions from Beyond",
+      "in": "Gray Merchant of Asphodel"
+    },
+    {
+      "out": "Ardbert, Warrior of Darkness",
+      "in": "Chandra, Chill of Compliance"
+    },
+    {
+      "out": "Summon: Good King Mog XII",
+      "in": "Garruk, Veiled Butcher"
+    },
+    {
+      "out": "Hraesvelgr of the First Brood",
+      "in": "Archaeomancer"
+    },
+    {
+      "out": "Cut a Deal",
+      "in": "Sphinx's Approach"
+    },
+    {
+      "out": "Dancer's Chakrams",
+      "in": "Icy Reception"
+    },
+    {
+      "out": "Thancred Waters",
+      "in": "Shields Up!"
+    },
+    {
+      "out": "Blue Mage's Cane",
+      "in": "Rootborn Defenses"
+    },
+    {
+      "out": "White Auracite",
+      "in": "Consider the Prime Directive"
+    },
+    {
+      "out": "Eye of Nidhogg",
+      "in": "Theorix Charm"
+    },
+    {
+      "out": "Into the Story",
+      "in": "Vraska's Fall"
+    },
+    {
+      "out": "Urianger Augurelt",
+      "in": "Utter End"
+    },
+    {
+      "out": "Baleful Strix",
+      "in": "Stone by Sunlight"
+    },
+    {
+      "out": "Final Judgment",
+      "in": "Austere Command"
+    },
+    {
+      "out": "Crux of Fate",
+      "in": "Time Wipe"
+    },
+    {
+      "out": "Cleansing Nova",
+      "in": "Aetherize"
+    },
+    {
+      "out": "Fandaniel, Telophoroi Ascian",
+      "in": "Crawlspace"
+    }
+  ],
+  "approved_decklist": "data/physical_collection/2027-01-02-yshtola-lock/Yshtola_approved_Archidekt.txt",
+  "approved_decklist_sha256": "bff1e0dcf0307c30509e34496385de16019da6f77e02f7a2000ac01ee549fbcd",
+  "source_archive_origin": "Generated from the approved Y'shtola list and seven unchanged January 2 deck exports.",
+  "original_precon": "Scions & Spellcraft"
+}

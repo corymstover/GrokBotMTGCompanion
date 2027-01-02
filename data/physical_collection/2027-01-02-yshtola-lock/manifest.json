@@ -1,0 +1,33 @@
+{
+  "as_of_date": "2027-01-02",
+  "revision": "deck-refresh",
+  "source_inventory_filename": "every_card we own irl(1).csv",
+  "uploaded_master_inventory": "data/physical_collection/2027-01-01/Every_Card_we_own_IRL_uploaded.csv",
+  "uploaded_inventory_sha256": "420ab6b83cf5af1614de6d580e1644cc66c46d492846c63a3f87dfc61b4c9375",
+  "reported_inventory": "data/physical_collection/live_inventory/2027-01-01_combined_after_gifts.csv",
+  "reported_inventory_sha256": "0a6e3c37c4ff2fc09b8de92169d6880fea478f30c1d36d30bd6c29483cb6e2cf",
+  "source_master_inventory": "data/physical_collection/live_inventory/2027-01-01_genuine_after_gifts.csv",
+  "source_inventory_sha256": "21c268aa161f09b0ff7f9c18eb9a919a41270c1d968c7795a9855a5779d8a80e",
+  "proxy_inventory": "data/physical_collection/2027-01-01/Proxy_inventory.csv",
+  "proxy_inventory_sha256": "3fdec2308d41761167c3418d3b8e0ea3f0c7664b88290ddc04a13e9cb486c10a",
+  "source_archive": "data/physical_collection/2027-01-02-yshtola-lock/Real_Life_Collection-1-2-2027-Yshtola-Lock.zip",
+  "source_archive_sha256": "695a64a717a076d4058ffe056ccdc61995f2c58c8290c866f8280825dad0c56a",
+  "source_deck_manifest": "data/physical_collection/2027-01-02-yshtola-lock/decks/manifest.json",
+  "reported": {
+    "copies": 2437,
+    "distinct_names": 1354
+  },
+  "genuine": {
+    "copies": 2237,
+    "distinct_names": 1224
+  },
+  "proxy": {
+    "copies": 200,
+    "distinct_names": 172
+  },
+  "reconciliation_event": "data/physical_collection/updates/2027-01-02_yshtola_lock.json",
+  "gift_event": "data/physical_collection/updates/2027-01-01_gifts.json",
+  "source_archive_origin": "Generated from the approved Y'shtola list and seven unchanged January 2 deck exports.",
+  "approved_decklist": "data/physical_collection/2027-01-02-yshtola-lock/Yshtola_approved_Archidekt.txt",
+  "approved_decklist_sha256": "bff1e0dcf0307c30509e34496385de16019da6f77e02f7a2000ac01ee549fbcd"
+}
