@@ -1,0 +1,462 @@
+{
+  "schema": "mtg-physical-collection-reconciliation/v3",
+  "date": "2027-01-01",
+  "revision": "deck-refresh",
+  "prior_live_state": "data/physical_collection/2027-01-01-deck-lock/live_state_before_update/current_status.json",
+  "prior_master_inventory": "data/physical_collection/live_inventory/2027-01-01_genuine_after_gifts.csv",
+  "snapshot_manifest": "data/physical_collection/2027-01-01-deck-lock/manifest.json",
+  "source_deck_manifest": "data/physical_collection/2027-01-01-deck-lock/decks/manifest.json",
+  "owner_confirmation": "Cory confirmed Stefanie's Dihada 3.1, the four replacements in Kess and all three additions to Wick. All eight decks are complete. Kess keeps Lutri as a separate house-rule companion. Both proxy decks and the two prior gifts are unchanged.",
+  "gift_event": "data/physical_collection/updates/2027-01-01_gifts.json",
+  "reported_inventory_changes": {
+    "added": {},
+    "removed": {}
+  },
+  "new_export_names": [],
+  "genuine_inventory_changes": {
+    "added": {},
+    "removed": {}
+  },
+  "duplicate_source_rows_aggregated": {
+    "Aggravated Assault": [
+      1,
+      1
+    ],
+    "Agony Warp": [
+      1,
+      1
+    ],
+    "An Offer You Can't Refuse": [
+      1,
+      1
+    ],
+    "Ancient Tomb": [
+      1,
+      1
+    ],
+    "Arcane Signet": [
+      1,
+      7,
+      1
+    ],
+    "Beast Within": [
+      1,
+      1
+    ],
+    "Blasphemous Act": [
+      1,
+      1,
+      1
+    ],
+    "Bone Splinters": [
+      1,
+      1
+    ],
+    "Bruvac the Grandiloquent": [
+      1,
+      1
+    ],
+    "City of Brass": [
+      1,
+      1
+    ],
+    "Command Tower": [
+      1,
+      1,
+      4
+    ],
+    "Corpse Appraiser": [
+      1,
+      1
+    ],
+    "Crude Bent Blade": [
+      1,
+      2
+    ],
+    "Cruel Calculations": [
+      1,
+      1
+    ],
+    "Crumbling Necropolis": [
+      1,
+      1
+    ],
+    "Crux of Fate": [
+      1,
+      1
+    ],
+    "Dark Ritual": [
+      1,
+      1
+    ],
+    "Demonic Tutor": [
+      1,
+      1
+    ],
+    "Dragonlord's Servant": [
+      1,
+      1
+    ],
+    "Dregscape Zombie": [
+      2,
+      1
+    ],
+    "Exotic Orchard": [
+      1,
+      2
+    ],
+    "Faeburrow Elder": [
+      1,
+      1
+    ],
+    "Faithless Looting": [
+      5,
+      2
+    ],
+    "Farseek": [
+      1,
+      1
+    ],
+    "Fellwar Stone": [
+      1,
+      3
+    ],
+    "Forest": [
+      1,
+      80
+    ],
+    "Fraying Sanity": [
+      1,
+      2
+    ],
+    "Ganax, Astral Hunter": [
+      1,
+      1
+    ],
+    "Gandalf, Wandering Wizard": [
+      1,
+      2
+    ],
+    "Giant's Boulder": [
+      1,
+      1
+    ],
+    "Island": [
+      1,
+      102
+    ],
+    "Karlach, Fury of Avernus": [
+      1,
+      1
+    ],
+    "Lathliss, Dragon Queen": [
+      1,
+      1
+    ],
+    "Lightning Bolt": [
+      4,
+      1
+    ],
+    "Malakir Rebirth // Malakir Mire": [
+      1,
+      1
+    ],
+    "Mana Confluence": [
+      1,
+      1
+    ],
+    "Marsh Flats": [
+      1,
+      1
+    ],
+    "Mindcrank": [
+      1,
+      1
+    ],
+    "Mirkwood Meditator": [
+      1,
+      3
+    ],
+    "Mountain": [
+      1,
+      113
+    ],
+    "Nori, Teller of Tales": [
+      1,
+      2
+    ],
+    "Óin the Brave": [
+      1,
+      1
+    ],
+    "Plains": [
+      1,
+      90
+    ],
+    "Reanimate": [
+      1,
+      1
+    ],
+    "Rhystic Study": [
+      1,
+      1
+    ],
+    "Sarkhan the Masterless": [
+      1,
+      1
+    ],
+    "Scalding Tarn": [
+      1,
+      1
+    ],
+    "Sol Ring": [
+      1,
+      1,
+      3
+    ],
+    "Spread the Sickness": [
+      1,
+      1
+    ],
+    "Stomping Ground": [
+      1,
+      1
+    ],
+    "Strionic Resonator": [
+      1,
+      1
+    ],
+    "Swamp": [
+      1,
+      132
+    ],
+    "Swiftfoot Boots": [
+      1,
+      2
+    ],
+    "Swords to Plowshares": [
+      1,
+      1
+    ],
+    "Syr Konrad, the Grim": [
+      1,
+      1
+    ],
+    "Talisman of Dominance": [
+      1,
+      2
+    ],
+    "Talisman of Indulgence": [
+      1,
+      1
+    ],
+    "Temple of the False God": [
+      1,
+      1
+    ],
+    "Toxic Deluge": [
+      1,
+      1
+    ],
+    "Troll Negotiations": [
+      1,
+      1
+    ],
+    "Unstable Frontier": [
+      1,
+      1
+    ],
+    "Vectis Agents": [
+      1,
+      1
+    ],
+    "Vow to Erebor": [
+      1,
+      1
+    ],
+    "Zombie Outlander": [
+      1,
+      1
+    ]
+  },
+  "exported_inventory": {
+    "copies": 2437,
+    "distinct_names": 1354
+  },
+  "genuine_inventory": {
+    "copies": 2237,
+    "distinct_names": 1224
+  },
+  "proxy_inventory": {
+    "copies": 200,
+    "distinct_names": 172
+  },
+  "genuine_reserved": {
+    "copies": 561,
+    "distinct_names": 355
+  },
+  "available_genuine": {
+    "copies": 1676,
+    "distinct_names": 921
+  },
+  "added_decks": {},
+  "deck_changes": {
+    "Dihada_EDH_IRL.csv": {
+      "added": {
+        "Blasphemous Act": 1,
+        "Bolas's Citadel": 1,
+        "Boros Reckoner": 1,
+        "Brad Boimler, Eager Ensign": 1,
+        "Diabolic Tutor": 1,
+        "Gandalf the White": 1,
+        "Gollum, Riddle Master": 1,
+        "Karlach, Fury of Avernus": 1,
+        "Lightning Bolt": 1,
+        "Liliana the Faultless": 1,
+        "Lwaxana Troi, Charming Guest": 1,
+        "Minas Tirith": 1,
+        "Mountain": 1,
+        "Myr Convert": 1,
+        "Obsidian Obelisk": 1,
+        "Purphoros, God of the Forge": 1,
+        "Reanimate": 1,
+        "Silence": 1,
+        "Solitary Cell": 1,
+        "Swiftfoot Boots": 1,
+        "Syr Konrad, the Grim": 1,
+        "The Master of Lake-town": 1,
+        "There's Coffee in that Nebula": 1,
+        "Thorin Oakenshield": 1,
+        "Tinybones, Pocket Nuisance": 1,
+        "Vat of Rebirth": 1,
+        "Victimize": 1,
+        "Wayfarer's Bauble": 1
+      },
+      "removed": {
+        "Adriana, Captain of the Guard": 1,
+        "Astarion, the Decadent": 1,
+        "Austere Command": 1,
+        "Bedevil": 1,
+        "Bladewing, Deathless Tyrant": 1,
+        "Bontu's Monument": 1,
+        "Clive's Hideaway": 1,
+        "Drana, Liberator of Malakir": 1,
+        "Edgar, Ancient Bloodlord": 1,
+        "Etali, Primal Storm": 1,
+        "Garna, Bloodfist of Keld": 1,
+        "Garna, the Bloodflame": 1,
+        "Hazoret's Monument": 1,
+        "Hellrider": 1,
+        "Heroes' Podium": 1,
+        "Kolaghan's Command": 1,
+        "Legion's Initiative": 1,
+        "Mirror of Galadriel": 1,
+        "Mortify": 1,
+        "Nahiri, the Harbinger": 1,
+        "Neheb, Dreadhorde Champion": 1,
+        "Odric, Lunarch Marshal": 1,
+        "Oketra's Monument": 1,
+        "Piru, the Volatile": 1,
+        "Read the Bones": 1,
+        "Super-Adaptoid": 1,
+        "The Reaver Cleaver": 1,
+        "Zeriam, Golden Wind": 1
+      }
+    },
+    "Wick_EDH_IRL.csv": {
+      "added": {
+        "Ayara, First of Locthwain": 1,
+        "Bontu's Monument": 1,
+        "Sign in Blood": 1
+      },
+      "removed": {
+        "Diabolic Tutor": 1
+      }
+    },
+    "Kess_EDH_IRL.csv": {
+      "added": {
+        "Glimpse the Unthinkable": 1,
+        "Kolaghan's Command": 1,
+        "Traumatize": 1,
+        "Zevlor, Elturel Exile": 1
+      },
+      "removed": {
+        "Reanimate": 1,
+        "Syr Konrad, the Grim": 1,
+        "The Master of Lake-town": 1,
+        "Victimize": 1
+      }
+    }
+  },
+  "byte_identical_decks": [
+    "Korvold_Jund_EDH_IRL.csv",
+    "MonoRed_Pauper_IRL.csv",
+    "Ur_Dragon_Proxy_EDH_IRL.csv",
+    "Xander_Proxy_EDH_IRL.csv",
+    "Yshtola_EDH_IRL.csv"
+  ],
+  "renamed_archive_members": {
+    "Stefanie_s_Dihada_EDH_IRL.csv": "Dihada_3_1.csv"
+  },
+  "available_pool_changes": {
+    "added": {
+      "Adriana, Captain of the Guard": 1,
+      "Astarion, the Decadent": 1,
+      "Austere Command": 1,
+      "Bedevil": 1,
+      "Bladewing, Deathless Tyrant": 1,
+      "Clive's Hideaway": 1,
+      "Drana, Liberator of Malakir": 1,
+      "Edgar, Ancient Bloodlord": 1,
+      "Etali, Primal Storm": 1,
+      "Garna, Bloodfist of Keld": 1,
+      "Garna, the Bloodflame": 1,
+      "Hazoret's Monument": 1,
+      "Hellrider": 1,
+      "Heroes' Podium": 1,
+      "Legion's Initiative": 1,
+      "Mirror of Galadriel": 1,
+      "Mortify": 1,
+      "Nahiri, the Harbinger": 1,
+      "Neheb, Dreadhorde Champion": 1,
+      "Odric, Lunarch Marshal": 1,
+      "Oketra's Monument": 1,
+      "Piru, the Volatile": 1,
+      "Read the Bones": 1,
+      "Super-Adaptoid": 1,
+      "The Reaver Cleaver": 1,
+      "Zeriam, Golden Wind": 1
+    },
+    "removed": {
+      "Ayara, First of Locthwain": 1,
+      "Blasphemous Act": 1,
+      "Bolas's Citadel": 1,
+      "Boros Reckoner": 1,
+      "Brad Boimler, Eager Ensign": 1,
+      "Gandalf the White": 1,
+      "Glimpse the Unthinkable": 1,
+      "Gollum, Riddle Master": 1,
+      "Karlach, Fury of Avernus": 1,
+      "Lightning Bolt": 1,
+      "Liliana the Faultless": 1,
+      "Lwaxana Troi, Charming Guest": 1,
+      "Minas Tirith": 1,
+      "Mountain": 1,
+      "Myr Convert": 1,
+      "Obsidian Obelisk": 1,
+      "Purphoros, God of the Forge": 1,
+      "Sign in Blood": 1,
+      "Silence": 1,
+      "Solitary Cell": 1,
+      "Swiftfoot Boots": 1,
+      "There's Coffee in that Nebula": 1,
+      "Thorin Oakenshield": 1,
+      "Tinybones, Pocket Nuisance": 1,
+      "Traumatize": 1,
+      "Vat of Rebirth": 1,
+      "Wayfarer's Bauble": 1,
+      "Zevlor, Elturel Exile": 1
+    }
+  },
+  "available_pool_sha256": "ef72c75afd53c39a3e8a4acec1cc6043b03d770901586afe07b5b99f2549357d"
+}

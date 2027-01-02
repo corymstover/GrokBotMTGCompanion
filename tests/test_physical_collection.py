@@ -404,5 +404,67 @@ class January1CollectionTests(unittest.TestCase):
         self.assertEqual(audit.sha256(available_csv(available, genuine)), event["available_pool_sha256"])
 
 
+class January1DeckLockTests(unittest.TestCase):
+    snapshot = BASE / "2027-01-01-deck-lock"
+
+    def test_after_gifts_state_remains_reproducible(self):
+        from audit_physical_collection_proxy_decks import verify
+        with redirect_stdout(io.StringIO()):
+            verify(state_dir=self.snapshot / "live_state_before_update")
+
+    def test_owner_export_and_transfers(self):
+        archive = self.snapshot / "Real_Life_Collection-1-1-2027 (1).zip"
+        self.assertEqual(audit.sha256(archive.read_bytes()),
+                         "4379731a6a8975c3b62769ad45a3e00627ba6a63285597533d8ea911b9c40c60")
+        source = self.snapshot / "decks"
+        old = self.snapshot / "live_state_before_update/current_decks"
+        manifest = json.loads((source / "manifest.json").read_bytes())
+        self.assertEqual(manifest["open_slots_by_deck"], {})
+        d, k, w = "Dihada_EDH_IRL.csv", "Kess_EDH_IRL.csv", "Wick_EDH_IRL.csv"
+        self.assertEqual(manifest["house_rule_companion_by_deck"], {k: "Lutri, the Spellchaser"})
+        cards = {}
+        with ZipFile(archive) as z:
+            for name, member in manifest["source_deck_mapping"].items():
+                self.assertEqual(z.read(member), (source / member).read_bytes())
+                cards[name] = read_csv(source / member)
+                if name not in (d, k, w):
+                    self.assertEqual(z.read(member), (old / name).read_bytes())
+
+        from_kess = Counter(["Syr Konrad, the Grim", "The Master of Lake-town", "Reanimate", "Victimize"])
+        from_wick = Counter(["Diabolic Tutor"])
+        self.assertEqual(read_csv(old / k) - cards[k], from_kess)
+        self.assertEqual(cards[k] - read_csv(old / k), Counter([
+            "Glimpse the Unthinkable", "Traumatize", "Kolaghan's Command", "Zevlor, Elturel Exile"]))
+        self.assertEqual(read_csv(old / w) - cards[w], from_wick)
+        self.assertEqual(cards[w] - read_csv(old / w), Counter([
+            "Ayara, First of Locthwain", "Bontu's Monument", "Sign in Blood"]))
+        self.assertEqual(cards[w]["Rat Colony"], 25)
+        self.assertEqual(cards[k]["Lutri, the Spellchaser"], 1)
+        self.assertEqual([sum(cards[n].values()) for n in (d, k, w)], [100, 101, 100])
+        added = cards[d] - read_csv(old / d)
+        self.assertEqual(sum(added.values()), 28)
+        self.assertFalse((from_kess + from_wick) - added)
+        self.assertEqual(cards[d]["Primevals' Glorious Rebirth"], 1)
+        self.assertEqual(cards[d]["Bladewing, Deathless Tyrant"], 0)
+
+    def test_post_gift_pool_and_deck_lock(self):
+        from audit_physical_collection_2026_11_23 import available_csv
+        event = json.loads((BASE / "updates/2027-01-01_deck_lock.json").read_bytes())
+        manifest = json.loads((ROOT / event["source_deck_manifest"]).read_bytes())
+        owned = read_csv(ROOT / event["prior_master_inventory"])
+        previous = read_csv(self.snapshot / "live_state_before_update/current_available.csv")
+        reserved = sum((read_csv(self.snapshot / "decks" / member)
+                        for name, member in manifest["source_deck_mapping"].items()
+                        if manifest["allocation_by_deck"][name] == "genuine"), Counter())
+        self.assertFalse(reserved - owned)
+        free = owned - reserved
+        self.assertEqual((sum(reserved.values()), len(reserved)), (561, 355))
+        self.assertEqual((sum(free.values()), len(free)), (1676, 921))
+        self.assertEqual((sum((previous - free).values()), sum((free - previous).values())), (28, 26))
+        self.assertFalse(free & Counter(["Sword of the Animist", "Kirk, Commanding Officer",
+                                        "Bontu's Monument", "Kolaghan's Command", "Diabolic Tutor"]))
+        self.assertEqual(audit.sha256(available_csv(free, owned)), event["available_pool_sha256"])
+
+
 if __name__ == "__main__":
     unittest.main()

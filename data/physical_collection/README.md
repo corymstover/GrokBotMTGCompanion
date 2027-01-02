@@ -1,35 +1,47 @@
 # Physical Magic collection — live status
 
-## January 1, 2027 — current collection
+## January 1, 2027 — Dihada 3.1, Kess and Wick locked in
 
-**1,678 genuine cards across 920 names are available for deckbuilding.** Cory gave friends one Sword of the Animist and one Kirk, Commanding Officer. Both were unassigned. After [those gifts](updates/2027-01-01_gifts.json), the collection has 2,237 genuine cards and 200 proxies. All six genuine lists fit the inventory together, including Kess's separate companion. Wick has two open slots.
+**1,676 genuine cards across 921 names are available for deckbuilding.** All eight lists are complete. The [two gifts](updates/2027-01-01_gifts.json) remain excluded. The collection still contains 2,237 genuine cards and 200 proxies.
 
 | Player | Deck | Format | Cards assigned |
 | --- | --- | --- | --- |
-| Stefanie | [Dihada, Binder of Wills](current_decks/Dihada_EDH_IRL.csv) | EDH | 100 genuine |
+| Stefanie | [Dihada, Binder of Wills · 3.1](current_decks/Dihada_EDH_IRL.csv) | EDH | 100 genuine |
 | Stefanie | [Y'shtola, Night's Blessed](current_decks/Yshtola_EDH_IRL.csv) | EDH | 100 genuine · [Scions & Spellcraft base precon](https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists) |
 | Stefanie | [Korvold, Fae-Cursed King](current_decks/Korvold_Jund_EDH_IRL.csv) | EDH | 100 genuine |
 | Stefanie | [The Ur-Dragon](current_decks/Ur_Dragon_Proxy_EDH_IRL.csv) | EDH | 100 proxies |
 | Cory | [Kess, Dissident Mage](current_decks/Kess_EDH_IRL.csv) | EDH | 100 genuine + Lutri as a separate house-rule companion |
-| Cory | [Wick, the Whorled Mind](current_decks/Wick_EDH_IRL.csv) | EDH | 98 genuine · 2 slots open |
+| Cory | [Wick, the Whorled Mind](current_decks/Wick_EDH_IRL.csv) | EDH | 100 genuine · 25 Rat Colony |
 | Cory | [Lord Xander, the Collector](current_decks/Xander_Proxy_EDH_IRL.csv) | EDH | 100 proxies |
 | Cory | [Mono-Red Madness](current_decks/MonoRed_Pauper_IRL.csv) | Pauper | 60 genuine |
 
-**Changes since December 20.** The January 1 export added 51 genuine copies. The two gifts bring the net gain to 49. Kess joined the roster with 101 cards, including the one genuine copy of Lutri, the Spellchaser allowed as a companion at Cory's local shop. Dark Ritual and Lich's Relic moved from Wick to Kess. Cory has yet to select their replacements, so those slots reserve nothing. Wick still has 25 copies of Rat Colony. The other six deck exports are byte-for-byte unchanged.
+### Card transfers
+
+- **Dihada 3.1** changed 28 slots. Kess supplied *Reanimate*, *Victimize*, *Syr Konrad, the Grim* and *The Master of Lake-town*. Wick supplied *Diabolic Tutor*. The other 23 copies came from the available pool. *Primevals' Glorious Rebirth* stayed in the deck.
+- **Kess** received *Kolaghan's Command* from Dihada plus *Glimpse the Unthinkable*, *Traumatize* and *Zevlor, Elturel Exile* from the pool. Lutri remains separate from the 100.
+- **Wick** received *Bontu's Monument* from Dihada plus *Ayara, First of Locthwain* and *Sign in Blood* from the pool. This fills the new vacancy and both earlier openings from moving Dark Ritual and Lich's Relic to Kess.
+
+In total, 28 copies left the available pool and 26 returned. The five other deck exports are byte-for-byte unchanged.
 
 | Inventory | Copies | Distinct names |
 | --- | ---: | ---: |
 | [Current combined inventory](live_inventory/2027-01-01_combined_after_gifts.csv) | 2,437 | 1,354 |
 | Proxies assigned to Xander and The Ur-Dragon | 200 | 172 |
 | Genuine cards owned | 2,237 | 1,224 |
-| Genuine cards assigned | 559 | 358 |
-| Genuine cards available | **1,678** | **920** |
+| Genuine cards assigned | 561 | 355 |
+| Genuine cards available | **1,676** | **921** |
 
 Subtract the two proxy lists once by quantity. For example, one of the two copies of Dark Ritual is a proxy in Xander and the genuine copy is in Kess. No copy is available. Regular basic lands remain unrestricted for deckbuilding.
 
-[Available cards](current_available.csv) · [Genuine inventory](live_inventory/2027-01-01_genuine_after_gifts.csv) · [Proxy inventory](2027-01-01/Proxy_inventory.csv) · [Current status](current_status.json) · [Deck manifest](2027-01-01/decks/manifest.json) · [Original inventory before gifts](2027-01-01/Every_Card_we_own_IRL_uploaded.csv) · [Original deck ZIP](2027-01-01/Real_Life_Collection-1-1-2027.zip) · [Snapshot manifest](2027-01-01/manifest.json) · [Card-by-card changes](updates/2027-01-01_collection_reconciliation.json)
+[Available cards](current_available.csv) · [Genuine inventory](live_inventory/2027-01-01_genuine_after_gifts.csv) · [Proxy inventory](2027-01-01/Proxy_inventory.csv) · [Current status](current_status.json) · [Deck manifest](2027-01-01-deck-lock/decks/manifest.json) · [Latest deck ZIP](<2027-01-01-deck-lock/Real_Life_Collection-1-1-2027 (1).zip>) · [Snapshot manifest](2027-01-01-deck-lock/manifest.json) · [Card-by-card changes](updates/2027-01-01_deck_lock.json) · [Original inventory before gifts](2027-01-01/Every_Card_we_own_IRL_uploaded.csv)
 
 Run `python3 scripts/audit_physical_collection.py --check` to verify the exports and allocations. This check covers inventory and deck counts only.
+
+## January 1, 2027 — before the deck changes
+
+The [first export](2027-01-01/manifest.json) added 51 genuine cards since December 20 and included Kess for the first time. Cory then gave away one Sword of the Animist and one Kirk, Commanding Officer. Both were unassigned. The [state after the gifts](2027-01-01-deck-lock/live_state_before_update/current_status.json) had 1,678 available cards across 920 names and two openings in Wick.
+
+[Previous deck ZIP](2027-01-01/Real_Life_Collection-1-1-2027.zip) · [Earlier allocation](updates/2027-01-01_collection_reconciliation.json) · [Pool after gifts](2027-01-01-deck-lock/live_state_before_update/current_available.csv)
 
 ## December 20, 2026 — collection update
 

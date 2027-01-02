@@ -66,7 +66,9 @@ def verify(write=False, state_dir=BASE):
     assert str(deck_manifest.relative_to(ROOT)) == manifest["source_deck_manifest"] == event["source_deck_manifest"]
     assert event["date"] == manifest["as_of_date"] == decks["as_of_date"] == state["as_of_date"]
 
-    # Reconcile the original export first. A later gift changes only the live inventories.
+    # A deck-only refresh inherits corrected inventories from the previous state.
+    # A gift made after an inventory export is instead applied at the end.
+    deck_only = event["revision"] == "deck-refresh"
     gifts = json.loads((ROOT / state["gift_event"]).read_bytes()) if "gift_event" in state else None
     for state_key, manifest_key, state_hash, manifest_hash in [
         ("uploaded_master_inventory_path", "uploaded_master_inventory", "uploaded_master_inventory_sha256", "uploaded_inventory_sha256"),
@@ -76,14 +78,13 @@ def verify(write=False, state_dir=BASE):
         ("source_archive_path", "source_archive", "source_archive_sha256", "source_archive_sha256"),
     ]:
         record = manifest
-        if gifts is not None and state_key in ("source_master_inventory", "reported_inventory"):
+        if gifts is not None and not deck_only and state_key in ("source_master_inventory", "reported_inventory"):
             assert digest(ROOT / manifest[manifest_key]) == manifest[manifest_hash]
             record = gifts
         assert state[state_key] == record[manifest_key]
         assert digest(ROOT / state[state_key]) == state[state_hash] == record[manifest_hash], state_key
 
     reported, duplicates = read_export(ROOT / state["uploaded_master_inventory_path"])
-    assert reported == read_csv(ROOT / manifest["reported_inventory"])
     assert duplicates == state["duplicate_source_rows_aggregated"] == event["duplicate_source_rows_aggregated"]
     old_dir = (ROOT / event["prior_live_state"]).parent
     old = json.loads((old_dir / "current_status.json").read_bytes())
@@ -91,7 +92,21 @@ def verify(write=False, state_dir=BASE):
     prior = read_csv(ROOT / old["source_master_inventory"])
     revision = event["revision"]
     assert revision == manifest["revision"]
-    assert revision in {"proxy-decks-and-wick", "inventory-refresh", "inventory-and-deck-refresh"}
+    assert revision in {"proxy-decks-and-wick", "inventory-refresh", "inventory-and-deck-refresh", "deck-refresh"}
+    if deck_only:
+        for key in ("source_master_inventory", "reported_inventory", "proxy_inventory",
+                    "uploaded_master_inventory_path", "proxy_decks", "genuine_decks"):
+            assert state[key] == old[key], key
+        assert state.get("gift_event") == old.get("gift_event") == manifest.get("gift_event") == event.get("gift_event")
+        if gifts is not None:
+            assert gifts["owner_confirmed"] is True and gifts["active_decks_unchanged"] is True
+            assert gifts["date"] == state["last_physical_inventory_correction"]
+            assert gifts["source_inventory_sha256"] == state["source_master_inventory_sha256"]
+            assert gifts["reported_inventory_sha256"] == state["reported_inventory_sha256"]
+            removed = Counter(gifts["given_away"])
+            assert removed and all(type(q) is int and 0 < q <= reported[n] for n, q in removed.items())
+            reported -= removed
+    assert reported == read_csv(ROOT / manifest["reported_inventory"])
     first_proxies = revision == "proxy-decks-and-wick"
     inventory_only = revision == "inventory-refresh"
     previous_reported = prior if first_proxies else read_csv(ROOT / old["reported_inventory"])
@@ -120,7 +135,7 @@ def verify(write=False, state_dir=BASE):
             assert event["owner_confirmation"] == state["owner_confirmation"]
     else:
         assert set(state["proxy_decks"]) == set(event["new_proxy_decks"]) == set(mapping) - set(old["built_decks"])
-    if revision == "inventory-and-deck-refresh" or "main_deck_counts" in decks:
+    if deck_only or revision == "inventory-and-deck-refresh" or "main_deck_counts" in decks:
         verify_roster(state, decks)
     assert set(state["genuine_decks"]) == set(mapping) - set(state["proxy_decks"])
     assert set(decks["allocation_by_deck"]) == set(decks["deck_counts"]) == set(mapping)
@@ -210,7 +225,7 @@ def verify(write=False, state_dir=BASE):
             reconstructed.subtract(delta["added"])
         assert reconstructed == available
     assert hashlib.sha256(available_csv(available, genuine)).hexdigest() == event["available_pool_sha256"]
-    if gifts is not None:
+    if gifts is not None and not deck_only:
         assert gifts["owner_confirmed"] is True and gifts["active_decks_unchanged"] is True
         assert gifts["date"] == state["last_physical_inventory_correction"]
         assert gifts["source_reconciliation"] == state["reconciliation_event"]
